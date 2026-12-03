@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Check out repository
+      - name: Checkout news-drafts branch
         uses: actions/checkout@v4
         with:
           ref: news-drafts
@@ -29,12 +29,19 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Collect RSS and Atom entries
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then
+            pip install -r requirements.txt
+          fi
+
+      - name: Collect RSS and Atom news
         run: python scripts/fetch_news.py
 
-      - name: Prepare Arabic editorial drafts with Gemini
+      - name: Prepare Arabic drafts with Gemini
         env:
-          GEMINI_API_KEY: ${{ secrets.Gemini-API-Key-3 }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/prepare_arabic_drafts.py
 
       - name: Save new drafts
@@ -43,8 +50,11 @@ jobs:
             echo "No new drafts to save."
             exit 0
           fi
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add pending-news.json
           git commit -m "Collect technology news drafts"
           git push origin HEAD:news-drafts
+          
