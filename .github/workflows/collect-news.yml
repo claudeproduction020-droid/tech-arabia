@@ -15,7 +15,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -29,6 +29,11 @@ jobs:
 
       - name: Collect RSS and Atom entries
         run: python scripts/fetch_news.py
+
+      - name: Prepare Arabic editorial drafts with Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/prepare_arabic_drafts.py
 
       - name: Save new drafts
         run: |
