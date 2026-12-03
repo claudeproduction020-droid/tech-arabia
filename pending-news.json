@@ -11,9 +11,9 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 1,
+    "aiAttempts": 2,
     "aiStatus": "error",
-    "aiError": "HTTP Error 400: Bad Request"
+    "aiError": "Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
   },
   {
     "id": "draft-6c88cc0705e85188",
@@ -27,9 +27,9 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 1,
+    "aiAttempts": 2,
     "aiStatus": "error",
-    "aiError": "HTTP Error 400: Bad Request"
+    "aiError": "Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
   },
   {
     "id": "draft-75e5dd0c4a7c72c1",
@@ -43,9 +43,9 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 1,
+    "aiAttempts": 2,
     "aiStatus": "error",
-    "aiError": "HTTP Error 400: Bad Request"
+    "aiError": "Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
   },
   {
     "id": "draft-3536a8cadcdfd28c",
@@ -59,9 +59,9 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 1,
+    "aiAttempts": 2,
     "aiStatus": "error",
-    "aiError": "HTTP Error 400: Bad Request"
+    "aiError": "Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
   },
   {
     "id": "draft-99b5421dfae28939",
@@ -75,9 +75,9 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 1,
+    "aiAttempts": 2,
     "aiStatus": "error",
-    "aiError": "HTTP Error 400: Bad Request"
+    "aiError": "Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
   },
   {
     "id": "draft-a874373c84227709",
