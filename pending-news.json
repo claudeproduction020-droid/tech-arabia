@@ -171,9 +171,12 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 2,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+    "aiAttempts": 3,
+    "aiStatus": "draft_ready",
+    "arabicTitle": "السناتور إليزابيث وارن تنتقد رئيس إنفيديا جينسن هوانغ",
+    "arabicSummary": "انتقدت السناتور إليزابيث وارن الرئيس التنفيذي لشركة إنفيديا جينسن هوانغ بشأن مبيعات الرقح لصالح الصين وعلاقاته بإدارة ترامب. واعتبرت وارن هذا الجدل بمثابة فضيحة تتعلق بالأمن القومي والفساد السياسي.",
+    "editorialNote": "المعلومات مستمدة حصراً من موجز RSS المتاح، ويُفضل مراجعة النص الأصلي للمقال لضمان دقة تفاصيل الانتقادات الموجهة.",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-1e09a476ae1eea9e",
@@ -187,9 +190,12 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 1,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+    "aiAttempts": 2,
+    "aiStatus": "draft_ready",
+    "arabicTitle": "متصفح Dew الجديد يقدم بديلاً لـ Arc مع وكلاء الذكاء الاصطناعي",
+    "arabicSummary": "أفادت التقارير بأن متصفح Dew الجديد، الذي يُمثلاً بديلاً لمتصفح Arc مدعوماً بوكلاء الذكاء الاصطناعي، متوفر حالياً لنظام ماك فقط مع وجود خطط لدعم لينكس ويندوز.",
+    "editorialNote": "الوصف المستخرج مقتضب ويقتصر على تفاصيل الأجهزة المدعومة وميزات الذكاء الاصطناعي، لذا يُنصح بمراجعة النص الأصلي للمقال لمزيد من التفاصيل قبل النشر النهائي.",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-ab588bf038e29935",
@@ -203,9 +209,12 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 1,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+    "aiAttempts": 2,
+    "aiStatus": "draft_ready",
+    "arabicTitle": "شركة Automattic تستحوذ على أداة تصميم تعتمد على الذكاء الاصطناعي",
+    "arabicSummary": "استحوذت شركة Automattic على أداة التصميم \"Miles\" التي طورها آندي بيتلينج وسط عملية إعادة هيكلة. وقد سبق لـ Automattic الاستحواذ على شركة ناشئة أخرى لبيتلينج تحمل اسم BuddyPress.",
+    "editorialNote": "المعلومات الواردة مستمدة بالكامل من ملخص الـ RSS المختصر، ويُفضل مراجعة النص الأصلي للمقال لمزيد من التفاصيل حول إعادة الهكيلة.",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-4cb875fa8c036c79",
@@ -219,9 +228,12 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 1,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+    "aiAttempts": 2,
+    "aiStatus": "draft_ready",
+    "arabicTitle": "تعاون بين إنتويت وأوبن إيه آي لتطوير نظام NightFalcon الأمنية",
+    "arabicSummary": "أعلنت شركة أوبن إيه آي عن بناء نظام NightFalcon بالتعاون مع إنتويت لدمج سياق الأعمال والقدرات السيبرانية. يهدف النظام الجديد إلى أتمتة التحقيقات وتوجيه عمليات المعالجة.",
+    "editorialNote": "المعلومات الواردة مقتضبة للغاية وتستند حصراً على ملخص RSS المتاح؛ يُنصح بمراجعة النص الأصلي للرابط للتأكد من التفاصيل التقنية الإضافية.",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-3a538bff38163b68",
@@ -234,7 +246,13 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "arabicTitle": "اتجاهات عطلات جيميني والأوامر المقترحة",
+    "arabicSummary": "نشرت جوجل آي إيه معلومات حول ثلاثة اتجاهات لعطلات جيميني مع أوامر مقترحة للتجربة. يتضمن المحتوى إشارات إلى هدايا العطلات، تصوير المكونات، ومناظر المدن من الطائرات.",
+    "editorialNote": "الوصف الوارد مقتضب للغاية ويعتمد على وصف بصري لبطاقات عرض، مما يتطلب التحقق من المقال الأصلي لمعرفة تفاصيل الاتجاهات والأوامر بدقة.",
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-945434b71ed25cba",
