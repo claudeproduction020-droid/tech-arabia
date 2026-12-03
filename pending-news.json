@@ -338,6 +338,45 @@
     "collectedAt": "2026-12-03T20:28:48.050475Z"
   },
   {
+    "id": "draft-eb890834b9db8071",
+    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-02T13:01:50Z",
+    "sourceName": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-03T20:28:58.118979Z"
+  },
+  {
+    "id": "draft-50927a770eb83096",
+    "title": "Motional goes driverless in Las Vegas",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-02T13:00:00Z",
+    "sourceName": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-03T20:28:58.118979Z"
+  },
+  {
+    "id": "draft-155d82526fe9c0d3",
+    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-02T13:00:00Z",
+    "sourceName": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-03T20:28:58.118979Z"
+  },
+  {
     "id": "draft-5bd1befd09e03063",
     "title": "Joint statement on transition to post-quantum cryptography",
     "category": "الذكاء الاصطناعي",
@@ -414,6 +453,19 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:48.050475Z"
+  },
+  {
+    "id": "draft-019b4423fc9b0bdf",
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-01T23:45:58Z",
+    "sourceName": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-03T20:28:58.118979Z"
   },
   {
     "id": "draft-a58b563236f7ed13",
@@ -585,6 +637,19 @@
     "collectedAt": "2026-12-03T20:28:48.050475Z"
   },
   {
+    "id": "draft-1fe865b94b32dec3",
+    "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+    "category": "أجهزة وتقنيات",
+    "publishedAt": "2026-12-01T10:00:02Z",
+    "sourceName": "NVIDIA",
+    "sourceUrl": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+    "summary": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-03T20:28:58.118979Z"
+  },
+  {
     "id": "draft-4fa80021a48c6614",
     "title": "How agents are reshaping software engineering",
     "category": "الذكاء الاصطناعي",
@@ -650,6 +715,19 @@
     "collectedAt": "2026-12-03T20:28:48.050475Z"
   },
   {
+    "id": "draft-bfa1ad995803f938",
+    "title": "Come for the Games, Stay for the Community With GeForce NOW",
+    "category": "أجهزة وتقنيات",
+    "publishedAt": "2026-11-26T14:00:22Z",
+    "sourceName": "NVIDIA",
+    "sourceUrl": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
+    "summary": "Get the Latest GFN News at GeForceNOW.com Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Ambassadors share their reasons to love […]",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-03T20:28:58.118979Z"
+  },
+  {
     "id": "draft-0d108e7b71c40649",
     "title": "How Gemini is changing the game for Golden State's organization and fans.",
     "category": "الذكاء الاصطناعي",
@@ -687,5 +765,57 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:48.050475Z"
+  },
+  {
+    "id": "draft-a3c9028eefd69cfd",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-11-24T00:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-03T20:28:58.118979Z"
+  },
+  {
+    "id": "draft-89a905d5eae9fa3e",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-11-24T00:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/business/customer-stories/ifood",
+    "summary": "",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-03T20:28:58.118979Z"
+  },
+  {
+    "id": "draft-7e14b56be6744308",
+    "title": "How Intentful uses dots to make more time for growth",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-11-24T00:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/business/customer-stories/intentful-dots",
+    "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-03T20:28:58.118979Z"
+  },
+  {
+    "id": "draft-b0689cf87ab570a4",
+    "title": "OpenAI and Cisco introduce Shirudo",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-11-23T21:20:00Z",
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/index/introducing-shirudo",
+    "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-03T20:28:58.118979Z"
   }
 ]
