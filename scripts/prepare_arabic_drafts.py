@@ -33,7 +33,6 @@ def generate(api_key, item):
     body = json.dumps({
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {
-            "temperature": 0.2,
             "responseMimeType": "application/json",
             "maxOutputTokens": 500
         }
@@ -48,8 +47,13 @@ def generate(api_key, item):
         },
         method="POST"
     )
-    with urllib.request.urlopen(request, timeout=45) as response:
-        payload = json.loads(response.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(request, timeout=45) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", errors="replace")
+        raise RuntimeError(f"Gemini HTTP {exc.code}: {detail[:500]}") from exc
+
     text = payload["candidates"][0]["content"]["parts"][0]["text"]
     result = json.loads(text)
     for key in ("arabicTitle", "arabicSummary", "editorialNote"):
@@ -84,12 +88,13 @@ def main():
             item["aiModel"] = MODEL
             item["reviewStatus"] = "pending"
             item["published"] = False
+            item.pop("aiError", None)
             completed += 1
             print("Prepared Arabic draft:", item.get("id", "unknown"))
-        except (urllib.error.HTTPError, urllib.error.URLError, KeyError, ValueError, json.JSONDecodeError) as exc:
+        except (urllib.error.HTTPError, urllib.error.URLError, RuntimeError, KeyError, ValueError, json.JSONDecodeError) as exc:
             item["aiStatus"] = "error"
-            item["aiError"] = str(exc)[:300]
-            print("Draft preparation failed for", item.get("id", "unknown"), ":", str(exc)[:200])
+            item["aiError"] = str(exc)[:600]
+            print("Draft preparation failed for", item.get("id", "unknown"), ":", str(exc)[:300])
         time.sleep(1)
     QUEUE.write_text(json.dumps(items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Arabic drafts prepared: {completed}/{len(candidates)}; all remain unpublished.")
