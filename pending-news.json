@@ -10,7 +10,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "HTTP Error 400: Bad Request"
   },
   {
     "id": "draft-6c88cc0705e85188",
@@ -23,7 +26,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "HTTP Error 400: Bad Request"
   },
   {
     "id": "draft-75e5dd0c4a7c72c1",
@@ -36,7 +42,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "HTTP Error 400: Bad Request"
   },
   {
     "id": "draft-3536a8cadcdfd28c",
@@ -49,7 +58,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "HTTP Error 400: Bad Request"
   },
   {
     "id": "draft-99b5421dfae28939",
@@ -62,7 +74,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "HTTP Error 400: Bad Request"
   },
   {
     "id": "draft-a874373c84227709",
@@ -520,6 +535,32 @@
     "collectedAt": "2026-12-03T20:28:06.138622Z"
   },
   {
+    "id": "draft-44bff40c9fe9a872",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-01T17:01:46Z",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "summary": "",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-03T21:09:51.911527Z"
+  },
+  {
+    "id": "draft-8865f1872d6a4d13",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-01T16:58:29Z",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-03T21:09:51.911527Z"
+  },
+  {
     "id": "draft-0578a492dd719d53",
     "title": "OpenAI and AWS expand partnership at re:Invent",
     "category": "الذكاء الاصطناعي",
@@ -739,6 +780,19 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z"
+  },
+  {
+    "id": "draft-10ef75306f1db512",
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-11-24T13:07:53Z",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-03T21:09:51.911527Z"
   },
   {
     "id": "draft-ac2f786b30f6d457",
