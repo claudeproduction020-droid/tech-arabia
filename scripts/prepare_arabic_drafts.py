@@ -70,11 +70,13 @@ def main():
         if item.get("reviewStatus") == "pending"
         and item.get("published") is False
         and not item.get("arabicSummary")
+        and int(item.get("aiAttempts", 0)) < 3
         and item.get("title")
         and item.get("sourceUrl")
     ][:LIMIT]
     completed = 0
     for item in candidates:
+        item["aiAttempts"] = int(item.get("aiAttempts", 0)) + 1
         try:
             result = generate(api_key, item)
             item.update(result)
