@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="آخر أخبار التكنولوجيا والذكاء الاصطناعي من مصادرها الأصلية على Tech Arabia.">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>آخر الأخبار التقنية | Tech Arabia</title>
+<style>
+:root{--bg:#f4f7fb;--ink:#172033;--muted:#687386;--blue:#2563eb;--dark:#101827;--line:#e4eaf2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.8}a{color:inherit;text-decoration:none}.wrap{width:min(1000px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}.head{padding:18px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font-size:25px;font-weight:900;color:var(--dark)}.brand span{color:var(--blue)}.back{color:var(--blue);font-weight:700}
+main{padding:30px 0 55px}.intro{background:linear-gradient(125deg,#111c35,#1d4ed8);color:#fff;padding:28px;border-radius:18px;margin-bottom:24px}.intro h1{margin:0 0 8px;font-size:clamp(26px,5vw,38px)}.intro p{margin:0;color:#dbeafe}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.tools input,.tools select{font:inherit;border:1px solid var(--line);border-radius:10px;padding:11px 13px;background:#fff}.tools input{flex:1;min-width:190px}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}.meta{font-size:13px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}.category{color:var(--blue);font-weight:800}.item h2{font-size:20px;line-height:1.5;margin:9px 0}.item p{color:#536176;margin:0 0 12px}.source{font-size:13px;color:var(--muted)}.read{display:inline-block;color:var(--blue);font-weight:800;margin-top:10px}.empty{background:#fff;border:1px dashed #b8c7dc;border-radius:14px;padding:24px;text-align:center;color:#536176;grid-column:1/-1}
+footer{background:var(--dark);color:#dbeafe;padding:22px 0;font-size:13px}
+@media(max-width:650px){.list{grid-template-columns:1fr}.head{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap head"><a class="brand" href="index.html">Tech <span>Arabia</span></a><a class="back" href="index.html">العودة إلى الرئيسية ←</a></div></header>
+<main class="wrap">
+<section class="intro"><h1>آخر الأخبار التقنية</h1><p>متابعة للأخبار مع تاريخ النشر والمصدر الأصلي، لتمييز المعلومة الموثوقة من المحتوى غير المؤكد.</p></section>
+<div class="tools"><input id="search" type="search" placeholder="ابحث في الأخبار…" aria-label="البحث في الأخبار"><select id="category" aria-label="تصفية حسب القسم"><option value="">كل الأقسام</option></select></div>
+<section class="list" id="news" aria-live="polite"><p class="empty">جارٍ تحميل الأخبار…</p></section>
+</main>
+<footer><div class="wrap">Tech Arabia — نذكر المصدر والتاريخ مع كل خبر منشور.</div></footer>
+<script>
+let allNews=[];
+const box=document.getElementById('news');
+const search=document.getElementById('search');
+const category=document.getElementById('category');
+function dateLabel(value){const d=new Date(value);return Number.isNaN(d.getTime())?'تاريخ غير متاح':new Intl.DateTimeFormat('ar',{dateStyle:'medium'}).format(d);}
+function render(){
+ const q=search.value.trim().toLocaleLowerCase('ar');
+ const c=category.value;
+ const items=allNews.filter(n=>n.published===true&&(!c||n.category===c)&&(!q||[n.title,n.summary,n.category,n.sourceName].join(' ').toLocaleLowerCase('ar').includes(q)));
+ box.replaceChildren();
+ if(!items.length){const p=document.createElement('p');p.className='empty';p.textContent=allNews.length?'لا توجد أخبار تطابق بحثك.':'لا توجد أخبار موثقة منشورة بعد. نضيف الخبر هنا بعد التحقق من مصدره وتاريخ نشره.';box.append(p);return;}
+ items.sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt));
+ for(const n of items){const card=document.createElement('article');card.className='item';
+ const meta=document.createElement('div');meta.className='meta';
+ const cat=document.createElement('span');cat.className='category';cat.textContent=n.category||'تقنية';
+ const date=document.createElement('time');date.dateTime=n.publishedAt;date.textContent=dateLabel(n.publishedAt);
+ meta.append(cat,date);
+ const h=document.createElement('h2');h.textContent=n.title;
+ const p=document.createElement('p');p.textContent=n.summary||'';
+ const source=document.createElement('div');source.className='source';source.textContent='المصدر: '+(n.sourceName||'غير محدد');
+ const a=document.createElement('a');a.className='read';a.href='news-article.html?id='+encodeURIComponent(n.id);a.textContent='اقرأ الخبر ←';
+ card.append(meta,h,p,source,a);box.append(card);
+ }
+}
+fetch('news.json').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
+ allNews=Array.isArray(data)?data:[];
+ [...new Set(allNews.filter(n=>n.published===true).map(n=>n.category).filter(Boolean))].forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;category.append(o);});
+ render();
+}).catch(()=>{box.innerHTML='<p class="empty">تعذر تحميل الأخبار الآن. يرجى المحاولة لاحقاً.</p>';});
+search.addEventListener('input',render);category.addEventListener('change',render);
+</script>
+</body>
+</html>
