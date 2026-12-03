@@ -26,9 +26,9 @@ FEEDS = [
 
 def clean_text(value):
     value = unescape(value or "")
-    value = re.sub(r"<(script|style)[^>]*>.*?</\\1>", " ", value, flags=re.I | re.S)
+    value = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", value, flags=re.I | re.S)
     value = re.sub(r"<[^>]+>", " ", value)
-    return re.sub(r"\\s+", " ", value).strip()[:1200]
+    return re.sub(r"\s+", " ", value).strip()[:1200]
 
 def child_text(element, names):
     for child in element.iter():
@@ -122,7 +122,7 @@ def main():
             errors.append(f'{feed["name"]}: {type(exc).__name__}: {exc}')
 
     pending.sort(key=lambda item: item.get("publishedAt", ""), reverse=True)
-    PENDING_FILE.write_text(json.dumps(pending, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    PENDING_FILE.write_text(json.dumps(pending, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"New draft entries: {added}; total pending: {len(pending)}")
     if errors:
         print("Feed warnings:")
