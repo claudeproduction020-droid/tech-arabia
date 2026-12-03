@@ -11,7 +11,7 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 2,
+    "aiAttempts": 3,
     "aiStatus": "error",
     "aiError": "Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
   },
@@ -27,7 +27,7 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 2,
+    "aiAttempts": 3,
     "aiStatus": "error",
     "aiError": "Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
   },
@@ -43,7 +43,7 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 2,
+    "aiAttempts": 3,
     "aiStatus": "error",
     "aiError": "Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
   },
@@ -59,7 +59,7 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 2,
+    "aiAttempts": 3,
     "aiStatus": "error",
     "aiError": "Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
   },
@@ -75,9 +75,22 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 2,
+    "aiAttempts": 3,
     "aiStatus": "error",
     "aiError": "Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+  },
+  {
+    "id": "draft-d6b6a32a1b442e60",
+    "title": "The latest AI news we announced in November 2026",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-03T17:00:00Z",
+    "sourceName": "Google AI",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-03T22:11:19.478095Z"
   },
   {
     "id": "draft-a874373c84227709",
