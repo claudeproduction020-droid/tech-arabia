@@ -1,0 +1,41 @@
+name: Collect technology news drafts
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-news-drafts
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Collect RSS and Atom entries
+        run: python scripts/fetch_news.py
+
+      - name: Save new drafts
+        run: |
+          if git diff --quiet -- pending-news.json; then
+            echo "No new drafts to save."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pending-news.json
+          git commit -m "Collect technology news drafts"
+          git push
