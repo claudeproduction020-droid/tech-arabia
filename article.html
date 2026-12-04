@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="مقالات وشروحات تقنية باللغة العربية على تكنولوجيا">
+<meta name="description" content="مقالات وشروحات تقنية باللغة العربية على تكنولوجيا">\n<link rel="canonical" href="https://tech-arabia-3gd.pages.dev/article.html">\n<link rel="icon" href="/favicon.svg" type="image/svg+xml">\n<meta property="og:type" content="article"><meta property="og:site_name" content="تكنولوجيا"><meta property="og:title" content="المقال | تكنولوجيا"><meta property="og:description" content="مقالات وشروحات تقنية باللغة العربية على تكنولوجيا"><meta property="og:url" content="https://tech-arabia-3gd.pages.dev/article.html"><meta property="og:image" content="https://tech-arabia-3gd.pages.dev/favicon.svg">\n<meta name="twitter:card" content="summary"><meta name="twitter:title" content="المقال | تكنولوجيا"><meta name="twitter:description" content="مقالات وشروحات تقنية باللغة العربية على تكنولوجيا"><meta name="twitter:image" content="https://tech-arabia-3gd.pages.dev/favicon.svg">
 <meta name="theme-color" content="#101827"><title>المقال | تكنولوجيا</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#172033;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.9}
@@ -24,7 +24,7 @@ main{padding:30px 0}.back{color:#2563eb;text-decoration:none;font-weight:700}.ar
   const articles=await response.json();
   const a=articles.find(item=>item.id===id);
   if(!a){box.innerHTML='<h1>المقال غير موجود</h1><p><a href="index.html">العودة إلى الرئيسية</a></p>';return;}
-  document.title=a.title+' | تكنولوجيا';
+  document.title=a.title+' | تكنولوجيا';\n  const canonical=document.querySelector('link[rel=canonical]');if(canonical)canonical.href='https://tech-arabia-3gd.pages.dev/article.html?id='+encodeURIComponent(a.id);\n  const meta=(name,content)=>{let el=document.querySelector('meta[name=\"'+name+'\"]');if(!el){el=document.createElement('meta');el.name=name;document.head.append(el);}el.content=content;};\n  const prop=(name,content)=>{let el=document.querySelector('meta[property=\"'+name+'\"]');if(!el){el=document.createElement('meta');el.setAttribute('property',name);document.head.append(el);}el.content=content;};\n  meta('description',a.excerpt);meta('twitter:title',a.title+' | تكنولوجيا');meta('twitter:description',a.excerpt);prop('og:title',a.title+' | تكنولوجيا');prop('og:description',a.excerpt);prop('og:url','https://tech-arabia-3gd.pages.dev/article.html?id='+encodeURIComponent(a.id));\n  const ld=document.createElement('script');ld.type='application/ld+json';ld.textContent=JSON.stringify({\"@context\":\"https://schema.org\",\"@type\":\"Article\",headline:a.title,description:a.excerpt,datePublished:undefined,author:{\"@type\":\"Organization\",name:\"تكنولوجيا\"},publisher:{\"@type\":\"Organization\",name:\"تكنولوجيا\"},mainEntityOfPage:\"https://tech-arabia-3gd.pages.dev/article.html?id=\"+encodeURIComponent(a.id)});document.head.append(ld);
   box.innerHTML='<div class="category"></div><h1></h1><div class="date"></div><p class="excerpt"></p><div class="content"></div><p class="note">هذا محتوى توعوي عام. الأخبار العاجلة والمعلومات المتغيرة تحتاج إلى مصادر وتواريخ تحقق واضحة.</p>';
   box.querySelector('.category').textContent=a.category;
   box.querySelector('h1').textContent=a.title;
