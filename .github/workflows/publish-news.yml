@@ -66,6 +66,8 @@ jobs:
               raise SystemExit("The Arabic title appears to be duplicated; provide it once.")
           if "https://" not in draft.get("sourceUrl", ""):
               raise SystemExit("A valid original HTTPS source is required.")
+          if draft.get("imageUrl") and not draft["imageUrl"].startswith("https://"):
+              raise SystemExit("The news image must use HTTPS.")
           news = json.loads(Path("production/news.json").read_text(encoding="utf-8"))
           if any(n.get("id") == draft["id"] for n in news):
               raise SystemExit("This ID already exists in production news.")
@@ -137,6 +139,10 @@ jobs:
               "publishedAt": draft.get("publishedAt"),
               "sourceName": draft.get("sourceName", ""),
               "sourceUrl": draft["sourceUrl"],
+              "content": draft.get("content", ""),
+              "imageUrl": draft.get("imageUrl", ""),
+              "imageAlt": draft.get("imageAlt", title),
+              "imageCredit": draft.get("imageCredit", ""),
               "published": True,
               "reviewStatus": "published"
           }
