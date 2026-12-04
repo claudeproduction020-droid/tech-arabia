@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-# أضف رابط sitemap.xml بعد اعتماد عنوان الموقع النهائي.
+Sitemap: https://tech-arabia-3gd.pages.dev/sitemap.xml
