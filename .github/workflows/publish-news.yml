@@ -15,14 +15,6 @@ on:
         description: "معرّف المسودة المقبولة من لوحة المراجعة"
         required: true
         type: string
-      title_ar:
-        description: "عنوان الخبر النهائي باللغة العربية"
-        required: true
-        type: string
-      summary_ar:
-        description: "ملخص الخبر النهائي باللغة العربية"
-        required: true
-        type: string
       final_confirmation:
         description: "للنشر الفعلي فقط: اكتب نشر للتأكيد النهائي"
         required: true
@@ -53,8 +45,6 @@ jobs:
       - name: Validate without changing production
         env:
           DRAFT_ID: ${{ inputs.draft_id }}
-          TITLE_AR: ${{ inputs.title_ar }}
-          SUMMARY_AR: ${{ inputs.summary_ar }}
         run: |
           python - <<'PY'
           import json, os
@@ -68,10 +58,10 @@ jobs:
               raise SystemExit("Only accepted drafts can pass validation.")
           if draft.get("published") is True:
               raise SystemExit("This draft is already marked published.")
-          title = os.environ["TITLE_AR"].strip()
-          summary = os.environ["SUMMARY_AR"].strip()
+          title = (draft.get("arabicTitle") or "").strip()
+          summary = (draft.get("arabicSummary") or "").strip()
           if len(title) < 8 or len(summary) < 40:
-              raise SystemExit("Please provide a meaningful Arabic title and summary.")
+              raise SystemExit("The accepted draft must contain a valid Arabic title and summary.")
           if len(title) % 2 == 0 and title[:len(title)//2] == title[len(title)//2:]:
               raise SystemExit("The Arabic title appears to be duplicated; provide it once.")
           if "https://" not in draft.get("sourceUrl", ""):
@@ -79,8 +69,8 @@ jobs:
           news = json.loads(Path("production/news.json").read_text(encoding="utf-8"))
           if any(n.get("id") == draft["id"] for n in news):
               raise SystemExit("This ID already exists in production news.")
-          print(f"TITLE_AR: {title}")
-          print(f"SUMMARY_AR: {summary}")
+          print(f"Validated Arabic title from accepted draft: {title}")
+          print(f"Validated Arabic summary length: {len(summary)} characters")
           print("DRY RUN PASSED: accepted draft and Arabic fields validated.")
           print("No files were changed and nothing was published.")
           PY
@@ -102,8 +92,6 @@ jobs:
       - name: Verify accepted draft and add Arabic article to production
         env:
           DRAFT_ID: ${{ inputs.draft_id }}
-          TITLE_AR: ${{ inputs.title_ar }}
-          SUMMARY_AR: ${{ inputs.summary_ar }}
           CONFIRM: ${{ inputs.final_confirmation }}
         run: |
           python - <<'PY'
@@ -118,10 +106,10 @@ jobs:
               raise SystemExit("Only accepted drafts can be published.")
           if draft.get("published") is True:
               raise SystemExit("This draft is already marked published.")
-          title = os.environ["TITLE_AR"].strip()
-          summary = os.environ["SUMMARY_AR"].strip()
+          title = (draft.get("arabicTitle") or "").strip()
+          summary = (draft.get("arabicSummary") or "").strip()
           if len(title) < 8 or len(summary) < 40:
-              raise SystemExit("Please provide a meaningful Arabic title and summary.")
+              raise SystemExit("The accepted draft must contain a valid Arabic title and summary.")
           if len(title) % 2 == 0 and title[:len(title)//2] == title[len(title)//2:]:
               raise SystemExit("The Arabic title appears to be duplicated; provide it once.")
           if "https://" not in draft.get("sourceUrl", ""):
