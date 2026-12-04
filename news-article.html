@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="تفاصيل الخبر ومصدره الأصلي على Tech Arabia.">
+<meta name="description" content="تفاصيل الخبر ومصدره الأصلي على تكنولوجيا.">
 <meta name="theme-color" content="#101827">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<title>الخبر | Tech Arabia</title>
+<title>الخبر | تكنولوجيا</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#172033;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.9}.wrap{width:min(820px,92%);margin:auto}header{background:#fff;border-bottom:1px solid #e4eaf2;padding:18px 0}.brand{font-weight:900;font-size:25px;color:#101827;text-decoration:none}.brand span{color:#2563eb}main{padding:30px 0}.back{color:#2563eb;text-decoration:none;font-weight:700}.story{background:#fff;border:1px solid #e4eaf2;border-radius:18px;padding:clamp(20px,5vw,42px);margin-top:20px}.meta{color:#687386;font-size:13px}.category{color:#2563eb;font-weight:800}.story h1{font-size:clamp(27px,5vw,40px);line-height:1.4;margin:12px 0}.summary{font-size:19px;color:#536176;border-bottom:1px solid #e4eaf2;padding-bottom:20px}.content{font-size:18px;white-space:pre-line}.sourcebox{background:#eef4ff;border-radius:12px;padding:15px;margin-top:24px;font-size:14px}.sourcebox a{color:#1d4ed8;font-weight:800;overflow-wrap:anywhere}footer{padding:24px 0;background:#101827;color:#dbeafe;font-size:13px;margin-top:30px}
 </style>
@@ -14,7 +14,7 @@
 <body>
 <header><div class="wrap"><a class="brand" href="index.html">Tech <span>Arabia</span></a></div></header>
 <main class="wrap"><a class="back" href="news.html">← العودة إلى الأخبار</a><article class="story" id="story"><p>جارٍ تحميل الخبر…</p></article></main>
-<footer><div class="wrap">Tech Arabia — نوضح مصدر الخبر وتاريخ نشره.</div></footer>
+<footer><div class="wrap">تكنولوجيا — نوضح مصدر الخبر وتاريخ نشره.</div></footer>
 <script>
 (async()=>{
  const box=document.getElementById('story');
@@ -25,7 +25,7 @@
   const items=await response.json();
   const n=items.find(x=>x.id===id&&x.published===true);
   if(!n){box.textContent='الخبر غير موجود أو لم يُنشر بعد.';return;}
-  document.title=n.title+' | Tech Arabia';
+  document.title=n.title+' | تكنولوجيا';
   const category=document.createElement('div');category.className='category';category.textContent=n.category||'تقنية';
   const title=document.createElement('h1');title.textContent=n.title;
   const time=document.createElement('time');time.className='meta';time.dateTime=n.publishedAt;
