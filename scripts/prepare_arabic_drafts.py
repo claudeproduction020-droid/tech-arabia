@@ -61,6 +61,34 @@ def generate(api_key, item):
             raise ValueError("Gemini returned incomplete JSON fields")
     return result
 
+def quality_checks(item, result):
+    """Flag weak metadata for a human editor; never approve or publish."""
+    flags = []
+    title = result.get("arabicTitle", "").strip()
+    summary = result.get("arabicSummary", "").strip()
+    original_title = item.get("title", "").strip()
+    source_url = item.get("sourceUrl", "").strip()
+
+    if len(title) < 12 or len(title) > 140:
+        flags.append("عنوان عربي قصير جداً أو طويل")
+    if not any("\\u0600" <= ch <= "\\u06ff" for ch in title):
+        flags.append("العنوان لا يبدو عربياً")
+    if len(summary) < 60:
+        flags.append("الملخص قصير ويحتاج مراجعة")
+    if len(summary) > 650:
+        flags.append("الملخص طويل أكثر من اللازم")
+    if summary.lower() == original_title.lower():
+        flags.append("الملخص يكرر العنوان الأصلي")
+    promo_terms = ("subscribe", "watch now", "learn more", "get the latest", "portrait of", "photo of")
+    if any(term in (original_title + " " + item.get("summary", "")).lower() for term in promo_terms):
+        flags.append("بيانات RSS قد تكون ترويجية أو وصف صورة")
+    if not source_url.startswith("https://"):
+        flags.append("رابط المصدر يحتاج تحققاً")
+    if not item.get("summary", "").strip():
+        flags.append("وصف المصدر الأصلي غير متوفر")
+    return flags
+
+
 def main():
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
@@ -90,7 +118,7 @@ def main():
             item["published"] = False
             item.pop("aiError", None)
             completed += 1
-            print("Prepared Arabic draft:", item.get("id", "unknown"))
+            print("Prepared Arabic draft:", item.get("id", "unknown"), "| editorial flags:", len(flags))
         except (urllib.error.HTTPError, urllib.error.URLError, RuntimeError, KeyError, ValueError, json.JSONDecodeError) as exc:
             item["aiStatus"] = "error"
             item["aiError"] = str(exc)[:600]
