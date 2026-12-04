@@ -84,7 +84,7 @@ jobs:
           }
           news.append(article)
           news.sort(key=lambda n: n.get("publishedAt", ""), reverse=True)
-          path.write_text(json.dumps(news, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          path.write_text(json.dumps(news, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
           print("Approved Arabic news item added to main/news.json.")
           PY
       - name: Commit and push to production main
