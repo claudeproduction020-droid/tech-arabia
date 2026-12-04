@@ -71,8 +71,16 @@ def quality_checks(item, result):
 
     if len(title) < 12 or len(title) > 140:
         flags.append("عنوان عربي قصير جداً أو طويل")
-    if not any("\u0600" <= ch <= "\u06ff" for ch in title):
-        flags.append("العنوان لا يبدو عربياً")
+    arabic_chars = sum("\u0600" <= ch <= "\u06ff" for ch in title)
+    if not title or arabic_chars / max(len(title), 1) < 0.25:
+        flags.append("العنوان لا يبدو عربياً بما يكفي")
+
+    if len(original_title) < 8:
+        flags.append("العنوان الأصلي قصير ويحتاج تحققاً")
+    if not summary or summary.count(".") + summary.count("؟") + summary.count("!") == 0:
+        flags.append("الملخص يحتاج صياغة جمل واضحة")
+    if result.get("editorialNote", "").strip().lower() in ("none", "لا شيء", "لا توجد"):
+        flags.append("ملاحظة المراجع لا تشير إلى نقاط تحقق محددة")
     if len(summary) < 60:
         flags.append("الملخص قصير ويحتاج مراجعة")
     if len(summary) > 650:
