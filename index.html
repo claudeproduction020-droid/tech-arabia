@@ -165,6 +165,19 @@ box-shadow:0 8px 24px #0005,inset 0 1px 0 #ffffff08!important;
 .story,.article{border:1px solid #398bff55!important;border-radius:22px;box-shadow:0 12px 38px #0007,inset 0 1px 0 #ffffff08!important}
 @media(max-width:700px){main.wrap>section,#latest-news,#latest,#ai,#devices,#guides,#about{padding:14px;border-radius:16px;margin:20px 0 24px}}
 
+
+/* Top navigation: each section gets its own subtle color frame */
+header nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header nav a{display:inline-flex;align-items:center;justify-content:center;padding:7px 12px;border:1px solid #334052;border-radius:10px;background:#111821;color:#dce5ee!important;transition:transform .18s ease,background .18s ease,box-shadow .18s ease}
+header nav a:nth-child(1){border-color:#398bff88;box-shadow:inset 0 0 0 1px #398bff12}
+header nav a:nth-child(2){border-color:#9b7bff88;box-shadow:inset 0 0 0 1px #9b7bff12}
+header nav a:nth-child(3){border-color:#2dd4bf88;box-shadow:inset 0 0 0 1px #2dd4bf12}
+header nav a:nth-child(4){border-color:#f2b65d88;box-shadow:inset 0 0 0 1px #f2b65d12}
+header nav a:nth-child(5){border-color:#ec72b788;box-shadow:inset 0 0 0 1px #ec72b712}
+header nav a:nth-child(6){border-color:#7895b888;box-shadow:inset 0 0 0 1px #7895b812}
+header nav a:hover{transform:translateY(-2px);background:#1a2533!important;box-shadow:0 0 14px #398bff18}
+@media(max-width:700px){header nav{justify-content:center;gap:6px}header nav a{padding:6px 9px;font-size:12px}}
+
 </style>
 </head>
 <body><div class="bubble-scene" id="bubble-scene" aria-hidden="true"></div><div class="top"><div class="wrap">بوابتك العربية إلى عالم التقنية والابتكار</div></div>
