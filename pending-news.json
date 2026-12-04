@@ -797,7 +797,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-d0e9259108e0dd67",
@@ -810,7 +813,14 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "arabicTitle": "مسؤول في إنفيديا يتحدث عن البنية التحتية للوكلاء الآمنين",
+    "arabicSummary": "أشار جوستين بويطانو نائب الرئيس في إنفيديا إلى أهمية بناء بنية تحتية آمنة وموثوقة لعمل وكلاء الذكاء الاصطناعي في مختلف القطاعات. جاء ذلك خلال مشاركته في مؤتمر إنفيديا GTC بواشنطن العاصمة.",
+    "editorialNote": "تم الاعتماد حصراً على ملخص RSS المتاح نظراً لعدم توفر النص الكامل للمقال، ويُفضل مراجعة المقال الأصلي للتحقق من كافة التفاصيل.",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-1f282b975e7eca92",
@@ -823,7 +833,14 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "arabicTitle": "نفيديا تعلن عن خطط للحوسبة الفضائية بنظام Vera Rubin",
+    "arabicSummary": "أعلن إيان باك من شركة نفيديا خلال مؤتمر GTC في واشنطن أن الشركة تخطط لإطلاق نظام الحوسبة Vera Rubin إلى المدار بالتعاون مع سبيس إكس في عام 2027. وذكر المصدر أن النظام الجديد أعيد تصميمه ليناسب الحوسبة المدارية.",
+    "editorialNote": "يجب التحقق من النص الأصلي للمقال لضمان دقة تفاصيل التعاون مع سبيس إكس ومواعيد الإطلاق نظراً لاختصار البيانات الواردة في موجز RSS.",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-38c35aacca94d0ae",
@@ -836,7 +853,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-44bff40c9fe9a872",
@@ -849,7 +869,16 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T21:09:51.911527Z"
+    "collectedAt": "2026-12-03T21:09:51.911527Z",
+    "aiAttempts": 1,
+    "arabicTitle": "CellGemma: التنبؤ باستجابات الخلايا لتسريع أبحاث السرطان",
+    "arabicSummary": "أعلنت Google DeepMind عن نموذج CellGemma الذي يهدف إلى التنبؤ باستجابات الخلايا للمساعدة في تسريع أبحاث السرطان. لم تفصل البيانات الواردة مزيداً من التفاصيل التقنية حول آلية عمل النموذج.",
+    "editorialNote": "الوصف الوارد في بيانات RSS فارغ تماماً، ولا توجد تفاصيل كافية حول المحتوى الأصلي بخلاف العنوان واسم المصدر، لذا يجب مراجعة المقال الأصلي على الرابط المرفق للتحقق من كافة التفاصيل قبل النشر النهائي.",
+    "editorialFlags": [
+      "وصف المصدر الأصلي غير متوفر"
+    ],
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-8865f1872d6a4d13",
