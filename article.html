@@ -2,8 +2,8 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="مقالات وشروحات تقنية باللغة العربية على Tech Arabia">
-<meta name="theme-color" content="#101827"><title>المقال | Tech Arabia</title>
+<meta name="description" content="مقالات وشروحات تقنية باللغة العربية على تكنولوجيا">
+<meta name="theme-color" content="#101827"><title>المقال | تكنولوجيا</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#172033;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.9}
 .wrap{width:min(850px,92%);margin:auto}header{background:#fff;border-bottom:1px solid #e4eaf2;padding:18px 0}.brand{font-weight:900;font-size:25px;color:#101827;text-decoration:none}.brand span{color:#2563eb}
@@ -12,7 +12,7 @@ main{padding:30px 0}.back{color:#2563eb;text-decoration:none;font-weight:700}.ar
 </head>
 <body><header><div class="wrap"><a class="brand" href="index.html">Tech <span>Arabia</span></a></div></header>
 <main class="wrap"><a class="back" href="index.html">← العودة إلى الرئيسية</a><article class="article" id="article"><p>جارٍ تحميل المقال…</p></article></main>
-<footer><div class="wrap">Tech Arabia — محتوى تقني باللغة العربية</div></footer>
+<footer><div class="wrap">تكنولوجيا — محتوى تقني باللغة العربية</div></footer>
 <script>
 (async()=>{
  const box=document.getElementById('article');
@@ -24,7 +24,7 @@ main{padding:30px 0}.back{color:#2563eb;text-decoration:none;font-weight:700}.ar
   const articles=await response.json();
   const a=articles.find(item=>item.id===id);
   if(!a){box.innerHTML='<h1>المقال غير موجود</h1><p><a href="index.html">العودة إلى الرئيسية</a></p>';return;}
-  document.title=a.title+' | Tech Arabia';
+  document.title=a.title+' | تكنولوجيا';
   box.innerHTML='<div class="category"></div><h1></h1><div class="date"></div><p class="excerpt"></p><div class="content"></div><p class="note">هذا محتوى توعوي عام. الأخبار العاجلة والمعلومات المتغيرة تحتاج إلى مصادر وتواريخ تحقق واضحة.</p>';
   box.querySelector('.category').textContent=a.category;
   box.querySelector('h1').textContent=a.title;
