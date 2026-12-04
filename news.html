@@ -45,6 +45,12 @@ header{background:#202a36;border-color:#3a4859}.brand{color:#f3f6fa}.back{color:
 footer{background:linear-gradient(120deg,#202a36,#2c3d50)}
 
 
+/* Technology editorial card refinement */
+.item{background:linear-gradient(145deg,#e9eef3,#e2e9f0);transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease}
+.item-image{transition:transform .45s ease,filter .3s ease;filter:saturate(.94) contrast(1.02)}
+.item:hover .item-image{transform:scale(1.025);filter:saturate(1.12) contrast(1.04)}
+.item h2{color:#26384a}.item p{color:#50657b}
+.item-image{overflow:hidden}
 /* Slightly deeper gray-blue news frames */
 .item{background:#e9eef3;border-color:#cbd6e1}
 .item-image{background:linear-gradient(135deg,#cbd6e1,#aebfd0)}
@@ -75,7 +81,7 @@ function render(){
  if(!items.length){const p=document.createElement('p');p.className='empty';p.textContent=allNews.length?'لا توجد أخبار تطابق بحثك.':'لا توجد أخبار موثقة منشورة بعد. نضيف الخبر هنا بعد التحقق من مصدره وتاريخ نشره.';box.append(p);return;}
  items.sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt));
  for(const n of items){const card=document.createElement('article');card.className='item';
- if(n.imageUrl&&/^https:\/\//.test(n.imageUrl)){const img=document.createElement('img');img.className='item-image';img.src=n.imageUrl;img.alt=n.imageAlt||n.title||'صورة الخبر';img.loading='lazy';img.decoding='async';img.onerror=()=>{img.onerror=null;img.src='https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85';};card.append(img);}\n const meta=document.createElement('div');meta.className='meta';
+ if(n.imageUrl&&/^https:\/\//.test(n.imageUrl)){const img=document.createElement('img');img.className='item-image';img.src=n.imageUrl;img.alt=n.imageAlt||n.title||'صورة الخبر';img.loading='lazy';img.decoding='async';img.onerror=()=>{img.onerror=null;const techFallbacks=['https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85'];img.src=techFallbacks[Math.floor(Math.random()*techFallbacks.length)];};card.append(img);}\n const meta=document.createElement('div');meta.className='meta';
  const cat=document.createElement('span');cat.className='category';cat.textContent=n.category||'تقنية';
  const date=document.createElement('time');date.dateTime=n.publishedAt;date.textContent=dateLabel(n.publishedAt);
  meta.append(cat,date);
