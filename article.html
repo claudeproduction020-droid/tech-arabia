@@ -56,10 +56,10 @@ main{padding:30px 0}.back{color:#2563eb;text-decoration:none;font-weight:700}.ar
  }catch(e){box.innerHTML='<h1>تعذر تحميل المقال</h1><p>يرجى المحاولة لاحقاً.</p>';}
 })();
 
-const readingText=document.querySelector(".content");
+function getReadingText(){return document.querySelector(".content");}
 let readingSize=18;
 const sizeStatus=document.getElementById("text-size-status");
-function updateReadingSize(){if(readingText)readingText.style.fontSize=readingSize+"px";sizeStatus.textContent=readingSize===18?"الحجم الافتراضي":"حجم النص "+readingSize+"px";}
+function updateReadingSize(){const readingText=getReadingText();if(readingText)readingText.style.fontSize=readingSize+"px";sizeStatus.textContent=readingSize===18?"الحجم الافتراضي":"حجم النص "+readingSize+"px";}
 document.getElementById("text-smaller").addEventListener("click",()=>{readingSize=Math.max(16,readingSize-1);updateReadingSize();});
 document.getElementById("text-larger").addEventListener("click",()=>{readingSize=Math.min(24,readingSize+1);updateReadingSize();});
 document.getElementById("text-reset").addEventListener("click",()=>{readingSize=18;updateReadingSize();});
