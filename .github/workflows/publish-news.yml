@@ -3,6 +3,14 @@ name: Publish an approved Tech Arabia news draft
 on:
   workflow_dispatch:
     inputs:
+      mode:
+        description: "اختبار آمن أو نشر فعلي"
+        required: true
+        type: choice
+        options:
+          - dry_run
+          - publish
+        default: dry_run
       draft_id:
         description: "معرّف المسودة المقبولة من لوحة المراجعة"
         required: true
@@ -16,7 +24,7 @@ on:
         required: true
         type: string
       final_confirmation:
-        description: "اكتب نشر للتأكيد النهائي على النشر العام"
+        description: "للنشر الفعلي فقط: اكتب نشر للتأكيد النهائي"
         required: true
         type: string
 
@@ -28,8 +36,53 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  dry-run:
+    if: ${{ inputs.mode == 'dry_run' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout review queue
+        uses: actions/checkout@v4
+        with:
+          ref: news-drafts
+          path: review-data
+      - name: Checkout production for read-only checks
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: production
+      - name: Validate without changing production
+        env:
+          DRAFT_ID: ${{ inputs.draft_id }}
+          TITLE_AR: ${{ inputs.title_ar }}
+          SUMMARY_AR: ${{ inputs.summary_ar }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          queue = json.loads(Path("review-data/pending-news.json").read_text(encoding="utf-8"))
+          matches = [n for n in queue if n.get("id") == os.environ["DRAFT_ID"].strip()]
+          if len(matches) != 1:
+              raise SystemExit("Draft missing or duplicate ID.")
+          draft = matches[0]
+          if draft.get("reviewStatus") != "accepted":
+              raise SystemExit("Only accepted drafts can pass validation.")
+          if draft.get("published") is True:
+              raise SystemExit("This draft is already marked published.")
+          title = os.environ["TITLE_AR"].strip()
+          summary = os.environ["SUMMARY_AR"].strip()
+          if len(title) < 8 or len(summary) < 40:
+              raise SystemExit("Please provide a meaningful Arabic title and summary.")
+          if "https://" not in draft.get("sourceUrl", ""):
+              raise SystemExit("A valid original HTTPS source is required.")
+          news = json.loads(Path("production/news.json").read_text(encoding="utf-8"))
+          if any(n.get("id") == draft["id"] for n in news):
+              raise SystemExit("This ID already exists in production news.")
+          print("DRY RUN PASSED: accepted draft and Arabic fields validated.")
+          print("No files were changed and nothing was published.")
+          PY
+
   publish:
-    if: ${{ inputs.final_confirmation == 'نشر' }}
+    if: ${{ inputs.mode == 'publish' && inputs.final_confirmation == 'نشر' }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout review queue
