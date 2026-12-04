@@ -31,7 +31,9 @@
 :root{--bg:#edf1f5;--ink:#1d2938;--muted:#687789;--blue:#477daf;--dark:#202a36;--line:#d8e0e8}
 body{background:radial-gradient(ellipse at 85% 0%,#dce5ee 0,transparent 35%),#edf1f5;color:#1d2938}
 header, .reading-tools{background:#202a36;border-color:#3a4859;color:#dce5ee}.brand{color:#f3f6fa}
-.back{background:#34465b;color:#b9d0e5}.story{background:#f9fafb;border-color:#d8e0e8;box-shadow:0 12px 38px #273a4d0d}
+.back{background:#34465b;color:#b9d0e5}.story{background:linear-gradient(145deg,#f9fafb,#edf2f6);border-color:#d8e0e8;box-shadow:0 12px 38px #273a4d0d;transition:box-shadow .25s ease}
+.hero-image{filter:saturate(.96) contrast(1.02);transition:filter .3s ease}
+.hero-image:hover{filter:saturate(1.1) contrast(1.04)}
 .category{background:#e4ebf2;color:#3d6388}.summary{color:#46586b;border-color:#d8e0e8}.content{color:#293849}
 .sourcebox{background:#e5ebf1;border-right-color:#547da4;color:#42576c}.sourcebox a{background:#d4e0eb;color:#345a7d}
 .reading-tools button{background:#34465b;border-color:#536579;color:#e4edf5}.reading-tools button:hover{background:#40566d}
@@ -64,7 +66,7 @@ footer{background:linear-gradient(120deg,#202a36,#2c3d50)}
   const title=document.createElement('h1');title.textContent=n.title;
   const time=document.createElement('time');time.className='meta';time.dateTime=n.publishedAt;
   const d=new Date(n.publishedAt);time.textContent=Number.isNaN(d.getTime())?'تاريخ غير متاح':new Intl.DateTimeFormat('ar',{dateStyle:'full'}).format(d);
-  const summary=document.createElement('p');summary.className='summary';summary.textContent=n.summary||'';\n  let figure=null;if(n.imageUrl&&/^https:\/\//.test(n.imageUrl)){figure=document.createElement('figure');figure.className='hero-figure';const img=document.createElement('img');img.className='hero-image';img.src=n.imageUrl;img.alt=n.imageAlt||n.title||'صورة الخبر';img.loading='eager';img.decoding='async';img.onerror=()=>{img.onerror=null;img.src='https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85';};figure.append(img);if(n.imageCredit){const caption=document.createElement('figcaption');caption.className='hero-caption';caption.textContent='الصورة: '+n.imageCredit;figure.append(caption);}}
+  const summary=document.createElement('p');summary.className='summary';summary.textContent=n.summary||'';\n  let figure=null;if(n.imageUrl&&/^https:\/\//.test(n.imageUrl)){figure=document.createElement('figure');figure.className='hero-figure';const img=document.createElement('img');img.className='hero-image';img.src=n.imageUrl;img.alt=n.imageAlt||n.title||'صورة الخبر';img.loading='eager';img.decoding='async';img.onerror=()=>{img.onerror=null;const techFallbacks=['https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85'];img.src=techFallbacks[Math.floor(Math.random()*techFallbacks.length)];};figure.append(img);if(n.imageCredit){const caption=document.createElement('figcaption');caption.className='hero-caption';caption.textContent='الصورة: '+n.imageCredit;figure.append(caption);}}
   const contentText=typeof n.content==='string'?n.content.trim():'';
   const content=contentText&&contentText!==String(n.summary||'').trim()?document.createElement('div'):null;
   if(content){content.className='content';content.textContent=contentText;}
