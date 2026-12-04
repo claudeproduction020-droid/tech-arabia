@@ -60,10 +60,10 @@
  }catch(e){box.textContent='تعذر تحميل الخبر. يرجى المحاولة لاحقاً.';}
 })();
 
-const readingText=document.querySelector(".content");
+function getReadingText(){return document.querySelector(".content");}
 let readingSize=18;
 const sizeStatus=document.getElementById("text-size-status");
-function updateReadingSize(){if(readingText)readingText.style.fontSize=readingSize+"px";sizeStatus.textContent=readingSize===18?"الحجم الافتراضي":"حجم النص "+readingSize+"px";}
+function updateReadingSize(){const readingText=getReadingText();if(readingText)readingText.style.fontSize=readingSize+"px";sizeStatus.textContent=readingSize===18?"الحجم الافتراضي":"حجم النص "+readingSize+"px";}
 document.getElementById("text-smaller").addEventListener("click",()=>{readingSize=Math.max(16,readingSize-1);updateReadingSize();});
 document.getElementById("text-larger").addEventListener("click",()=>{readingSize=Math.min(24,readingSize+1);updateReadingSize();});
 document.getElementById("text-reset").addEventListener("click",()=>{readingSize=18;updateReadingSize();});
