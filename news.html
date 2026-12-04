@@ -39,7 +39,8 @@ footer{background:var(--dark);color:#dbeafe;padding:22px 0;font-size:13px}
 <header><div class="wrap head"><a class="brand" href="index.html">تكنولوجيا</a><a class="back" href="index.html">العودة إلى الرئيسية ←</a></div></header>
 <main class="wrap">
 <section class="intro"><h1>آخر الأخبار التقنية</h1><p>متابعة للأخبار مع تاريخ النشر والمصدر الأصلي، لتمييز المعلومة الموثوقة من المحتوى غير المؤكد.</p></section>
-<div class="tools"><input id="search" type="search" placeholder="ابحث في الأخبار…" aria-label="البحث في الأخبار"><select id="category" aria-label="تصفية حسب القسم"><option value="">كل الأقسام</option></select></div>
+<div class="tools"><input id="search" type="search" placeholder="اكتب كلمة وستظهر النتائج مباشرة…" aria-label="البحث المباشر في الأخبار"><select id="category" aria-label="تصفية حسب القسم"><option value="">كل الأقسام</option></select></div>
+<p id="result-count" class="meta" aria-live="polite">تظهر الأخبار المطابقة أثناء الكتابة أو تغيير القسم.</p>
 <section class="list" id="news" aria-live="polite"><p class="empty">جارٍ تحميل الأخبار…</p></section>
 </main>
 <footer><div class="wrap">تكنولوجيا — نذكر المصدر والتاريخ مع كل خبر منشور.</div></footer>
@@ -48,12 +49,14 @@ let allNews=[];
 const box=document.getElementById('news');
 const search=document.getElementById('search');
 const category=document.getElementById('category');
+const resultCount=document.getElementById('result-count');
 function dateLabel(value){const d=new Date(value);return Number.isNaN(d.getTime())?'تاريخ غير متاح':new Intl.DateTimeFormat('ar',{dateStyle:'medium'}).format(d);}
 function render(){
  const q=search.value.trim().toLocaleLowerCase('ar');
  const c=category.value;
  const items=allNews.filter(n=>n.published===true&&(!c||n.category===c)&&(!q||[n.title,n.summary,n.category,n.sourceName].join(' ').toLocaleLowerCase('ar').includes(q)));
  box.replaceChildren();
+ resultCount.textContent=items.length===1?'خبر واحد مطابق':items.length+' أخبار مطابقة';
  if(!items.length){const p=document.createElement('p');p.className='empty';p.textContent=allNews.length?'لا توجد أخبار تطابق بحثك.':'لا توجد أخبار موثقة منشورة بعد. نضيف الخبر هنا بعد التحقق من مصدره وتاريخ نشره.';box.append(p);return;}
  items.sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt));
  for(const n of items){const card=document.createElement('article');card.className='item';
