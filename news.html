@@ -16,7 +16,7 @@
 header{background:#fff;border-bottom:1px solid var(--line)}.head{padding:18px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font-size:25px;font-weight:900;color:var(--dark)}.brand span{color:var(--blue)}.back{color:var(--blue);font-weight:700}
 main{padding:30px 0 55px}.intro{background:linear-gradient(125deg,#111c35,#1d4ed8);color:#fff;padding:28px;border-radius:18px;margin-bottom:24px}.intro h1{margin:0 0 8px;font-size:clamp(26px,5vw,38px)}.intro p{margin:0;color:#dbeafe}
 .tools{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.tools input,.tools select{font:inherit;border:1px solid var(--line);border-radius:10px;padding:11px 13px;background:#fff}.tools input{flex:1;min-width:190px}
-.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}.meta{font-size:13px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}.category{color:var(--blue);font-weight:800}.item h2{font-size:20px;line-height:1.5;margin:9px 0}.item p{color:#536176;margin:0 0 12px}.source{font-size:13px;color:var(--muted)}.read{display:inline-block;color:var(--blue);font-weight:800;margin-top:10px}.empty{background:#fff;border:1px dashed #b8c7dc;border-radius:14px;padding:24px;text-align:center;color:#536176;grid-column:1/-1}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}.item-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:11px;margin-bottom:13px;background:#edf2f7}.meta{font-size:13px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}.category{color:var(--blue);font-weight:800}.item h2{font-size:20px;line-height:1.5;margin:9px 0}.item p{color:#536176;margin:0 0 12px}.source{font-size:13px;color:var(--muted)}.read{display:inline-block;color:var(--blue);font-weight:800;margin-top:10px}.empty{background:#fff;border:1px dashed #b8c7dc;border-radius:14px;padding:24px;text-align:center;color:#536176;grid-column:1/-1}
 footer{background:var(--dark);color:#dbeafe;padding:22px 0;font-size:13px}
 @media(max-width:650px){.list{grid-template-columns:1fr}.head{align-items:flex-start;flex-direction:column}}
 
@@ -60,7 +60,7 @@ function render(){
  if(!items.length){const p=document.createElement('p');p.className='empty';p.textContent=allNews.length?'لا توجد أخبار تطابق بحثك.':'لا توجد أخبار موثقة منشورة بعد. نضيف الخبر هنا بعد التحقق من مصدره وتاريخ نشره.';box.append(p);return;}
  items.sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt));
  for(const n of items){const card=document.createElement('article');card.className='item';
- const meta=document.createElement('div');meta.className='meta';
+ if(n.imageUrl&&/^https:\/\//.test(n.imageUrl)){const img=document.createElement('img');img.className='item-image';img.src=n.imageUrl;img.alt=n.imageAlt||n.title||'صورة الخبر';img.loading='lazy';img.decoding='async';card.append(img);}\n const meta=document.createElement('div');meta.className='meta';
  const cat=document.createElement('span');cat.className='category';cat.textContent=n.category||'تقنية';
  const date=document.createElement('time');date.dateTime=n.publishedAt;date.textContent=dateLabel(n.publishedAt);
  meta.append(cat,date);
