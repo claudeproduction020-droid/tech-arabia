@@ -58,7 +58,7 @@ jobs:
           summary = (draft.get("arabicSummary") or "").strip()
           scope_text = " ".join([title, summary, str(draft.get("category", "")), str(draft.get("content", ""))])
           tech_terms = re.compile(
-              r"\\b(ai|artificial intelligence|technology|tech|software|hardware|cybersecurity|cyber|cloud|chip|semiconductor|processor|robot|smartphone|internet|telecom|data|privacy|encryption|algorithm|openai|google|nvidia|microsoft|apple|gemini|gpt)\\b|"
+              r"\b(ai|artificial intelligence|technology|tech|software|hardware|cybersecurity|cyber|cloud|chip|semiconductor|processor|robot|smartphone|internet|telecom|data|privacy|encryption|algorithm|openai|google|nvidia|microsoft|apple|gemini|gpt)\b|"
               r"(تقني|تكنولوجيا|ذكاء اصطناعي|سيبراني|برمجيات|أجهزة|رقائق|معالج|هاتف|اتصالات|إنترنت|بيانات|خصوصية|تشفير|خوارزمية|منصة رقمية|حوسبة|روبوت|نموذج لغوي)",
               re.I
           )
@@ -129,7 +129,7 @@ jobs:
           summary = (draft.get("arabicSummary") or "").strip()
           scope_text = " ".join([title, summary, str(draft.get("category", "")), str(draft.get("content", ""))])
           tech_terms = re.compile(
-              r"\\b(ai|artificial intelligence|technology|tech|software|hardware|cybersecurity|cyber|cloud|chip|semiconductor|processor|robot|smartphone|internet|telecom|data|privacy|encryption|algorithm|openai|google|nvidia|microsoft|apple|gemini|gpt)\\b|"
+              r"\b(ai|artificial intelligence|technology|tech|software|hardware|cybersecurity|cyber|cloud|chip|semiconductor|processor|robot|smartphone|internet|telecom|data|privacy|encryption|algorithm|openai|google|nvidia|microsoft|apple|gemini|gpt)\b|"
               r"(تقني|تكنولوجيا|ذكاء اصطناعي|سيبراني|برمجيات|أجهزة|رقائق|معالج|هاتف|اتصالات|إنترنت|بيانات|خصوصية|تشفير|خوارزمية|منصة رقمية|حوسبة|روبوت|نموذج لغوي)",
               re.I
           )
