@@ -9,5 +9,16 @@
     "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
     "published": true,
     "reviewStatus": "published"
+  },
+  {
+    "id": "draft-0578a492dd719d53",
+    "title": "OpenAI وAWS توسعان شراكتهما لتعزيز الأمن السيبراني وتشغيل الذكاء الاصطناعي",
+    "summary": "أعلنت OpenAI وAWS توسيع شراكتهما لتوفير نماذج للأمن السيبراني عبر Amazon Bedrock، وتقديم أرصدة سحابية للعملاء المؤهلين ودعم هندسي مشترك لمساعدة المؤسسات على تشغيل تطبيقات الذكاء الاصطناعي. وتشمل الخطوة أدوات لاكتشاف الثغرات الأمنية وتقييم الإصلاحات، مع بقاء قرارات المعالجة لدى فرق الأمن والمهندسين.",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-01T16:30:00Z",
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026",
+    "published": true,
+    "reviewStatus": "published"
   }
 ]
