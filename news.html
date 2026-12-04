@@ -19,6 +19,20 @@ main{padding:30px 0 55px}.intro{background:linear-gradient(125deg,#111c35,#1d4ed
 .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}.meta{font-size:13px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}.category{color:var(--blue);font-weight:800}.item h2{font-size:20px;line-height:1.5;margin:9px 0}.item p{color:#536176;margin:0 0 12px}.source{font-size:13px;color:var(--muted)}.read{display:inline-block;color:var(--blue);font-weight:800;margin-top:10px}.empty{background:#fff;border:1px dashed #b8c7dc;border-radius:14px;padding:24px;text-align:center;color:#536176;grid-column:1/-1}
 footer{background:var(--dark);color:#dbeafe;padding:22px 0;font-size:13px}
 @media(max-width:650px){.list{grid-template-columns:1fr}.head{align-items:flex-start;flex-direction:column}}
+
+/* Editorial UI polish */
+.wrap{width:min(1120px,94%)}main{padding-top:36px}
+.intro{position:relative;overflow:hidden;box-shadow:0 18px 45px rgba(22,55,120,.16);padding:clamp(26px,5vw,48px)}
+.intro:after{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(255,255,255,.15);border-radius:50%;left:-65px;top:-80px;box-shadow:0 0 0 28px rgba(255,255,255,.04),0 0 0 58px rgba(255,255,255,.03)}
+.intro h1{letter-spacing:-.5px}.tools{position:sticky;top:8px;z-index:3;background:rgba(244,247,251,.9);backdrop-filter:blur(12px);padding:10px;border:1px solid rgba(228,234,242,.8);border-radius:14px}
+.tools input:focus,.tools select:focus{outline:3px solid #bfdbfe;border-color:#2563eb}
+.list{gap:18px}.item{position:relative;overflow:hidden;padding:22px;box-shadow:0 5px 18px rgba(20,35,60,.035);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.item:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,#2563eb,#60a5fa);transform:scaleX(0);transform-origin:right;transition:transform .2s ease}
+.item:hover{transform:translateY(-4px);border-color:#c8d8f4;box-shadow:0 14px 30px rgba(20,35,60,.09)}.item:hover:before{transform:scaleX(1)}
+.item h2{letter-spacing:-.25px}.item p{line-height:1.8}.read{padding:7px 12px;border-radius:9px;background:#eff5ff}.read:hover{background:#dbeafe}
+@media(max-width:650px){main{padding-top:22px}.intro{border-radius:15px}.tools{position:static}.item{padding:18px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
 </style>
 </head>
 <body>
