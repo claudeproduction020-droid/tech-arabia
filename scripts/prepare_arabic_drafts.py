@@ -112,13 +112,18 @@ def main():
         try:
             result = generate(api_key, item)
             item.update(result)
-            item["aiStatus"] = "draft_ready"
+            flags = quality_checks(item, result)
+            item["editorialFlags"] = flags
+            item["aiStatus"] = "needs_editor_review" if flags else "draft_ready"
             item["aiModel"] = MODEL
             item["reviewStatus"] = "pending"
             item["published"] = False
             item.pop("aiError", None)
             completed += 1
             print("Prepared Arabic draft:", item.get("id", "unknown"), "| editorial flags:", len(flags))
+            if flags:
+                for flag in flags:
+                    print("  REVIEW:", flag)
         except (urllib.error.HTTPError, urllib.error.URLError, RuntimeError, KeyError, ValueError, json.JSONDecodeError) as exc:
             item["aiStatus"] = "error"
             item["aiError"] = str(exc)[:600]
