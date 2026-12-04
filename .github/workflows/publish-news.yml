@@ -76,9 +76,20 @@ jobs:
           PY
 
   publish:
-    if: ${{ inputs.mode == 'publish' && inputs.final_confirmation == 'نشر' }}
+    if: ${{ inputs.mode == 'publish' }}
     runs-on: ubuntu-latest
     steps:
+      - name: Verify final publication confirmation
+        env:
+          CONFIRM: ${{ inputs.final_confirmation }}
+        run: |
+          python - <<'PY'
+          import os, sys
+          if os.environ.get('CONFIRM', '').strip() != 'نشر':
+              print("Publication blocked: enter exactly نشر in the final confirmation field.")
+              sys.exit(1)
+          print("Final publication confirmation verified.")
+          PY
       - name: Checkout review queue
         uses: actions/checkout@v5
         with:
