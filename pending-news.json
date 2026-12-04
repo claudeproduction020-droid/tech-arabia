@@ -1,5 +1,23 @@
 [
   {
+    "id": "draft-a6f2c84b91d73e50",
+    "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "sourceName": "Google",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "summary": "Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices.",
+    "arabicTitle": "Google تطلق Gemini 4 Live بميزة المحادثة الصوتية والترجمة الفورية الأسرع",
+    "arabicSummary": "أعلنت Google عن Gemini 4 Live وGemini 4 Live Translate لتقديم محادثات صوتية وترجمة فورية أكثر سرعة وطبيعية. وتقول الشركة إن النموذج الصوتي الجديد يبدأ الرد خلال 0.39 ثانية، أي أسرع بأكثر من ثلاثة أضعاف من الجيل السابق، بينما تقلّص خدمة الترجمة زمن بدء الترجمة إلى أقل من ثانيتين وتدعم أكثر من 70 لغة.",
+    "content": "أعلنت Google في 2 ديسمبر 2026 عن إطلاق Gemini 4 Live وGemini 4 Live Translate، وهما نموذجان يركزان على تحسين التفاعل الصوتي المباشر والترجمة أثناء المحادثة. ووفقاً للشركة، يقلّص Gemini 4 Live زمن بدء الاستجابة الصوتية إلى نحو 0.39 ثانية، مع إمكانية رفع مستوى التفكير عند تنفيذ الطلبات متعددة الخطوات.\n\nوتضيف Google إلى النموذج إمكانات الفيديو الاستباقي، بحيث يستطيع المساعد تحليل بث مباشر من الكاميرا أو الشاشة والتنبيه إلى التغيّرات ذات الصلة دون انتظار سؤال جديد. كما تتيح أدوات المطورين أكثر من 2000 صوت جاهز، إلى جانب استنساخ صوت مخصص بضوابط للتحقق من الموافقة.\n\nأما Gemini 4 Live Translate فيستهدف جعل الترجمة الصوتية أقرب إلى إيقاع الحديث الطبيعي؛ إذ تقول Google إنه يخفض زمن بدء الترجمة من أكثر من ثلاث ثوانٍ إلى أقل من ثانيتين، ويدعم أكثر من 70 لغة مع تحسين التعامل مع الصدى. وبدأ طرح الميزات عبر تطبيق Gemini وGoogle Translate وGoogle Meet وبيئات المطورين، مع اختلاف التوفر بحسب المنتج والفئة.\n\nوتوضح الشركة أن تدفقات الصوت في النموذجين تتضمن علامة SynthID غير محسوسة للمساعدة في التعرف على الصوت المُنشأ بالذكاء الاصطناعي.",
+    "imageUrl": "https://eu-exstatic-vivofs.vivo.com/8Xa6evfY85lu15Pb/product/1772176161551/zip/img/wap/vivo-v70-with-gemini-live.png",
+    "imageAlt": "هاتف ذكي يعرض واجهة Gemini Live للمحادثة الصوتية والمساعدة البصرية المباشرة",
+    "imageCredit": "Vivo",
+    "published": false,
+    "reviewStatus": "pending",
+    "editorialNote": "صياغة عربية تحريرية مستندة إلى إعلان Google الرسمي. الصورة توضيحية من صفحة منتج Vivo وتُستخدم مع ذكر مصدرها؛ لا تمثل بالضرورة واجهة إصدار Gemini 4 Live نفسها."
+  },
+  {
     "id": "draft-d62c8719f3858e8c",
     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
     "category": "الذكاء الاصطناعي",
