@@ -39,6 +39,36 @@ jobs:
       - name: Collect RSS and Atom news
         run: python scripts/fetch_news.py
 
+      - name: Enforce technology-only editorial scope
+        run: |
+          python - <<'PY'
+          import json, re
+          from pathlib import Path
+          path = Path("pending-news.json")
+          items = json.loads(path.read_text(encoding="utf-8"))
+          tech = re.compile(
+              r"\b(ai|artificial intelligence|technology|tech|software|hardware|"
+              r"cybersecurity|cyber|cloud|chip|semiconductor|processor|robot|"
+              r"smartphone|internet|telecom|data|privacy|encryption|algorithm|"
+              r"openai|google|nvidia|microsoft|apple|gemini|gpt)\b|"
+              r"(تقني|تكنولوجيا|ذكاء اصطناعي|سيبراني|برمجيات|أجهزة|رقائق|"
+              r"معالج|هاتف|اتصالات|إنترنت|بيانات|خصوصية|تشفير|خوارزمية|"
+              r"منصة رقمية|حوسبة|روبوت|نموذج لغوي)",
+              re.I
+          )
+          kept, removed = [], []
+          for item in items:
+              text = " ".join(str(item.get(k, "")) for k in ("title", "summary", "category"))
+              if tech.search(text):
+                  kept.append(item)
+              else:
+                  removed.append(item.get("title", item.get("id", "untitled")))
+          path.write_text(json.dumps(kept, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          print(f"Technology-only filter: kept {len(kept)}, excluded {len(removed)} non-technology items.")
+          for title in removed:
+              print("Excluded:", title)
+          PY
+
       - name: Prepare Arabic drafts with Gemini
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_TECH_ARABIA_2026 }}
