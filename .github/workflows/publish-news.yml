@@ -47,13 +47,23 @@ jobs:
           DRAFT_ID: ${{ inputs.draft_id }}
         run: |
           python - <<'PY'
-          import json, os
+          import json, os, re
           from pathlib import Path
           queue = json.loads(Path("review-data/pending-news.json").read_text(encoding="utf-8"))
           matches = [n for n in queue if n.get("id") == os.environ["DRAFT_ID"].strip()]
           if len(matches) != 1:
               raise SystemExit("Draft missing or duplicate ID.")
           draft = matches[0]
+          title = (draft.get("arabicTitle") or "").strip()
+          summary = (draft.get("arabicSummary") or "").strip()
+          scope_text = " ".join([title, summary, str(draft.get("category", "")), str(draft.get("content", ""))])
+          tech_terms = re.compile(
+              r"\\b(ai|artificial intelligence|technology|tech|software|hardware|cybersecurity|cyber|cloud|chip|semiconductor|processor|robot|smartphone|internet|telecom|data|privacy|encryption|algorithm|openai|google|nvidia|microsoft|apple|gemini|gpt)\\b|"
+              r"(تقني|تكنولوجيا|ذكاء اصطناعي|سيبراني|برمجيات|أجهزة|رقائق|معالج|هاتف|اتصالات|إنترنت|بيانات|خصوصية|تشفير|خوارزمية|منصة رقمية|حوسبة|روبوت|نموذج لغوي)",
+              re.I
+          )
+          if not tech_terms.search(scope_text):
+              raise SystemExit("Publication blocked: this item is outside Tech Arabia's technology-only scope.")
           if draft.get("reviewStatus") != "accepted":
               raise SystemExit("Only accepted drafts can pass validation.")
           if draft.get("published") is True:
@@ -108,13 +118,23 @@ jobs:
           CONFIRM: ${{ inputs.final_confirmation }}
         run: |
           python - <<'PY'
-          import json, os
+          import json, os, re
           from pathlib import Path
           queue = json.loads(Path("review-data/pending-news.json").read_text(encoding="utf-8"))
           matches = [n for n in queue if n.get("id") == os.environ["DRAFT_ID"].strip()]
           if len(matches) != 1:
               raise SystemExit("Draft missing or duplicate ID.")
           draft = matches[0]
+          title = (draft.get("arabicTitle") or "").strip()
+          summary = (draft.get("arabicSummary") or "").strip()
+          scope_text = " ".join([title, summary, str(draft.get("category", "")), str(draft.get("content", ""))])
+          tech_terms = re.compile(
+              r"\\b(ai|artificial intelligence|technology|tech|software|hardware|cybersecurity|cyber|cloud|chip|semiconductor|processor|robot|smartphone|internet|telecom|data|privacy|encryption|algorithm|openai|google|nvidia|microsoft|apple|gemini|gpt)\\b|"
+              r"(تقني|تكنولوجيا|ذكاء اصطناعي|سيبراني|برمجيات|أجهزة|رقائق|معالج|هاتف|اتصالات|إنترنت|بيانات|خصوصية|تشفير|خوارزمية|منصة رقمية|حوسبة|روبوت|نموذج لغوي)",
+              re.I
+          )
+          if not tech_terms.search(scope_text):
+              raise SystemExit("Publication blocked: this item is outside Tech Arabia's technology-only scope.")
           if draft.get("reviewStatus") != "accepted":
               raise SystemExit("Only accepted drafts can be published.")
           if draft.get("published") is True:
