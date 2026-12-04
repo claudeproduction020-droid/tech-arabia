@@ -1,5 +1,57 @@
 [
   {
+    "id": "draft-458d16cbba8b2a9d",
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-04T00:35:52Z",
+    "sourceName": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-04T00:46:39.708188Z"
+  },
+  {
+    "id": "draft-e8cc8d69a1654c13",
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-04T00:14:12Z",
+    "sourceName": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-04T00:46:39.708188Z"
+  },
+  {
+    "id": "draft-bf8ca1f193d0a6c2",
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "category": "أجهزة وتقنيات",
+    "publishedAt": "2026-12-03T23:53:06Z",
+    "sourceName": "NVIDIA",
+    "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+    "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-04T00:46:39.708188Z"
+  },
+  {
+    "id": "draft-3a9595ec72d2a84a",
+    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+    "category": "أجهزة وتقنيات",
+    "publishedAt": "2026-12-03T23:41:53Z",
+    "sourceName": "NVIDIA",
+    "sourceUrl": "https://blogs.nvidia.com/blog/grid-data-centers/",
+    "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-04T00:46:39.708188Z"
+  },
+  {
     "id": "draft-b13ba83398a69013",
     "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
     "category": "الذكاء الاصطناعي",
