@@ -10,7 +10,13 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-04T00:46:39.708188Z"
+    "collectedAt": "2026-12-04T00:46:39.708188Z",
+    "aiAttempts": 1,
+    "arabicTitle": "تساؤلات في الشيوخ الأمريكي حول مصداقية الرئيس التنفيذي لشركة إنفيديا",
+    "arabicSummary": "واجه الرئيس التنفيذي لشركة إنفيديا جنسن هوانغ تشكيكاً من أعضاء مجلس الشيوخ من الحزبين بشأن تهريب الرقصات وعلاقاته الشخصية والسياسية. وقد تركزت الأسئلة على قضايا تتعلق بالصين وعلاقاته السابقة.",
+    "editorialNote": "النص مستند حصراً على ملخص RSS المتاح، ويُنصح بمراجعة المقال الأصلي للتحقق من تفاصيل جلسة الاستماع في مجلس الشيوخ.",
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-e8cc8d69a1654c13",
@@ -23,7 +29,13 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-04T00:46:39.708188Z"
+    "collectedAt": "2026-12-04T00:46:39.708188Z",
+    "aiAttempts": 1,
+    "arabicTitle": "تصريحات لوارن تطالب بملاحقة جنسن هوانغ قضائياً",
+    "arabicSummary": "ذكرت عضوة بارزة في مجلس الشيوخ أن جنسن هوانغ كذب أمام الكونغرس ويجب مقاضاته. وأشارت إلى أنها ستناقش مع زملائها إحالة هوانغ إلى وزارة العدل لاحتمال ملاحقته جنائياً.",
+    "editorialNote": "يجب مراجعة النص الأصلي للتحقق من تفاصيل التصريحات والسياق الكامل للاتهامات الموجهة من قبل السيناتور.",
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-bf8ca1f193d0a6c2",
@@ -36,7 +48,13 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-04T00:46:39.708188Z"
+    "collectedAt": "2026-12-04T00:46:39.708188Z",
+    "aiAttempts": 1,
+    "arabicTitle": "مسؤول في إنفيديا يرى شبكات الخوادم كحاسوب واحد",
+    "arabicSummary": "أشار جيلاد شاينر من شركة إنفيديا في جلسة بفعالية GTC واشنطن إلى أن مكونات مصانع الذكاء الخارق تشكل معاً وحدة حوسبة واحدة. وذكر أن الشبكات تربط رفوف الخوادم لتعمل كحاسوب متكامل.",
+    "editorialNote": "الوصف الوارد مقتضب، ويجب مراجعة النص الأصلي لمزيد من التفاصيل حول تصريحات جيلاد شاينر في GTC واشنطن.",
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-3a9595ec72d2a84a",
@@ -49,7 +67,13 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-04T00:46:39.708188Z"
+    "collectedAt": "2026-12-04T00:46:39.708188Z",
+    "aiAttempts": 1,
+    "arabicTitle": "نقاش من إنفيديا حول عمل مراكز البيانات مع شبكة الكهرباء",
+    "arabicSummary": "ناقش مسؤولان من شركة إنفيديا، هما فلاديمير تروي ووارن باركلي، كيفية عمل مراكز البيانات مع شبكة الكهرباء. وذكر وارن باركلي أن الجيل القادم يمكن أن يعمل بشكل يشبه مفتاح خفض الإضاءة بدلاً من مفتاح التشغيل والإيقاف التقليدي لتخفيف الطلب عند ضغط الشبكة.",
+    "editorialNote": "المعلومات الواردة مقتصرة على ملخص RSS القصير، ويلزم التحقق من المقال الأصلي للحصول على التفاصيل الكاملة لتصريحات مسؤولي إنفيديا.",
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-b13ba83398a69013",
@@ -412,7 +436,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-cb268dfcb2ffdabc",
