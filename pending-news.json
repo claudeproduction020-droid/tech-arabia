@@ -13,9 +13,11 @@
     "imageUrl": "https://eu-exstatic-vivofs.vivo.com/8Xa6evfY85lu15Pb/product/1772176161551/zip/img/wap/vivo-v70-with-gemini-live.png",
     "imageAlt": "هاتف ذكي يعرض واجهة Gemini Live للمحادثة الصوتية والمساعدة البصرية المباشرة",
     "imageCredit": "Vivo",
-    "published": false,
-    "reviewStatus": "pending",
-    "editorialNote": "صياغة عربية تحريرية مستندة إلى إعلان Google الرسمي. الصورة توضيحية من صفحة منتج Vivo وتُستخدم مع ذكر مصدرها؛ لا تمثل بالضرورة واجهة إصدار Gemini 4 Live نفسها."
+    "published": true,
+    "reviewStatus": "published",
+    "editorialNote": "صياغة عربية تحريرية مستندة إلى إعلان Google الرسمي. الصورة توضيحية من صفحة منتج Vivo وتُستخدم مع ذكر مصدرها؛ لا تمثل بالضرورة واجهة إصدار Gemini 4 Live نفسها.",
+    "publishedTo": "main",
+    "publishedCommit": "606a915de1830d07e9fb255dadb09de8327c573f"
   },
   {
     "id": "draft-d62c8719f3858e8c",
