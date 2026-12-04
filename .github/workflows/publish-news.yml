@@ -41,12 +41,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout review queue
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: news-drafts
           path: review-data
       - name: Checkout production for read-only checks
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: main
           path: production
@@ -72,11 +72,15 @@ jobs:
           summary = os.environ["SUMMARY_AR"].strip()
           if len(title) < 8 or len(summary) < 40:
               raise SystemExit("Please provide a meaningful Arabic title and summary.")
+          if len(title) % 2 == 0 and title[:len(title)//2] == title[len(title)//2:]:
+              raise SystemExit("The Arabic title appears to be duplicated; provide it once.")
           if "https://" not in draft.get("sourceUrl", ""):
               raise SystemExit("A valid original HTTPS source is required.")
           news = json.loads(Path("production/news.json").read_text(encoding="utf-8"))
           if any(n.get("id") == draft["id"] for n in news):
               raise SystemExit("This ID already exists in production news.")
+          print(f"TITLE_AR: {title}")
+          print(f"SUMMARY_AR: {summary}")
           print("DRY RUN PASSED: accepted draft and Arabic fields validated.")
           print("No files were changed and nothing was published.")
           PY
@@ -86,12 +90,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout review queue
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: news-drafts
           path: review-data
       - name: Checkout production branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: main
           path: production
@@ -118,6 +122,8 @@ jobs:
           summary = os.environ["SUMMARY_AR"].strip()
           if len(title) < 8 or len(summary) < 40:
               raise SystemExit("Please provide a meaningful Arabic title and summary.")
+          if len(title) % 2 == 0 and title[:len(title)//2] == title[len(title)//2:]:
+              raise SystemExit("The Arabic title appears to be duplicated; provide it once.")
           if "https://" not in draft.get("sourceUrl", ""):
               raise SystemExit("A valid original HTTPS source is required.")
           path = Path("production/news.json")
