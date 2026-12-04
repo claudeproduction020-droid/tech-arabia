@@ -24,7 +24,9 @@
 @media(max-width:650px){main{padding:24px 0}.story{border-radius:16px}.content{line-height:1.95}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
-\n.reading-tools{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:14px 0;padding:10px 13px;background:#fff;border:1px solid #e4eaf2;border-radius:12px;color:#536176;font-size:13px}.reading-tools button{font:inherit;font-weight:800;min-width:38px;padding:7px 10px;border:1px solid #d8e3f3;background:#eff5ff;color:#1d4ed8;border-radius:8px;cursor:pointer}.reading-tools button:hover{background:#dbeafe}.reading-tools button:focus-visible{outline:3px solid #60a5fa;outline-offset:2}\n</style>
+
+.reading-tools{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:14px 0;padding:10px 13px;background:#fff;border:1px solid #e4eaf2;border-radius:12px;color:#536176;font-size:13px}.reading-tools button{font:inherit;font-weight:800;min-width:38px;padding:7px 10px;border:1px solid #d8e3f3;background:#eff5ff;color:#1d4ed8;border-radius:8px;cursor:pointer}.reading-tools button:hover{background:#dbeafe}.reading-tools button:focus-visible{outline:3px solid #60a5fa;outline-offset:2}
+</style>
 </head>
 <body>
 <header><div class="wrap"><a class="brand" href="index.html">تكنولوجيا</a></div></header>
@@ -57,6 +59,14 @@
   box.replaceChildren(category,title,time,summary,content,source);
  }catch(e){box.textContent='تعذر تحميل الخبر. يرجى المحاولة لاحقاً.';}
 })();
-\nconst readingText=document.querySelector(".content");\nlet readingSize=18;\nconst sizeStatus=document.getElementById("text-size-status");\nfunction updateReadingSize(){if(readingText)readingText.style.fontSize=readingSize+"px";sizeStatus.textContent=readingSize===18?"الحجم الافتراضي":"حجم النص "+readingSize+"px";}\ndocument.getElementById("text-smaller").addEventListener("click",()=>{readingSize=Math.max(16,readingSize-1);updateReadingSize();});\ndocument.getElementById("text-larger").addEventListener("click",()=>{readingSize=Math.min(24,readingSize+1);updateReadingSize();});\ndocument.getElementById("text-reset").addEventListener("click",()=>{readingSize=18;updateReadingSize();});\n</script>
+
+const readingText=document.querySelector(".content");
+let readingSize=18;
+const sizeStatus=document.getElementById("text-size-status");
+function updateReadingSize(){if(readingText)readingText.style.fontSize=readingSize+"px";sizeStatus.textContent=readingSize===18?"الحجم الافتراضي":"حجم النص "+readingSize+"px";}
+document.getElementById("text-smaller").addEventListener("click",()=>{readingSize=Math.max(16,readingSize-1);updateReadingSize();});
+document.getElementById("text-larger").addEventListener("click",()=>{readingSize=Math.min(24,readingSize+1);updateReadingSize();});
+document.getElementById("text-reset").addEventListener("click",()=>{readingSize=18;updateReadingSize();});
+</script>
 </body>
 </html>
