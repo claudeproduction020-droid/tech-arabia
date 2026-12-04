@@ -28,6 +28,14 @@ jobs:
       - name: Collect RSS and Atom entries
         run: python scripts/fetch_news.py
 
+      - name: Validate Python scripts
+        run: python -m py_compile scripts/fetch_news.py scripts/prepare_arabic_drafts.py
+
+      - name: Prepare Arabic editorial drafts when Gemini key is configured
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/prepare_arabic_drafts.py
+
       - name: Save new drafts
         run: |
           if git diff --quiet -- pending-news.json; then
