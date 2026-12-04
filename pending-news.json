@@ -750,8 +750,10 @@
     "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
     "content": "",
     "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:48.050475Z"
+    "reviewStatus": "accepted",
+    "collectedAt": "2026-12-03T20:28:48.050475Z",
+    "arabicTitle": "OpenAI وAWS توسعان شراكتهما لتعزيز الأمن السيبراني وتشغيل الذكاء الاصطناعي",
+    "arabicSummary": "أعلنت OpenAI وAWS توسيع شراكتهما لتوفير نماذج للأمن السيبراني عبر Amazon Bedrock، وتقديم أرصدة سحابية للعملاء المؤهلين ودعم هندسي مشترك لمساعدة المؤسسات على تشغيل تطبيقات الذكاء الاصطناعي. وتشمل الخطوة أدوات لاكتشاف الثغرات الأمنية وتقييم الإصلاحات، مع بقاء قرارات المعالجة لدى فرق الأمن والمهندسين."
   },
   {
     "id": "draft-a0301e55837439a5",
