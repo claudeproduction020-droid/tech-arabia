@@ -1,0 +1,97 @@
+name: Publish an approved Tech Arabia news draft
+
+on:
+  workflow_dispatch:
+    inputs:
+      draft_id:
+        description: "معرّف المسودة المقبولة من لوحة المراجعة"
+        required: true
+        type: string
+      title_ar:
+        description: "عنوان الخبر النهائي باللغة العربية"
+        required: true
+        type: string
+      summary_ar:
+        description: "ملخص الخبر النهائي باللغة العربية"
+        required: true
+        type: string
+      final_confirmation:
+        description: "اكتب نشر للتأكيد النهائي على النشر العام"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-approved-news
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: ${{ inputs.final_confirmation == 'نشر' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout review queue
+        uses: actions/checkout@v4
+        with:
+          ref: news-drafts
+          path: review-data
+      - name: Checkout production branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: production
+      - name: Verify accepted draft and add Arabic article to production
+        env:
+          DRAFT_ID: ${{ inputs.draft_id }}
+          TITLE_AR: ${{ inputs.title_ar }}
+          SUMMARY_AR: ${{ inputs.summary_ar }}
+          CONFIRM: ${{ inputs.final_confirmation }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          queue = json.loads(Path("review-data/pending-news.json").read_text(encoding="utf-8"))
+          matches = [n for n in queue if n.get("id") == os.environ["DRAFT_ID"].strip()]
+          if len(matches) != 1:
+              raise SystemExit("Draft missing or duplicate ID.")
+          draft = matches[0]
+          if draft.get("reviewStatus") != "accepted":
+              raise SystemExit("Only accepted drafts can be published.")
+          if draft.get("published") is True:
+              raise SystemExit("This draft is already marked published.")
+          title = os.environ["TITLE_AR"].strip()
+          summary = os.environ["SUMMARY_AR"].strip()
+          if len(title) < 8 or len(summary) < 40:
+              raise SystemExit("Please provide a meaningful Arabic title and summary.")
+          if "https://" not in draft.get("sourceUrl", ""):
+              raise SystemExit("A valid original HTTPS source is required.")
+          path = Path("production/news.json")
+          news = json.loads(path.read_text(encoding="utf-8"))
+          if any(n.get("id") == draft["id"] for n in news):
+              raise SystemExit("This ID already exists in production news.")
+          article = {
+              "id": draft["id"],
+              "title": title,
+              "summary": summary,
+              "category": draft.get("category", "تقنية"),
+              "publishedAt": draft.get("publishedAt"),
+              "sourceName": draft.get("sourceName", ""),
+              "sourceUrl": draft["sourceUrl"],
+              "published": True,
+              "reviewStatus": "published"
+          }
+          news.append(article)
+          news.sort(key=lambda n: n.get("publishedAt", ""), reverse=True)
+          path.write_text(json.dumps(news, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          print("Approved Arabic news item added to main/news.json.")
+          PY
+      - name: Commit and push to production main
+        working-directory: production
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.json
+          git commit -m "Publish approved Arabic news draft"
+          git push origin main
