@@ -46,6 +46,26 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 @media(max-width:700px){.head{align-items:center;flex-direction:column;padding:12px 0}.brand{font-size:28px}nav{justify-content:center;gap:4px}nav a{padding:7px 9px}.hero{margin:22px 0 30px;border-radius:20px;padding:26px}.hero-art{min-height:135px;font-size:65px}.hero p{font-size:15px}.section-title h2{font-size:21px}.grid,.news-home{grid-template-columns:1fr;gap:14px}.thumb{height:135px}.card-body{padding:17px}#ai,#devices,#guides,#about{padding:15px}footer{margin-top:38px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 
+
+/* Dark Slate identity: calm gray-blue, editorial contrast */
+:root{--bg:#edf1f5;--ink:#1d2938;--muted:#687789;--blue:#477daF;--dark:#202a36;--card:#f9fafb;--line:#d8e0e8;--accent:#729bc3}
+body{background:var(--bg);background-image:radial-gradient(ellipse at 80% 0%,#dce5ee 0,transparent 35%)}
+.top{background:#202a36;color:#cbd5e1}
+header{background:rgba(34,45,58,.97);border-bottom:1px solid #3a4859;color:#e8edf3}
+.brand{color:#f3f6fa}nav a{color:#d5deea}nav a:hover{background:#34465b;color:#fff}
+.hero{background:linear-gradient(125deg,#202a36 0%,#2c3d50 62%,#3c648c 100%);box-shadow:0 16px 38px #26394c25}
+.hero-art{background:radial-gradient(circle at 38% 32%,#759fc688,transparent 36%),linear-gradient(145deg,#34465b,#1b2531);color:#b8cce0}
+.cta{color:#263b51;background:#e8eef5}
+.section-title h2{color:#263545}.more,.news-home a,.read,.category{background:#e4ebf2;color:#3d6388}
+.toolbar{background:#f8fafc;border-color:#d8e0e8}
+.news-home article,.card{background:#f9fafb;border-color:#d8e0e8}
+.news-home article:hover,.card:hover{border-color:#9fb4c8;box-shadow:0 14px 28px #273a4d14}
+.thumb{background:linear-gradient(135deg,#dce4ec,#c8d5e2 55%,#b5c7d9)}
+#ai,#devices,#guides,#about{background:linear-gradient(120deg,#f8fafc,#edf2f6);border-color:#d8e0e8}
+.notice,.empty{background:#e5ebf1;border-color:#ccd7e2;border-right-color:#547da4;color:#42576c}
+footer{background:linear-gradient(120deg,#202a36,#2c3d50);color:#dce5ee}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
+
 </style>
 </head>
 <body><div class="top"><div class="wrap">بوابتك العربية إلى عالم التقنية والابتكار</div></div>
