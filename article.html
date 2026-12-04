@@ -23,10 +23,10 @@ main{padding:30px 0}.back{color:#2563eb;text-decoration:none;font-weight:700}.ar
 @media(max-width:650px){main{padding:24px 0}.article{border-radius:16px}.content{line-height:1.95}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
-</style>
+\n.reading-tools{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:14px 0;padding:10px 13px;background:#fff;border:1px solid #e4eaf2;border-radius:12px;color:#536176;font-size:13px}.reading-tools button{font:inherit;font-weight:800;min-width:38px;padding:7px 10px;border:1px solid #d8e3f3;background:#eff5ff;color:#1d4ed8;border-radius:8px;cursor:pointer}.reading-tools button:hover{background:#dbeafe}.reading-tools button:focus-visible{outline:3px solid #60a5fa;outline-offset:2}\n</style>
 </head>
 <body><header><div class="wrap"><a class="brand" href="index.html">تكنولوجيا</a></div></header>
-<main class="wrap"><a class="back" href="index.html">← العودة إلى الرئيسية</a><article class="article" id="article"><p>جارٍ تحميل المقال…</p></article></main>
+<main class="wrap"><a class="back" href="index.html">← العودة إلى الرئيسية</a><div class="reading-tools" role="group" aria-label="إعدادات قراءة النص"><span>حجم النص</span><button type="button" id="text-smaller" aria-label="تصغير النص">أ−</button><button type="button" id="text-reset" aria-label="الحجم الافتراضي">عادي</button><button type="button" id="text-larger" aria-label="تكبير النص">أ+</button><span id="text-size-status" aria-live="polite">الحجم الافتراضي</span></div><article class="article" id="article"><p>جارٍ تحميل المقال…</p></article></main>
 <footer><div class="wrap">تكنولوجيا — محتوى تقني باللغة العربية</div></footer>
 <script>
 (async()=>{
@@ -53,4 +53,4 @@ main{padding:30px 0}.back{color:#2563eb;text-decoration:none;font-weight:700}.ar
   box.querySelector('.content').textContent=a.content;
  }catch(e){box.innerHTML='<h1>تعذر تحميل المقال</h1><p>يرجى المحاولة لاحقاً.</p>';}
 })();
-</script></body></html>
+\nconst readingText=document.querySelector(".content");\nlet readingSize=18;\nconst sizeStatus=document.getElementById("text-size-status");\nfunction updateReadingSize(){if(readingText)readingText.style.fontSize=readingSize+"px";sizeStatus.textContent=readingSize===18?"الحجم الافتراضي":"حجم النص "+readingSize+"px";}\ndocument.getElementById("text-smaller").addEventListener("click",()=>{readingSize=Math.max(16,readingSize-1);updateReadingSize();});\ndocument.getElementById("text-larger").addEventListener("click",()=>{readingSize=Math.min(24,readingSize+1);updateReadingSize();});\ndocument.getElementById("text-reset").addEventListener("click",()=>{readingSize=18;updateReadingSize();});\n</script></body></html>
