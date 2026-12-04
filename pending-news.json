@@ -626,7 +626,13 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:58.118979Z"
+    "collectedAt": "2026-12-03T20:28:58.118979Z",
+    "aiAttempts": 1,
+    "arabicTitle": "شركة Ora تجمع 75 مليون دولار بدعم من Sequoia وIndex وBessemer",
+    "arabicSummary": "جعلت شركة Ora الويب جاهزاً لوكلاء الذكاء الاصطناعي بدعم استثماري، ووصلت قيمتها إلى 435 مليون دولار بعد ستة أشهر فقط من تأسيسها مع العمل على أبحاث وكلاء الذكاء الاصطناعي.",
+    "editorialNote": "الوصف المستخرج مقتضب ولا يحتوي على تفاصيل كاملة، لذا يجب التحقق من النص الأصلي للمقال لضمان دقة الأرقام والجهات المذكورة.",
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-5bd1befd09e03063",
@@ -639,7 +645,13 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "arabicTitle": "بيان مشترك بشأن الانتقال إلى التشفير ما بعد الكمي",
+    "arabicSummary": "أعلنت شركات تكنولوجيا كبرى مثل أمازون وأبل وجوجل ومايكروسوفت وأوبن إيه آي دعمها لدعوة الولايات المتحدة لتسريع تبني معايير المعهد الوطني للقياس والتقنية (Nist) للتشفير ما بعد الكمي. ويأتي هذا الموقف المشترك في ظل سعى الشركات لتعزيز أمن البيانات لمواجهة التهديدات المستقبلية.",
+    "editorialNote": "المعلومات المستند إليها مختصرة وتقتصر على ما ورد في بيانات RSS، ويُفضل مراجعة النص الأصلي للرابط لمزيد من التفاصيل قبل النشر النهائي.",
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-208b3a1dea49e9e6",
@@ -652,7 +664,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-1e64b36b869d8d72",
@@ -665,7 +680,13 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "arabicTitle": "توسيع الشراكة بين OpenAI وسيلزفورس",
+    "arabicSummary": "أعلنت OpenAI وسيلزفورس عن توسيع شراكتهما لدمج مسارات عمل المبيعات والتسويق في ChatGPT وdots عبر إضافة محدثة. وتشمل الشراكة الجديدة توفير عمليات الإيرادات والعمليات المرتبطة بها.",
+    "editorialNote": "الوصف المستلم مقتضب للغاية ويقتصر على تفاصيل الشراكة العامة، لذا يُنصح بمراجعة النص الأصلي للمقال لمزيد من التفاصيل حول آلية عمل الإضافة والتحديثات التقنية.",
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-29451cfad35c65c6",
@@ -678,7 +699,13 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "arabicTitle": "كيف تستخدم جودادي تقنية أوبن إيه آي دايبريك في الأمن السيبراني",
+    "arabicSummary": "تعتمد شركة جودادي على تقنية أوبن إيه آي دايبريك لتسريع مراجعة الكود البرمجي ومعالجة الثغرات الأمنية. كما تُستخدم التقنية لتعزيز اختبارات الاختراق ودمج اختبارات الأمان في تطوير المنتجات.",
+    "editorialNote": "المعلومات الواردة مختصرة وتعتمد على مصدر واحد، لذا يُنصح بمراجعة النص الأصلي للتحقق من كافة التفاصيل التقنية قبل النشر النهائي.",
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-b0b0d8a03e09294c",
