@@ -437,9 +437,12 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 1,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "aiAttempts": 2,
+    "aiStatus": "draft_ready",
+    "arabicTitle": "الطلب على الذكاء المتقدم وفقاً لأبحاث OpenAI",
+    "arabicSummary": "نشرت OpenAI بحثاً اقتصادياً يتناول نمو استخدام الشركات لنماذج الاستدلال المتقدمة وكيفية تباين هذا الاستخدام بحسب الأدوار والقدرات. يُظهر التقرير تفاصيل استخدام هذه النماذج في بيئة الأعمال.",
+    "editorialNote": "الوصف الوارد مقتضب للغاية، لذا يجب مراجعة النص الأصلي للرابط للتأكد من التفاصيل الكاملة للأرقام والنتائج الواردة في البحث قبل النشر.",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-cb268dfcb2ffdabc",
@@ -452,7 +455,13 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "aiAttempts": 1,
+    "arabicTitle": "كيف استخدم مسؤول في Leave a Nest تقنية Dot لرصد شريحة قديمة",
+    "arabicSummary": "نشرت OpenAI قصة عميل تتناول كيفية استخدام جورج يوشيدا، رئيس قسم المعلومات في شركة Leave a Nest، أداة تسمى dot لرصد شريحة قديمة قبلSeminar والتعامل مع طلبات تقنية عبر سلاك.",
+    "editorialNote": "المعلومات المستوردة قصيرة للغاية وتقتصر على قصة عميل لشركة OpenAI، ويجب التحقق من النص الأصلي لمزيد من التفاصيل حول طبيعة التقنية المستخدمة.",
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-d2fdc11d0eb5e025",
@@ -465,7 +474,13 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:48.050475Z"
+    "collectedAt": "2026-12-03T20:28:48.050475Z",
+    "aiAttempts": 1,
+    "arabicTitle": "بيرپلكسيتي ترصد مخترق ذكاء اصطناعي ذاتي",
+    "arabicSummary": "أفادت التقارير بأن هجوماً سيبرانياً استهدف منصة بيرپلكسيتي باستخدام أداة مفتوحة المصدر تُدعى Cairn. وتشير البيانات إلى أن الهجوم يشبه أداة القرصنة الواسعة الانتشار Artex.",
+    "editorialNote": "المعلومات الواردة مختصرة للغاية ومأخوذة من موجز RSS، لذا يجب التحقق من النص الأصلي للمقال لضمان دقة التفاصيل المحيطة بمحاولة سرقة الرموز (tokens).",
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-11c889721f6161ad",
@@ -478,7 +493,13 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:48.050475Z"
+    "collectedAt": "2026-12-03T20:28:48.050475Z",
+    "aiAttempts": 1,
+    "arabicTitle": "الرئيس التنفيذي لشركة سونار: مصانع برمجيات الذكاء الاصطناعي تحتاج إلى العنصر البشري",
+    "arabicSummary": "صرح طارق شوكت، الرئيس التنفيذي لشركة سونار، بأن البشر سيظلون يلعبون دوراً كبيراً في تزويد وكلاء البرمجة بالمعلومات والسياق الصحيح. وأشار إلى أن هذه الحاجة للمساعدة البشرية ستستمر على الأقل في المستقبل المنظور.",
+    "editorialNote": "تم الاعتماد على ملخص RSS فقط، وينصح بمراجعة المقال الأصلي للتأكد من التفاصيل السياقية الكاملة.",
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-f171c9b3b361ab4d",
@@ -491,7 +512,13 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:48.050475Z"
+    "collectedAt": "2026-12-03T20:28:48.050475Z",
+    "aiAttempts": 1,
+    "arabicTitle": "شهادة جينسن هوانغ الرئيس التنفيذي لشركه إنفيديا",
+    "arabicSummary": "أفادت التقارير الواردة من جلسة استماع مغلقة أن الرئيس التنفيذي لشركة إنفيديا، جينسن هوانغ، أقر بتحويل رقائق إلى الصين. كما أشار إلى ضغوط مورست من قبل جي دي فانس لإعادته إلى مجلس الإدارة.",
+    "editorialNote": "الوصف مستمد من موجز RSS فقط، ويجب التحقق من النص الأصلي للمقال ومراجعة التفاصيل الكاملة لجلسة الاستماع قبل النشر النهائي.",
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-cc755601990bba4c",
