@@ -1,5 +1,45 @@
 [
   {
+    "id": "draft-d62c8719f3858e8c",
+    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-04T18:52:15Z",
+    "sourceName": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-04T19:21:39.787038Z",
+    "aiAttempts": 1,
+    "arabicTitle": "شهادة جنسن هوانغ تفاقم أزمة إنفيديا",
+    "arabicSummary": "أفادت البيانات أن شهادة جنسن هوانغ أمام الكابيتول هيل لإيقاف قصة تهريب شرائح كان لها تأثير عكسي وأدت إلى تفاقم أزمة شركة إنفيديا. تم استقراء هذا الملخص من وصف قصير للمصدر.",
+    "editorialNote": "المعلومات الواردة مختصرة للغاية وتقتصر على عنوان ووصف موجزين، مما يتطلب مراجعة النص الأصلي للتحقق من التفاصيل الكاملة والسياق.",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "draft-7dd96501f27b5a89",
+    "title": "Expanding AI access for California’s public servants",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-04T16:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-04T19:21:39.787038Z",
+    "aiAttempts": 1,
+    "arabicTitle": "توسيع نطاق الوصول إلى الذكاء الاصطناعي للموظفين الحكوميين في كاليفورنيا",
+    "arabicSummary": "أعلنت شركة OpenAI عن توفير خدمة ChatGPT Enterprise لوكالات الحكومة المحلية والولاية في كاليفورنيا دون رسوم منصة شهرية لكل مستخدم، مع خصم بنسبة 50% على الاستخدام.",
+    "editorialNote": "الوصف مستمد حصراً من بيانات RSS المتاحة، ويفضل مراجعة المصدر الأصلي للتحقق من تفاصيل آلية طلب الأسعار والشروط التفصيلية.",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "draft-5be1d72e7c0eb145",
     "title": "The biggest obstacle to runaway AI is paying for compute",
     "category": "الذكاء الاصطناعي",
@@ -798,9 +838,13 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 1,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "aiAttempts": 2,
+    "aiStatus": "draft_ready",
+    "arabicTitle": "مسؤولة في إنفيديا: النماذج المفتوحة تقود تحولاً أساسياً في بناء البرمجيات",
+    "arabicSummary": "صرحت كاري بريسكي، نائبة الرئيس للنماذج المفتوحة والبرمجيات في إنفيديا، بأن صناعة البرمجيات تمر بتحول أساسي. وأوضحت خلال جلسة في مؤتمر GTC بواشنطن العاصمة أن المطورين انتقلوا من برمجة المنطق والتعليمات إلى استخدام برمجيات قادرة على الاستدلال.",
+    "editorialNote": "الوصف المستخرج من RSS غير مكتمل (ينتهي بـ [...])، لذا يرجى مراجعة النص الأصلي للمقال لضمان دقة نقل باقي التصريحات.",
+    "editorialFlags": [],
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-d0e9259108e0dd67",
@@ -854,9 +898,13 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 1,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "aiAttempts": 2,
+    "aiStatus": "draft_ready",
+    "arabicTitle": "NVIDIA وAWS تطلقان منصة Vera Rubin على Amazon EC2",
+    "arabicSummary": "أعلنت NVIDIA وAWS عن توفر خوادم Amazon EC2 P7 UltraServers وأنظمة مدعومة بمنصة NVIDIA Vera Rubin بشكل عام. تهدف هذه الخطوة لتوسيع نطاق الوصول إلى الحوسبة المتسارعة لتدريب النماذج والاستدلال والذكاء الاصطناعي.",
+    "editorialNote": "الرجاء التحقق من المقال الأصلي للتأكد من تفاصيل التوافر والخدمات، حيث أن الوصف المستورد مقتضب.",
+    "editorialFlags": [],
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-44bff40c9fe9a872",
@@ -891,7 +939,14 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T21:09:51.911527Z"
+    "collectedAt": "2026-12-03T21:09:51.911527Z",
+    "aiAttempts": 1,
+    "arabicTitle": "غوجل ديپمايند تعلن عن أدوات جديدة لمعالجة البيانات العلمية",
+    "arabicSummary": "أعلنت غوجل ديپمايند عن تخصيصات جديدة في الأدب العلمي لتحويل الأوراق البحثية إلى مجموعات بيانات ومخطوطات موثقة. تهدف هذه الأدوات إلى تحسين دقة تنظيم البيانات العلمية والتحقق من الاستشهادات.",
+    "editorialNote": "الوصف الوارد في بيانات آر إس إس قصير جداً ويقتصر على جملة واحدة، لذا يجب مراجعة النص الأصلي للمقال لمزيد من التفاصيل حول آلية عمل الأدوات الجديدة.",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-0578a492dd719d53",
