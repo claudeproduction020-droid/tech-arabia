@@ -71,7 +71,7 @@ def quality_checks(item, result):
 
     if len(title) < 12 or len(title) > 140:
         flags.append("عنوان عربي قصير جداً أو طويل")
-    if not any("\\u0600" <= ch <= "\\u06ff" for ch in title):
+    if not any("\u0600" <= ch <= "\u06ff" for ch in title):
         flags.append("العنوان لا يبدو عربياً")
     if len(summary) < 60:
         flags.append("الملخص قصير ويحتاج مراجعة")
