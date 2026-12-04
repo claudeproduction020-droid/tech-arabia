@@ -1,0 +1,62 @@
+name: Review a technology news draft
+
+on:
+  workflow_dispatch:
+    inputs:
+      draft_id:
+        description: "معرّف المسودة (يُنسخ من لوحة المراجعة)"
+        required: true
+        type: string
+      decision:
+        description: "قرار المراجعة"
+        required: true
+        type: choice
+        options:
+          - accept
+          - reject
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-review
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout selected branch
+        uses: actions/checkout@v4
+      - name: Update review decision
+        env:
+          DRAFT_ID: ${{ inputs.draft_id }}
+          DECISION: ${{ inputs.decision }}
+        run: |
+          python - <<'PY'
+          import json, os, sys
+          from pathlib import Path
+          path = Path("pending-news.json")
+          items = json.loads(path.read_text(encoding="utf-8"))
+          draft_id = os.environ["DRAFT_ID"].strip()
+          decision = os.environ["DECISION"]
+          if decision not in {"accept", "reject"}:
+              raise SystemExit("Invalid decision")
+          matches = [item for item in items if item.get("id") == draft_id]
+          if len(matches) != 1:
+              raise SystemExit(f"Draft not found or duplicate ID: {draft_id}")
+          item = matches[0]
+          if item.get("published") is True:
+              raise SystemExit("Already published; refusing to change its review state")
+          item["reviewStatus"] = "accepted" if decision == "accept" else "rejected"
+          item["reviewedAt"] = __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat()
+          path.write_text(json.dumps(items, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          print(f"Draft {draft_id}: {item['reviewStatus']}")
+          PY
+      - name: Commit review status on this branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pending-news.json
+          git commit -m "Review news draft: ${{ inputs.decision }}"
+          git push
