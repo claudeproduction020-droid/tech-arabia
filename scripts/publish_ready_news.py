@@ -38,6 +38,23 @@ def main():
     now = datetime.now(timezone.utc)
     published = []
     rejected = 0
+    deleted = 0
+    review_cutoff = now - timedelta(hours=10)
+    retained = []
+    for item in queue:
+        if item.get("aiStatus") == "needs_editor_review" and item.get("published") is not True:
+            flagged_at = parse_date(item.get("reviewFlaggedAt"))
+            if flagged_at is None:
+                item["reviewFlaggedAt"] = now.isoformat().replace("+00:00", "Z")
+                retained.append(item)
+            elif flagged_at <= review_cutoff:
+                deleted += 1
+                print("DELETED AFTER 10-HOUR REVIEW WINDOW:", item.get("id", "unknown"))
+            else:
+                retained.append(item)
+        else:
+            retained.append(item)
+    queue = retained
 
     for item in sorted(queue, key=lambda x: x.get("publishedAt", ""), reverse=True):
         if len(published) >= MAX_PER_RUN:
@@ -76,6 +93,7 @@ def main():
         if not valid:
             rejected += 1
             item["aiStatus"] = "needs_editor_review"
+            item["reviewFlaggedAt"] = now.isoformat().replace("+00:00", "Z")
             item["editorialNote"] = (
                 item.get("editorialNote") or
                 "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية."
@@ -137,7 +155,7 @@ def main():
         tree.write(SITEMAP, encoding="utf-8", xml_declaration=True)
 
     QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Automatically published: {len(published)}; held for editorial review: {rejected}.")
+    print(f"Automatically published: {len(published)}; newly held for editorial review: {rejected}; deleted after 10 hours: {deleted}.")
     for draft_id in published:
         print("PUBLISHED:", draft_id)
     if not published:
