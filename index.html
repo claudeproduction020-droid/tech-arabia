@@ -213,7 +213,15 @@ header nav a:nth-child(6):before{content:"ℹ️";background:#7895b818}
 #latest .toolbar{justify-content:flex-start}
 @media(max-width:700px){.site-search-wrap{margin:11px auto 15px}.site-search-inner{min-height:49px;padding:0 12px}.site-search-input{font-size:14px!important}.site-search-panel{border-radius:15px;box-shadow:0 6px 0 #102c50,0 9px 17px #0005,inset 0 2px 2px #ffffffa8}}
 @media(prefers-reduced-motion:reduce){.site-search-panel{transform:none}}
-</style>
+
+\n\n/* Final refinement: unframed search and circular breaking-news bubble */
+.site-search-panel{padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;transform:none!important}
+.site-search-inner{border:1px solid #ffffff28!important;border-radius:14px!important}
+.breaking-bubble{width:190px!important;height:190px!important;min-width:190px!important;margin:22px auto 0!important;padding:20px!important;flex-direction:column!important;justify-content:center!important;align-items:center!important;gap:10px!important;border-radius:50%!important;text-align:center!important;overflow:hidden!important}
+.breaking-bubble strong{padding:7px 15px!important;white-space:nowrap}
+.breaking-bubble .breaking-text{display:-webkit-box!important;max-width:100%!important;overflow:hidden!important;text-overflow:ellipsis!important;white-space:normal!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:4!important;line-height:1.45!important;font-size:13px!important;text-align:center!important}
+@media(max-width:700px){.breaking-bubble{width:158px!important;height:158px!important;min-width:158px!important;padding:15px!important;gap:7px!important}.breaking-bubble strong{font-size:12px!important;padding:5px 12px!important}.breaking-bubble .breaking-text{font-size:11px!important;-webkit-line-clamp:4!important}}
+\n</style>
 </head>
 <body><div class="bubble-scene" id="bubble-scene" aria-hidden="true"></div><div class="top"><div class="wrap">بوابتك العربية إلى عالم التقنية والابتكار</div></div>
 <header><div class="wrap head"><a class="brand" href="#">تكنولوجيا</a><nav aria-label="التنقل الرئيسي"><a href="news.html">آخر الأخبار</a><a href="#latest">آخر المقالات</a><a href="#ai">الذكاء الاصطناعي</a><a href="#devices">أجهزة وتقنيات</a><a href="#guides">شروحات</a><a href="#about">عن الموقع</a></nav></div></header>
