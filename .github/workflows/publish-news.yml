@@ -171,13 +171,54 @@ jobs:
           news.append(article)
           news.sort(key=lambda n: n.get("publishedAt", ""), reverse=True)
           path.write_text(json.dumps(news, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-          print("Approved Arabic news item added to main/news.json.")
+
+          # Keep the XML sitemap synchronized with every published news article.
+          import xml.etree.ElementTree as ET
+          from datetime import datetime, timezone
+          from urllib.parse import quote
+          sitemap_path = Path("production/sitemap.xml")
+          namespace = "http://www.sitemaps.org/schemas/sitemap/0.9"
+          ET.register_namespace("", namespace)
+          sitemap_tree = ET.parse(sitemap_path)
+          sitemap_root = sitemap_tree.getroot()
+          loc_tag = f"{{{namespace}}}loc"
+          lastmod_tag = f"{{{namespace}}}lastmod"
+          today = datetime.now(timezone.utc).date().isoformat()
+          for node in list(sitemap_root):
+              loc = node.find(loc_tag)
+              if loc is not None and "/news-article.html?id=" in (loc.text or ""):
+                  sitemap_root.remove(node)
+              elif loc is not None and (loc.text or "") in (
+                  "https://tech-arabia-3gd.pages.dev/",
+                  "https://tech-arabia-3gd.pages.dev/news.html"
+              ):
+                  lastmod = node.find(lastmod_tag)
+                  if lastmod is None:
+                      lastmod = ET.SubElement(node, lastmod_tag)
+                  lastmod.text = today
+          for item in news:
+              if item.get("published") is not True or not item.get("id"):
+                  continue
+              url_node = ET.SubElement(sitemap_root, f"{{{namespace}}}url")
+              loc = ET.SubElement(url_node, loc_tag)
+              loc.text = "https://tech-arabia-3gd.pages.dev/news-article.html?id=" + quote(str(item["id"]), safe="")
+              lastmod = ET.SubElement(url_node, lastmod_tag)
+              published_at = str(item.get("publishedAt") or "")
+              lastmod.text = published_at[:10] if len(published_at) >= 10 else today
+              changefreq = ET.SubElement(url_node, f"{{{namespace}}}changefreq")
+              changefreq.text = "monthly"
+              priority = ET.SubElement(url_node, f"{{{namespace}}}priority")
+              priority.text = "0.8"
+          ET.indent(sitemap_tree, space="  ")
+          sitemap_tree.write(sitemap_path, encoding="utf-8", xml_declaration=True)
+          print(f"Updated sitemap.xml with {sum(1 for item in news if item.get('published') is True)} published news URLs.")
+          print("Approved Arabic news item and sitemap updated.")
           PY
       - name: Commit and push to production main
         working-directory: production
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news.json
+          git add news.json sitemap.xml
           git commit -m "Publish approved Arabic news draft"
           git push origin main
