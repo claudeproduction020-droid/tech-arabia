@@ -411,47 +411,51 @@ header .head nav a{
 </style>
 
 <style>
-/* Reliable visible masthead image layer */
+/* Direct masthead photo: avoid layered pseudo-elements hiding the image */
 header .head .brand{
   position:relative!important;
-  isolation:isolate;
+  isolation:isolate!important;
   display:flex!important;
   align-items:center!important;
   justify-content:center!important;
-  background:#111923!important;
+  width:100%!important;
+  height:118px!important;
+  min-height:118px!important;
   overflow:hidden!important;
+  background:#111923!important;
   text-decoration:none!important;
 }
+header .head .brand:before,
+header .head .brand:after{display:none!important;content:none!important}
 header .head .brand .brand-photo{
   position:absolute!important;
-  inset:0!important;
+  top:0!important;
+  right:0!important;
+  bottom:0!important;
+  left:0!important;
   z-index:0!important;
   display:block!important;
   width:100%!important;
   height:100%!important;
+  max-width:none!important;
   min-height:100%!important;
   object-fit:cover!important;
   object-position:center 45%!important;
   opacity:1!important;
+  filter:brightness(.62)!important;
+  pointer-events:none!important;
 }
 header .head .brand .brand-title{
   position:relative!important;
-  z-index:2!important;
+  z-index:1!important;
+  display:block!important;
   color:#fff!important;
   font-size:clamp(32px,5vw,46px)!important;
   font-weight:950!important;
   text-shadow:0 3px 18px #000!important;
 }
-header .head .brand:after{
-  content:"";
-  position:absolute;
-  inset:0;
-  z-index:0;
-  background:linear-gradient(90deg,#050a12a8,#050a1250,#050a12a8);
-  pointer-events:none;
-}
 @media(max-width:700px){
-  header .head .brand{min-height:100px!important}
+  header .head .brand{height:100px!important;min-height:100px!important}
   header .head .brand .brand-title{font-size:34px!important}
 }
 </style>
