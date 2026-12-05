@@ -32,12 +32,15 @@ jobs:
 
       - name: Save cleaned review queue
         run: |
-          if git diff --quiet -- pending-news.json review-deletion-log.jsonl; then
-            echo "No expired reviews to remove."
+          if [ -z "$(git status --porcelain -- pending-news.json review-deletion-log.jsonl)" ]; then
+            echo "No review queue or audit log changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pending-news.json review-deletion-log.jsonl
+          git add pending-news.json
+          if [ -f review-deletion-log.jsonl ]; then
+            git add review-deletion-log.jsonl
+          fi
           git commit -m "Expire failed reviews and record deletion audit"
           git push origin HEAD:news-drafts
