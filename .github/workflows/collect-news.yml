@@ -104,7 +104,10 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pending-news.json review-deletion-log.jsonl
+          git add pending-news.json
+          if [ -f review-deletion-log.jsonl ]; then
+            git add review-deletion-log.jsonl
+          fi
           git commit -m "Update news queue and deletion audit log"
           git push origin HEAD:news-drafts
           
