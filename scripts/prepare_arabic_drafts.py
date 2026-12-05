@@ -166,9 +166,9 @@ def quality_checks(item, result, source_text):
 
 
 def main():
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    api_key = os.environ.get("GEMINI_API_KEY_TECH_ARABIA_2026", "").strip()
     if not api_key:
-        print("GEMINI_API_KEY is missing; Arabic drafting skipped.")
+        print("GEMINI_API_KEY_TECH_ARABIA_2026 is missing; Arabic drafting skipped.")
         return
     items = json.loads(QUEUE.read_text(encoding="utf-8"))
     if not isinstance(items, list):
