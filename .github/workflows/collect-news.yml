@@ -98,13 +98,13 @@ jobs:
 
       - name: Save updated review queue
         run: |
-          if git diff --quiet -- pending-news.json; then
+          if git diff --quiet -- pending-news.json review-deletion-log.jsonl; then
             echo "No review queue changes to save."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pending-news.json
-          git commit -m "Update automatically published news queue"
+          git add pending-news.json review-deletion-log.jsonl
+          git commit -m "Update news queue and deletion audit log"
           git push origin HEAD:news-drafts
           
