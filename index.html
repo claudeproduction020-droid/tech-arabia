@@ -253,6 +253,62 @@ header nav a:nth-child(6):before{content:"ℹ️";background:#7895b818}
 @media(max-width:700px){#breaking-bubble.breaking-bubble{position:fixed!important}}
 @media(prefers-reduced-motion:reduce){#breaking-bubble.breaking-bubble.is-popping{animation:none!important;opacity:0!important}}
 
+
+/* Centered masthead with one real technology photo and simple section dividers */
+header .head{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:12px!important;
+  padding:12px 0 10px!important;
+}
+header .head .brand{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:100%!important;
+  min-height:118px;
+  margin:0!important;
+  border-radius:14px;
+  overflow:hidden;
+  color:#fff!important;
+  font-size:clamp(32px,5vw,46px)!important;
+  font-weight:950!important;
+  letter-spacing:0!important;
+  text-shadow:0 3px 18px #000b;
+  background:
+    linear-gradient(90deg,rgba(5,10,18,.66),rgba(5,10,18,.35),rgba(5,10,18,.66)),
+    url('/assets/hero-ai.jpg') center 45%/cover no-repeat;
+}
+header .head .brand:before{display:none!important}
+header .head nav{
+  width:100%;
+  justify-content:center!important;
+  gap:7px!important;
+  border-top:1px solid #ffffff20;
+  padding-top:9px!important;
+}
+header .head nav a{font-size:15px!important;font-weight:800!important;padding:7px 13px!important}
+#latest-news,#latest,#ai,#devices,#guides,#about{
+  padding:22px 0 28px!important;
+  margin:0!important;
+  border:0!important;
+  border-bottom:1px solid #344252!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+#ai,#devices,#guides,#about{border-right:0!important;border-left:0!important;border-top:0!important}
+.section-title{margin:8px 0 18px!important}
+.section-title h2{font-size:clamp(23px,3vw,29px)!important;font-weight:900!important}
+@media(max-width:700px){
+  header .head{width:92%!important;align-items:center!important;padding:9px 0!important}
+  header .head .brand{min-height:100px;font-size:34px!important;border-radius:12px}
+  header .head nav{justify-content:flex-start!important;overflow-x:auto!important;padding:8px 0 5px!important}
+  header .head nav a{font-size:14px!important;padding:7px 11px!important}
+  #latest-news,#latest,#ai,#devices,#guides,#about{padding:18px 0 22px!important}
+}
 </style>
 </head>
 <body><div class="top"><div class="wrap">بوابتك العربية إلى عالم التقنية والابتكار</div></div>
