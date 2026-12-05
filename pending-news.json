@@ -701,16 +701,18 @@
     "sourceName": "TechCrunch AI",
     "sourceUrl": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
     "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-    "content": "",
+    "content": "أعلنت شركة أوبن إيه آي أنها غيرت رأيها بالكامل وقررت عدم قطع وصول منتج البرمجة كيرسور إلى نماذجها، وذلك بعد التوصل إلى اتفاق جديد مع شركة سبيس إكس. وكانت أوبن إيه آي قد أعلنت في أغسطس الماضي أنها ستزيل وصول كيرسور بدءاً من الثاني عشر من نوفمبر نظراً لأن سبيس إكس قد اشترت المنتج.\n\nنص الاتفاق الجديد على إبقاء نماذج أوبن إيه آي متاحة في جروك بيلد (المعروف سابقاً باسم كيرسور)، إلى جانب توسيع الوصول إلى نماذج أسترا للمزيد من المطورين والشركات. كما يضع الاتفاق حماية أقوى حول كيفية استخدام النماذج ومخرجاتها، تماشياً مع التحسينات والاستثمارات المستمرة في تدابير الحماية.\n\nيأتي هذا القرار على الرغم من التاريخ الطويل والمضطرب بين قادة الشركتين، حيث شارك إيلون ماسك في تأسيس أوبن إيه آي ثم غادرها ولاحقاً تقاضى الطرفان قضائياً. ومع ذلك، قد لا ترغب أوبن إيه آي في تجاهل منتج برمجة يحظى بشعبية كبيرة بينما تسعى لزيادة إيراداتها قبل طرحها العام الأول.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:48.050475Z",
     "aiAttempts": 1,
     "arabicTitle": "أوبن إيه آي تتراجع عن قطع خدمة كورسور",
     "arabicSummary": "تراجعت شركة أوبن إيه آي عن قرار قطع خدمة كورسور بعد إبرام صفقة جديدة مع سبيس إكس. وتشير البيانات إلى أن هذا القرار جاء رغم التاريخ الطويل والمعقد بين قادة الشركتين.",
-    "editorialNote": "الوصف قصير جداً ولا توجد تفاصيل كافية حول بنود الصفقة أو طبيعة الخلاف السابق، لذا يجب التحقق من المقال الأصلي للحصول على مزيد من السياق.",
+    "editorialNote": "",
     "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "editorialFlags": []
   },
   {
     "id": "draft-0570db0b3beb70ac",
@@ -720,16 +722,18 @@
     "sourceName": "NVIDIA",
     "sourceUrl": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
     "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
-    "content": "",
+    "content": "مر عام واحد على إطلاق مهمة جينيس التابعة لوزارة الطاقة الأمريكية، والتي تحولت من أمر تنفيذي إلى مئات المشاريع التي تتراوح بين طاقة الاندماج والمواد الحيوية. واستعرض داريو جيل، وكيل وزارة الطاقة الأمريكية للعلوم، وإيان باك، نائب الرئيس للحوسبة فائقة الأداء في إنفيديا، إنجازات العام الأول للمهمة خلال جلسة عقدت في مؤتمر جي تي سي بواشنطن العاصمة.\n\nتلقت الوزارة أكثر من 5000 مقترح انطلقت منها مئات المشاريع، بينما التزم تحالف يضم 70 شريكاً، من ضمنهم إنفيديا، بتقديم 2.5 مليار دولار في شكل قدرات حوسبية وموارد أخرى. وتشارك إنفيديا في أكثر من 170 مشروعاً ضمن المرحلة الأولى وجميع تحديات المرحلة الثانية الكبرى، معتمدة على التزام سابق بتقديم مليار دولار خلال خمس سنوات.\n\nتركز المهمة على النماذج المفتوحة لخفض التكاليف وتعزيز التعاون، حيث تشمل المشاريع بناء توأم رقمي لمفاعل الاندماج SPARC، وجهوداً لبناء أول حاسوب كمي محتمل بحلول عام 2028. ومن المقرر أن تنضم وكالات حكومية اتحادية جديدة إلى المنصة المشتركة للمهمة خلال العام المقبل.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 1,
     "arabicTitle": "مرور عام على مشروع Genesis التابع لوزارة الطاقة الأمريكية وNVIDIA",
     "arabicSummary": "ناقش داريو جيل من وزارة الطاقة الأمريكية وإيان باك من NVIDIA إنجازات مشروع Genesis خلال عامه الأول. انتقل المشروع من مجرد أمر تنفيذي إلى مئات المشاريع التي تشمل طاقة الاندماج والمواد الحيوية.",
-    "editorialNote": "النص المستند إليه مقتطف من مدونة قصيرة، ويجب مراجعة المقال الأصلي للتحقق من تفاصيل المشاريع وتصريحات المسؤولين قبل النشر النهائي.",
+    "editorialNote": "",
     "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "editorialFlags": []
   },
   {
     "id": "draft-92c8a776335a37be",
@@ -739,16 +743,18 @@
     "sourceName": "TechCrunch AI",
     "sourceUrl": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
     "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-    "content": "",
+    "content": "أعلن السناتور الأمريكي بيرني ساندرز أن الذكاء الاصطناعي يمثل طارئاً وطنياً، داعياً الكونغرس إلى اتخاذ إجراءات لمنع ما وصفه بكارثة للبشرية. وأشار ساندرز في خطاب ألقاه في مجلس الشيوخ إلى أن الكونغرس يسمح بتطوير ونشر منتجات يحذر الخبراء من قدرتها على القضاء على البشرية جمعاء دون توفير أبسط الضمانات.\n\nتأتي تحذيرات ساندرز بالتزامن مع اهتمام مكثف بالذكاء الاصطناعي في الكابيتول هيل، حيث أدلى الرئيس التنفيذي لشركة إنفيديا جنسن هوانغ بشهادته أمام لجان في مجلس النواب، ومن المقرر أن يمثل أمام لجنة المصارف بمجلس الشيوخ. واستشهد ساندرز بأقوال رواد ومطوري الذكاء الاصطناعي مثل يوشوا بنجيو وجيفري هينتون، بالإضافة إلى باحثين وقادة شركات مثل داريو أمودي وإيلون ماسك وسام ألتمان وغريغ بروكمان، والذين أشاروا إلى ضرورة إبطاء وتيرة صناعة الذكاء الاصطناعي.\n\nأوضح ساندرز أنه يعتزم العمل مع زملائه في الأسابيع المقبلة لإقرار تشريع يعمل على إيقاف الذكاء الاصطناعي المتقدم مؤقتاً وحظر التطور فائق الذكاء، مؤكداً ضرورة التحكم في هذه التقنية الخطيرة. ورغم ذلك، يبقى غير واضح كيف يمكن تنفيذ هذا التوقف وما إذا كان سيكون فعالاً نظراً للطابع العالمي لهذه التكنولوجيا.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:48.050475Z",
     "aiAttempts": 1,
     "arabicTitle": "بيرني ساندرز يعتبر الذكاء الاصطناعي طوارئ وطنية",
     "arabicSummary": "أعلن السيناتور بيرني ساندرز أن الذكاء الاصطناعي يمثل \"طوارئ وطنية\"، مطالباً الكونغرس بالتحرك لمنع كارثة تهدد البشرية. وتأتي هذه التحذيرات في وقت يشهد نقاشاً واسعاً في الكونغرس مع شهادة الرئيس التنفيذي لشركة إنفيديا أمام المشرعين.",
-    "editorialNote": "المعلومات مستمدة حصراً من موجز RSS المتاح؛ يرجى مراجعة النص الأصلي للمقال لضمان دقة السياق والتفاصيل الكاملة.",
+    "editorialNote": "",
     "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "editorialFlags": []
   },
   {
     "id": "draft-b29cd02dde08de01",
@@ -763,11 +769,13 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 2,
-    "aiStatus": "draft_ready",
+    "aiStatus": "error",
     "arabicTitle": "الطلب على الذكاء المتقدم وفقاً لأبحاث OpenAI",
     "arabicSummary": "نشرت OpenAI بحثاً اقتصادياً يتناول نمو استخدام الشركات لنماذج الاستدلال المتقدمة وكيفية تباين هذا الاستخدام بحسب الأدوار والقدرات. يُظهر التقرير تفاصيل استخدام هذه النماذج في بيئة الأعمال.",
     "editorialNote": "الوصف الوارد مقتضب للغاية، لذا يجب مراجعة النص الأصلي للرابط للتأكد من التفاصيل الكاملة للأرقام والنتائج الواردة في البحث قبل النشر.",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-d2fdc11d0eb5e025",
@@ -777,16 +785,18 @@
     "sourceName": "TechCrunch AI",
     "sourceUrl": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
     "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-    "content": "",
+    "content": "أعلنت شركة Perplexity في تقرير نشرته يوم الأربعاء أنها تمكنت من صد هجوم سيبراني مدعوم بالذكاء الاصطناعي استمر طوال الأسبوع الأول من شهر نوفمبر. وأمضى المهاجم أيامه الأولى في جمع بيانات الاعتماد قبل إرسال طلبات مكثفة لخوادم الشركة سعياً لرفع الصلاحيات واختراق حساب أمازون بيدروك التابع للشركة.\n\nتمكنت الشركة من تحديد موقع أحد خوادم القيادة والتحكم الموجهة للهجوم، والذي تركه المهاجمون مكشوفاً للعامة على الإنترنت، مما منح Perplexity رؤية شاملة للحملة. ونفذ الهجوم باستخدام أداة مفتوحة المصدر تدعى Cairn الشبيهة بأداة الاختراق Artex.\n\nوأشار التقرير إلى استهداف شركتين أخريين بطريقة مماثلة، أُشير إليهما باسم الشركة أ والشركة ب، حيث استهدفت الهجمات تسوية حسابات قادرة على الوصول إلى النماذج المتقدمة. وقد نجحت Perplexity في صد الهجوم المذكور بنجاح.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:48.050475Z",
     "aiAttempts": 1,
     "arabicTitle": "بيرپلكسيتي ترصد مخترق ذكاء اصطناعي ذاتي",
     "arabicSummary": "أفادت التقارير بأن هجوماً سيبرانياً استهدف منصة بيرپلكسيتي باستخدام أداة مفتوحة المصدر تُدعى Cairn. وتشير البيانات إلى أن الهجوم يشبه أداة القرصنة الواسعة الانتشار Artex.",
-    "editorialNote": "المعلومات الواردة مختصرة للغاية ومأخوذة من موجز RSS، لذا يجب التحقق من النص الأصلي للمقال لضمان دقة التفاصيل المحيطة بمحاولة سرقة الرموز (tokens).",
+    "editorialNote": "",
     "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "editorialFlags": []
   },
   {
     "id": "draft-11c889721f6161ad",
