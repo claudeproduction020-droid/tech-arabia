@@ -60,10 +60,10 @@ let newsItems=[];
 function createNewsCard(item,featured=false){
  const link=document.createElement("a");
  link.className=featured?"featured-link":"news-item";
- link.href="news-article.html?id="+encodeURIComponent(item.id);
+ link.href=item.url;
  const image=document.createElement("img");
  image.className=featured?"featured-image":"news-item-image";
- image.src=item.imageUrl||"/assets/hero-ai.jpg";
+ image.src=item.image||"/assets/hero-ai.jpg";
  image.alt=item.imageAlt||item.title||"";
  image.loading=featured?"eager":"lazy";
  image.onerror=()=>{image.onerror=null;image.src="/assets/hero-ai.jpg";};
@@ -99,12 +99,10 @@ function renderNews(){
 newsSearch.addEventListener("input",renderNews);
 fetch("/news.json").then(response=>{if(!response.ok)throw new Error("news.json");return response.json();}).then(records=>{
  newsItems=records.filter(item=>item.published===true).sort((a,b)=>new Date(b.publishedAt||0)-new Date(a.publishedAt||0)).map(item=>({
-  id:item.id,
   title:item.title||"خبر تقني",
   image:item.imageUrl||"",
   category:item.category||"أخبار التقنية",
   url:"news-article.html?id="+encodeURIComponent(item.id),
-  imageUrl:item.imageUrl||"",
   imageAlt:item.imageAlt||item.title||""
  }));
  renderNews();
