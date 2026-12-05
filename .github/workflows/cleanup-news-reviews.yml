@@ -32,12 +32,12 @@ jobs:
 
       - name: Save cleaned review queue
         run: |
-          if git diff --quiet -- pending-news.json; then
+          if git diff --quiet -- pending-news.json review-deletion-log.jsonl; then
             echo "No expired reviews to remove."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pending-news.json
-          git commit -m "Expire failed news reviews after 10 hours"
+          git add pending-news.json review-deletion-log.jsonl
+          git commit -m "Expire failed reviews and record deletion audit"
           git push origin HEAD:news-drafts
