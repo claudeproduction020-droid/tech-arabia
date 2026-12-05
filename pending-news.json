@@ -1360,9 +1360,10 @@
     "editorialNote": "خبر بحثي مستند إلى منشور Google Research؛ يجب الحفاظ على نسب النتائج إلى تجارب الباحثين وعدم تعميمها.",
     "editorialFlags": [],
     "aiStatus": "draft_ready",
-    "reviewStatus": "pending",
-    "published": false,
-    "sourceFetchAttempts": 1
+    "reviewStatus": "published",
+    "published": true,
+    "sourceFetchAttempts": 1,
+    "updatedAt": "2026-12-05T00:00:00Z"
   },
   {
     "id": "draft-20261205-doordash-ai-breach",
@@ -1378,9 +1379,10 @@
     "editorialNote": "المعلومات عن نوع البيانات والإجراءات مستندة إلى إفادة DoorDash الرسمية؛ لا تذكر عدد المتضررين لأنه لم يُعلن.",
     "editorialFlags": [],
     "aiStatus": "draft_ready",
-    "reviewStatus": "pending",
-    "published": false,
-    "sourceFetchAttempts": 1
+    "reviewStatus": "published",
+    "published": true,
+    "sourceFetchAttempts": 1,
+    "updatedAt": "2026-12-05T00:00:00Z"
   },
   {
     "id": "draft-20261205-claude-file-checks",
@@ -1396,8 +1398,9 @@
     "editorialNote": "إطلاق Beta محدود بمؤسسات Enterprise والميزة off by default؛ لا تصفها كميزة عامة لجميع المستخدمين.",
     "editorialFlags": [],
     "aiStatus": "draft_ready",
-    "reviewStatus": "pending",
-    "published": false,
-    "sourceFetchAttempts": 1
+    "reviewStatus": "published",
+    "published": true,
+    "sourceFetchAttempts": 1,
+    "updatedAt": "2026-12-05T00:00:00Z"
   }
 ]
