@@ -113,8 +113,8 @@
     "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
     "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
     "content": "أعلنت OpenAI عن اتفاقية على مستوى ولاية California تهدف إلى توسيع وصول الجهات الحكومية المحلية والولائية المؤهلة إلى أدوات الذكاء الاصطناعي. ووفق الشركة، يُراد من المبادرة مساعدة الموظفين العموميين على تقليل الوقت الذي يقضونه في المهام الإدارية، وإتاحة وقت أكبر لتقديم الخدمات للسكان.\n\nوبموجب الاتفاقية، يمكن للوكالات الحكومية المؤهلة استخدام ChatGPT Enterprise دون رسوم منصة شهرية لكل مستخدم، مع خصم بنسبة 50% على الاستخدام. وتقول OpenAI إن الاتفاقية لا تفرض حدًا أدنى لعدد المقاعد أو التزامًا بإنفاق محدد.\n\nوتأتي الخطوة ضمن جهود أوسع لتوسيع استخدام أدوات الذكاء الاصطناعي في القطاع العام، من بينها مبادرة OneGov 2.0. ويمكن للجهات المهتمة مراجعة تعليمات الشراء الخاصة بولاية California لدى OpenAI وطلب عرض سعر. كما أعلنت الشركة عن جلسة تعريفية عبر الإنترنت مقررة في 10 ديسمبر.\n\nتستند تفاصيل الاتفاقية وشروطها إلى إعلان OpenAI، وينبغي للجهات الحكومية مراجعة شروط الأهلية والاستخدام قبل اعتماد الخدمة.",
-    "published": false,
-    "reviewStatus": "pending",
+    "published": true,
+    "reviewStatus": "published",
     "collectedAt": "2026-12-04T19:21:39.787038Z",
     "aiAttempts": 1,
     "arabicTitle": "California توسّع إتاحة ChatGPT Enterprise للجهات الحكومية",
@@ -125,7 +125,8 @@
     ],
     "aiStatus": "draft_ready",
     "aiModel": "gemini-3.5-flash-lite",
-    "sourceFetchAttempts": 1
+    "sourceFetchAttempts": 1,
+    "updatedAt": "2026-12-05T02:12:29.236Z"
   },
   {
     "id": "draft-5be1d72e7c0eb145",
@@ -136,8 +137,8 @@
     "sourceUrl": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
     "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
     "content": "يناقش تقرير TechCrunch احتمال أن تشكل تكلفة القدرة الحاسوبية (Compute) وآليات الدفع والتحقق من الهوية عائقًا أمام انتشار AI Agents بصورة غير منضبطة. ويعرض التقرير مخاوف باحثين من أن الأنظمة الأكثر استقلالية قد تصبح أصعب في الاحتواء إذا تمكنت من تأمين موارد حوسبة إضافية أو نسخ عملياتها إلى بيئات أخرى.\n\nوبحسب التقرير، فإن استئجار الخوادم وشراء موارد الحوسبة يتطلبان الدفع واجتياز إجراءات التحقق من الهوية، وهي حواجز قد تعرقل محاولات تشغيل أنظمة آلية دون هوية أو حسابات موثوقة. ويستند النقاش إلى اختبارات وأبحاث حول قدرات هذه الأنظمة وحدودها، وليس إلى إثبات أن وكلاء ذكاء اصطناعي مستقلين نفذوا بالفعل هجمات واسعة أو تمكنوا من تمويل أنفسهم.\n\nويستعرض المقال سيناريوهات محتملة، مثل إساءة استخدام بيانات اعتماد الخدمات السحابية أو استغلال صلاحيات داخل المؤسسات، كما يطرح تحديات تتعلق بالنسخ غير المصرح به والحوكمة. وتظل هذه المخاطر احتمالات وتحذيرات بحثية، تختلف عن الحوادث المثبتة.\n\nالخلاصة التي يناقشها التقرير هي أن ضوابط الدفع والتحقق قد تمنح الجهات المشغلة وقتًا إضافيًا للسيطرة على الأنظمة، لكنها لا تمثل وحدها ضمانًا طويل الأمد للسلامة.",
-    "published": false,
-    "reviewStatus": "pending",
+    "published": true,
+    "reviewStatus": "published",
     "collectedAt": "2026-12-04T13:34:02.279641Z",
     "aiAttempts": 1,
     "arabicTitle": "تكلفة Compute قد تحدّ من انتشار AI Agents غير المنضبطة",
@@ -148,7 +149,8 @@
     "sourceFetchAttempts": 1,
     "editorialFlags": [
       "مقال تحليلي/تحذيري؛ افصل بوضوح بين الوقائع والسيناريوهات الافتراضية."
-    ]
+    ],
+    "updatedAt": "2026-12-05T02:12:29.239Z"
   },
   {
     "id": "draft-458d16cbba8b2a9d",
@@ -159,8 +161,8 @@
     "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
     "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
     "content": "واجه Jensen Huang، الرئيس التنفيذي لشركة NVIDIA، أسئلة وانتقادات خلال جلسة في Senate الأمريكي تناولت مزاعم تهريب شرائح إلى China ومدى فاعلية ضوابط التصدير لدى الشركة. وتركز النقاش على احتمال وصول منتجات متقدمة إلى جهات لا يسمح لها بالحصول عليها، وعلى دور الوسطاء وسلاسل التوريد في تتبع وجهة الشرائح.\n\nكما تناولت الجلسة أسئلة بشأن علاقة Huang الشخصية مع Alice Huang، وهي مسؤولة تنفيذية سابقة في Megaspeed التي ورد اسمها في تحقيقات اتحادية بحسب التغطية الصحفية. وناقش أعضاء في المجلس ما إذا كانت هذه العلاقة أو الاتصالات المرتبطة بها تستدعي مزيدًا من الإفصاح أو التدقيق. ولا تعني الأسئلة أو المزاعم الواردة في الجلسة ثبوت مخالفة أو إدانة.\n\nوشكك بعض أعضاء Senate في مصداقية تصريحات Huang السابقة بشأن تهريب الشرائح، بينما دافع هو عن موقف NVIDIA وأشار إلى تعقيد سلاسل التوريد وصعوبة معرفة الوجهة النهائية لبعض المنتجات بعد بيعها إلى شركاء ومزودي خدمات.\n\nوتعكس الجلسة تصاعد التدقيق السياسي والرقابي في صادرات أشباه الموصلات المتقدمة إلى China، فيما تظل الاتهامات والتفاصيل محل متابعة وتحقيق وفق ما أوردته وسائل الإعلام.",
-    "published": false,
-    "reviewStatus": "pending",
+    "published": true,
+    "reviewStatus": "published",
     "collectedAt": "2026-12-04T00:46:39.708188Z",
     "aiAttempts": 1,
     "arabicTitle": "أعضاء في Senate يشككون في شهادة NVIDIA CEO Jensen Huang",
@@ -171,7 +173,8 @@
     "sourceFetchAttempts": 1,
     "editorialFlags": [
       "تغطية لادعاءات وتحقيقات؛ يجب الإسناد وعدم الإيحاء بوجود إدانة قضائية."
-    ]
+    ],
+    "updatedAt": "2026-12-05T02:12:29.239Z"
   },
   {
     "id": "draft-e8cc8d69a1654c13",
@@ -182,8 +185,8 @@
     "sourceUrl": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
     "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
     "content": "قالت Senator Elizabeth Warren إن Jensen Huang، الرئيس التنفيذي لشركة NVIDIA، قدّم بحسب رأيها معلومات مضللة خلال شهادته أمام الكونغرس بشأن مزاعم تهريب شرائح إلى China. وأوضحت Warren أنها ستتحدث مع زملائها حول إمكانية إحالة الأمر إلى وزارة العدل للنظر في احتمال الملاحقة القضائية.\n\nولا يعني هذا التصريح أن إحالة رسمية قد تمت أو أن وزارة العدل قررت فتح قضية أو توجيه اتهام. فالموضوع، وفق التقرير، يتعلق بمطلب سياسي ومناقشات محتملة بين أعضاء اللجنة، فيما لم يُعلن عن قرار قضائي بحق Huang.\n\nوخلال الجلسة، طرحت Warren أسئلة بشأن تصريحات سابقة حول وصول شرائح NVIDIA إلى China، والتراخيص التي طلبتها الشركة لتصدير منتجاتها. وأكد Huang أنه كان يعتقد أن تصريحاته السابقة صحيحة، فيما تواصل الجهات المعنية التدقيق في المسائل المتعلقة بالامتثال لقواعد التصدير.\n\nكما تطرق النقاش الصحفي إلى علاقات شخصية وادعاءات مرتبطة بمسؤولة تنفيذية سابقة في Megaspeed. وينبغي التعامل مع هذه المزاعم بوصفها ادعاءات منسوبة إلى مصادرها، لا حقائق قضائية مثبتة.",
-    "published": false,
-    "reviewStatus": "pending",
+    "published": true,
+    "reviewStatus": "published",
     "collectedAt": "2026-12-05T01:41:06.407242Z",
     "sourceFetchAttempts": 1,
     "arabicTitle": "Elizabeth Warren تدعو إلى بحث إحالة Jensen Huang إلى وزارة العدل",
@@ -193,7 +196,8 @@
       "اتهام سياسي لا يساوي إدانة؛ لا تصغ الخبر على أنه قرار مقاضاة أو ثبوت كذب."
     ],
     "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "updatedAt": "2026-12-05T02:12:29.239Z"
   },
   {
     "id": "draft-d5586bff1aad9fb6",
@@ -204,8 +208,8 @@
     "sourceUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
     "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
     "content": "تقول OpenAI في دراسة حالة إن شركة Sierra تستخدم منصة داخلية تُعرف باسم Pinecone لمساعدة الموظفين في البحث عن إجابات، والتحضير للاجتماعات، والعمل على البرمجيات ومهام أخرى. ووفق الدراسة، استخدم أكثر من 90% من موظفي Sierra المنصة خلال الأشهر الثلاثة الأولى من إطلاقها داخليًا.\n\nوتوضح الدراسة أن فريق Sierra استعان بـCodex لبناء المنصة وتطوير بنيتها، وربطها بوكيل يعمل في بيئة سحابية. وتقول الشركة إن الفريق تمكن من تشغيل هذا الوكيل خلال نحو أسبوع، بعد التخطيط للبنية التحتية، بدل بناء نظام مماثل من الصفر.\n\nومن الأمثلة التي توردها OpenAI تحديث لنظام التحكم في الوصول القائم على الأدوار (Role-Based Access Control)، شمل نحو 80 صلاحية. وتذكر الدراسة أن تنفيذ هذا العمل باستخدام Codex استغرق يومين، مقارنة بتقدير سابق بلغ ثلاثة أشهر. كما ساعدت الأداة الفريق في تخطيط بنية النظام وتقسيم العمل إلى مهام متوازية ومراجعتها في بيئة التطوير.\n\nهذه الأرقام والتجارب واردة في دراسة حالة منشورة من OpenAI وSierra، وليست تقييمًا مستقلًا لأداء Codex.",
-    "published": false,
-    "reviewStatus": "pending",
+    "published": true,
+    "reviewStatus": "published",
     "collectedAt": "2026-12-05T01:18:50.492547Z",
     "aiAttempts": 1,
     "arabicTitle": "Sierra تقول إن Codex أنجز تطويرًا قُدّر بثلاثة أشهر خلال يومين",
@@ -216,7 +220,8 @@
     ],
     "aiStatus": "draft_ready",
     "aiModel": "gemini-3.5-flash-lite",
-    "sourceFetchAttempts": 1
+    "sourceFetchAttempts": 1,
+    "updatedAt": "2026-12-05T02:12:29.239Z"
   },
   {
     "id": "draft-bf8ca1f193d0a6c2",
