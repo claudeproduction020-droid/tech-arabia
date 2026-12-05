@@ -139,8 +139,13 @@ box-shadow:0 8px 24px #0005,inset 0 1px 0 #ffffff08!important;
   const time=document.createElement('time');time.className='meta';time.dateTime=n.publishedAt;
   const d=new Date(n.publishedAt);time.textContent=Number.isNaN(d.getTime())?'تاريخ غير متاح':new Intl.DateTimeFormat('ar',{dateStyle:'full'}).format(d);
   const summary=document.createElement('p');summary.className='summary';summary.textContent=n.summary||'';\n  let figure=null;if(n.imageUrl&&/^https:\/\//.test(n.imageUrl)){figure=document.createElement('figure');figure.className='hero-figure';const img=document.createElement('img');img.className='hero-image';img.src=n.imageUrl;img.alt=n.imageAlt||n.title||'صورة الخبر';img.loading='eager';img.decoding='async';img.onerror=()=>{img.onerror=null;const techFallbacks=['https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85'];img.src=techFallbacks[Math.floor(Math.random()*techFallbacks.length)];};figure.append(img);if(n.imageCredit){const caption=document.createElement('figcaption');caption.className='hero-caption';caption.textContent='الصورة: '+n.imageCredit;figure.append(caption);}}
-  const contentText=typeof n.content==='string'?n.content.trim():'';
-  const content=contentText&&contentText!==String(n.summary||'').trim()?document.createElement('div'):null;
+  const summaryText=String(n.summary||'').trim();
+  let contentText=typeof n.content==='string'?n.content.trim():'';
+  const normalizeForCompare=value=>String(value||'').replace(/[\u064B-\u065F\u0670ـ]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').replace(/\s+/g,' ').trim();
+  const contentParagraphs=contentText.split(/\n\s*\n/);
+  if(summaryText&&contentParagraphs.length&&normalizeForCompare(contentParagraphs[0])===normalizeForCompare(summaryText))contentParagraphs.shift();
+  contentText=contentParagraphs.join('\n\n').trim();
+  const content=contentText?document.createElement('div'):null;
   if(content){content.className='content';content.textContent=contentText;}
   const source=document.createElement('div');source.className='sourcebox';const label=document.createElement('strong');label.textContent='المصدر الأصلي: '+(n.sourceName||'غير محدد');source.append(label);
   if(n.sourceUrl){source.append(document.createElement('br'));const link=document.createElement('a');link.href=n.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';link.textContent='فتح المصدر الأصلي';source.append(link);}
