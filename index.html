@@ -243,11 +243,15 @@ header nav a:nth-child(6):before{content:"ℹ️";background:#7895b818}
 .breaking-bubble .breaking-text{display:-webkit-box!important;max-width:100%!important;overflow:hidden!important;text-overflow:ellipsis!important;white-space:normal!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:4!important;line-height:1.45!important;font-size:13px!important;text-align:center!important}
 @media(max-width:700px){.breaking-bubble{width:158px!important;height:158px!important;min-width:158px!important;padding:15px!important;gap:7px!important}.breaking-bubble strong{font-size:12px!important;padding:5px 12px!important}.breaking-bubble .breaking-text{font-size:11px!important;-webkit-line-clamp:4!important}}
 \n
-/* Random all-direction movement for the breaking-news bubble, bounded by the top tagline and Discover CTA */
-#breaking-bubble.breaking-bubble{position:fixed!important;z-index:80!important;top:0;left:0;margin:0!important;transform:none!important;transition:left 2.8s cubic-bezier(.4,0,.2,1),top 2.8s cubic-bezier(.4,0,.2,1)!important;will-change:left,top}
-#breaking-bubble.breaking-bubble:hover{transform:scale(1.035)!important}
-@media(max-width:700px){#breaking-bubble.breaking-bubble{position:fixed!important;transform:none!important}#breaking-bubble.breaking-bubble:hover{transform:scale(1.025)!important}}
-@media(prefers-reduced-motion:reduce){#breaking-bubble.breaking-bubble{transition:none!important}}
+/* Natural floating, draggable breaking-news bubble with a pop transition */
+#breaking-bubble.breaking-bubble{position:fixed!important;z-index:80!important;top:0;left:0;margin:0!important;transform:translate3d(0,0,0);transition:box-shadow .25s ease,filter .25s ease!important;will-change:left,top,transform;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#breaking-bubble.breaking-bubble:active{cursor:grabbing}
+#breaking-bubble.breaking-bubble:hover{filter:brightness(1.12)}
+#breaking-bubble.breaking-bubble.is-dragging{transition:none!important;cursor:grabbing}
+#breaking-bubble.breaking-bubble.is-popping{pointer-events:none!important;animation:bubble-pop .42s cubic-bezier(.2,.8,.3,1) forwards!important}
+@keyframes bubble-pop{0%{transform:scale(1);opacity:1;filter:brightness(1)}35%{transform:scale(1.16);opacity:1;filter:brightness(1.8)}100%{transform:scale(.08);opacity:0;filter:brightness(2.5)}}
+@media(max-width:700px){#breaking-bubble.breaking-bubble{position:fixed!important}}
+@media(prefers-reduced-motion:reduce){#breaking-bubble.breaking-bubble.is-popping{animation:none!important;opacity:0!important}}
 
 </style>
 </head>
@@ -287,31 +291,65 @@ function startBreakingBubbleMotion(){
  const area=document.querySelector('main.wrap');
  if(!bubble||!boundsTop||!boundsBottom||!area)return;
  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
- let moveTimer;
- function moveRandomly(){
-  if(reduced.matches||document.hidden)return;
-  const topEdge=boundsTop.getBoundingClientRect().top;
-  const bottomEdge=boundsBottom.getBoundingClientRect().bottom;
-  const areaRect=area.getBoundingClientRect();
-  const size=bubble.getBoundingClientRect();
-  const minX=Math.max(8,areaRect.left);
-  const maxX=Math.max(minX,Math.min(window.innerWidth-size.width-8,areaRect.right-size.width));
-  const minY=Math.max(8,topEdge);
-  const maxY=Math.max(minY,Math.min(window.innerHeight-size.height-8,bottomEdge-size.height));
-  const x=minX+Math.random()*Math.max(0,maxX-minX);
-  const y=minY+Math.random()*Math.max(0,maxY-minY);
-  bubble.style.left=Math.round(x)+'px';
-  bubble.style.top=Math.round(y)+'px';
-  moveTimer=window.setTimeout(moveRandomly,2200+Math.random()*2300);
+ let x=0,y=0,vx=0,vy=0,targetX=0,targetY=0,lastTime=0,nextTargetAt=0,raf=0;
+ let dragging=false,moved=false,suppressClick=false,pointerId=null,lastPointerX=0,lastPointerY=0,lastPointerTime=0;
+ function limits(){
+  const topRect=boundsTop.getBoundingClientRect(),bottomRect=boundsBottom.getBoundingClientRect(),areaRect=area.getBoundingClientRect(),size=bubble.getBoundingClientRect();
+  return {minX:Math.max(8,areaRect.left),maxX:Math.max(Math.max(8,areaRect.left),Math.min(innerWidth-size.width-8,areaRect.right-size.width)),minY:Math.max(8,topRect.top),maxY:Math.max(Math.max(8,topRect.top),Math.min(innerHeight-size.height-8,bottomRect.bottom-size.height))};
  }
- function restart(){window.clearTimeout(moveTimer);if(reduced.matches){bubble.style.left='';bubble.style.top='';return;}moveRandomly();}
- restart();
- window.addEventListener('resize',restart,{passive:true});
- document.addEventListener('visibilitychange',()=>{window.clearTimeout(moveTimer);if(!document.hidden)moveRandomly();});
- reduced.addEventListener?.('change',restart);
+ function chooseTarget(){
+  const l=limits();targetX=l.minX+Math.random()*Math.max(0,l.maxX-l.minX);targetY=l.minY+Math.random()*Math.max(0,l.maxY-l.minY);
+  nextTargetAt=performance.now()+2600+Math.random()*3200;
+ }
+ function place(){bubble.style.left=x+'px';bubble.style.top=y+'px';}
+ function frame(now){
+  raf=requestAnimationFrame(frame);
+  if(document.hidden||dragging||reduced.matches){lastTime=now;return;}
+  const l=limits(),dt=Math.min(.04,(now-(lastTime||now))/1000);lastTime=now;
+  if(now>=nextTargetAt)chooseTarget();
+  const ax=(targetX-x)*1.05-vx*1.35,ay=(targetY-y)*1.05-vy*1.35;
+  vx+=ax*dt;vy+=ay*dt;x+=vx*dt;y+=vy*dt;
+  if(x<l.minX){x=l.minX;vx=Math.abs(vx)*.55;chooseTarget();}
+  if(x>l.maxX){x=l.maxX;vx=-Math.abs(vx)*.55;chooseTarget();}
+  if(y<l.minY){y=l.minY;vy=Math.abs(vy)*.55;chooseTarget();}
+  if(y>l.maxY){y=l.maxY;vy=-Math.abs(vy)*.55;chooseTarget();}
+  place();
+ }
+ function initialize(){
+  const l=limits();x=l.minX+Math.random()*Math.max(0,l.maxX-l.minX);y=l.minY+Math.random()*Math.max(0,l.maxY-l.minY);vx=vy=0;place();chooseTarget();
+  if(!raf)raf=requestAnimationFrame(frame);
+ }
+ bubble.addEventListener('pointerdown',event=>{
+  if(bubble.classList.contains('is-disabled'))return;
+  dragging=true;moved=false;pointerId=event.pointerId;lastPointerX=event.clientX;lastPointerY=event.clientY;lastPointerTime=performance.now();
+  bubble.classList.add('is-dragging');bubble.setPointerCapture?.(pointerId);event.preventDefault();
+ });
+ bubble.addEventListener('pointermove',event=>{
+  if(!dragging||event.pointerId!==pointerId)return;
+  const dx=event.clientX-lastPointerX,dy=event.clientY-lastPointerY;
+  if(Math.hypot(event.clientX-(bubble._startX??event.clientX),event.clientY-(bubble._startY??event.clientY))>7)moved=true;
+  const now=performance.now(),elapsed=Math.max(.008,(now-lastPointerTime)/1000);
+  vx=dx/elapsed;vy=dy/elapsed;lastPointerX=event.clientX;lastPointerY=event.clientY;lastPointerTime=now;
+  const l=limits();x=Math.max(l.minX,Math.min(l.maxX,event.clientX-bubble._offsetX));y=Math.max(l.minY,Math.min(l.maxY,event.clientY-bubble._offsetY));place();
+ });
+ bubble.addEventListener('pointerdown',event=>{const r=bubble.getBoundingClientRect();bubble._startX=event.clientX;bubble._startY=event.clientY;bubble._offsetX=event.clientX-r.left;bubble._offsetY=event.clientY-r.top;},{capture:true});
+ function release(event){
+  if(!dragging||event.pointerId!==pointerId)return;
+  dragging=false;bubble.classList.remove('is-dragging');pointerId=null;
+  if(moved){suppressClick=true;setTimeout(()=>{suppressClick=false;},450);targetX=x+vx*.5;targetY=y+vy*.5;nextTargetAt=performance.now()+1800;}
+ }
+ bubble.addEventListener('pointerup',release);bubble.addEventListener('pointercancel',release);
+ bubble.addEventListener('click',event=>{
+  if(suppressClick){event.preventDefault();event.stopPropagation();suppressClick=false;return;}
+  const href=bubble.getAttribute('href');if(!href)return;
+  event.preventDefault();bubble.classList.add('is-popping');
+  window.setTimeout(()=>{window.location.href=href;},380);
+ });
+ window.addEventListener('resize',()=>{const l=limits();x=Math.max(l.minX,Math.min(l.maxX,x));y=Math.max(l.minY,Math.min(l.maxY,y));place();chooseTarget();},{passive:true});
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden){lastTime=0;chooseTarget();}});
+ reduced.addEventListener?.('change',()=>{if(!reduced.matches&&!raf)initialize();});
+ initialize();
 }
-
-startBreakingBubbleMotion();
 fetch('news.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(items=>{publishedNews=items.filter(n=>n.published===true).sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt));if(publishedNews.length){breakingText.textContent=publishedNews[0].title;setBreakingNewsLink(publishedNews[0]);}else{breakingText.textContent='لا توجد أخبار منشورة حالياً';setBreakingNewsLink(null);}renderHomeNews();}).catch(()=>{breakingText.textContent='تعذر تحميل الأخبار حالياً';setBreakingNewsLink(null);homeNews.textContent='تعذر تحميل الأخبار حالياً. يرجى المحاولة لاحقاً.';homeNewsCount.textContent='تعذر تحميل قائمة الأخبار';});
 newsSearch.addEventListener('input',renderHomeNews);
 fetch('articles.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{allArticles=data;[...new Set(data.map(a=>a.category))].forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;category.append(o)});render();}).catch(()=>{box.innerHTML='<p class="empty">تعذر تحميل المقالات. يرجى المحاولة لاحقاً.</p>';});
