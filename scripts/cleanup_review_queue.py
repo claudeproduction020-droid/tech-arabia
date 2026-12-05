@@ -19,6 +19,7 @@ def parse(value):
 
 kept = []
 deleted = []
+changed = False
 for item in items:
     if item.get("aiStatus") != "needs_editor_review" or item.get("published") is True:
         kept.append(item)
@@ -26,6 +27,7 @@ for item in items:
     flagged = parse(item.get("reviewFlaggedAt"))
     if flagged is None:
         item["reviewFlaggedAt"] = now.isoformat().replace("+00:00", "Z")
+        changed = True
         kept.append(item)
     elif flagged <= cutoff:
         record = {
@@ -42,7 +44,7 @@ for item in items:
     else:
         kept.append(item)
 
-if deleted or len(kept) != len(items):
+if deleted or changed or len(kept) != len(items):
     path.write_text(json.dumps(kept, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"Removed {len(deleted)} failed-verification drafts after 10 hours.")
 for item_id in deleted:
