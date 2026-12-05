@@ -255,7 +255,7 @@ header nav a:nth-child(6):before{content:"ℹ️";background:#7895b818}
 
 </style>
 </head>
-<body><div class="bubble-scene" id="bubble-scene" aria-hidden="true"></div><div class="top"><div class="wrap">بوابتك العربية إلى عالم التقنية والابتكار</div></div>
+<body><div class="top"><div class="wrap">بوابتك العربية إلى عالم التقنية والابتكار</div></div>
 <header><div class="wrap head"><a class="brand" href="#">تكنولوجيا</a><nav aria-label="التنقل الرئيسي"><a href="news.html">آخر الأخبار</a><a href="#latest">آخر المقالات</a><a href="#ai">الذكاء الاصطناعي</a><a href="#devices">أجهزة وتقنيات</a><a href="#guides">شروحات</a><a href="#about">عن الموقع</a></nav></div></header>
 <main class="wrap">
 <section class="site-search-wrap" aria-label="البحث والمقدمة">
@@ -264,8 +264,7 @@ header nav a:nth-child(6):before{content:"ℹ️";background:#7895b818}
 <input id="site-search" class="site-search-input" type="search" placeholder="ابحث في الأخبار والمقالات التقنية…" aria-label="البحث في الأخبار والمقالات" aria-autocomplete="list" aria-controls="site-search-suggestions" aria-expanded="false" autocomplete="off">
 </div></div>
 <div id="site-search-suggestions" class="site-search-suggestions" role="listbox" aria-label="اقتراحات البحث"></div>
-<section class="hero"><div><div class="tag">تكنولوجيا · عالم التقنية بالعربية</div><h1>التكنولوجيا ببساطة، ومستقبلها بين يديك</h1><p>مقالات وشروحات تساعدك على فهم التقنية والذكاء الاصطناعي والأدوات الرقمية.</p><a class="cta" href="#latest">اكتشف المحتوى ←</a></div><div class="hero-art"><img src="/assets/hero-ai.jpg?v=3" alt="روبوت ذكاء اصطناعي داخل فقاعة زجاجية مضيئة مع شريحة AI ومدينة مستقبلية" width="520" height="302" fetchpriority="high"></div></section>
-<a class="breaking-bubble" id="breaking-bubble" aria-label="افتح الخبر العاجل"><strong>خبر عاجل</strong><span class="breaking-text" id="breaking-text">لا توجد أخبار منشورة حالياً</span></a>
+<section class="hero"><div><div class="tag">تكنولوجيا · عالم التقنية بالعربية</div><h1>التكنولوجيا ببساطة، ومستقبلها بين يديك</h1><p>مقالات وشروحات تساعدك على فهم التقنية والذكاء الاصطناعي والأدوات الرقمية.</p><a class="cta" href="#latest">اكتشف المحتوى ←</a></div></section>
 </section>
 <section id="latest-news"><div class="section-title"><h2>آخر الأخبار التقنية</h2><a class="more" href="news.html">كل الأخبار ←</a></div><div class="toolbar news-search"><input id="news-search" type="search" placeholder="ابحث في الأخبار المنشورة…" aria-label="البحث في الأخبار"></div><p id="home-news-count" class="notice" aria-live="polite">أحدث الأخبار المنشورة</p><div class="news-home" id="home-news"><p class="notice">جارٍ تحميل الأخبار…</p></div></section>
 <section id="latest"><div class="section-title"><h2>المقالات والأدلة</h2><span class="more">محتوى عربي مبسّط</span></div><div class="toolbar"><input id="search" type="search" placeholder="ابحث عن مقال أو موضوع…" aria-label="بحث المقالات"><select id="category" aria-label="تصفية حسب القسم"><option value="">كل الأقسام</option></select></div><div class="grid" id="articles"><p>جارٍ تحميل المحتوى…</p></div></section>
@@ -275,88 +274,13 @@ header nav a:nth-child(6):before{content:"ℹ️";background:#7895b818}
 <section id="about"><div class="section-title"><h2>عن تكنولوجيا</h2></div><p>تكنولوجيا مشروع إعلامي وتقني عربي يهدف إلى تقديم المعرفة التقنية بلغة واضحة ومحتوى مفيد وموثوق.</p></section>
 </main><footer><div class="wrap foot"><div><a class="brand" href="#" style="color:white">تكنولوجيا</a><p>التكنولوجيا والمعرفة الرقمية باللغة العربية.</p><div class="footlinks"><a href="privacy.html">سياسة الخصوصية</a><a href="editorial-policy.html">معايير النشر والتحقق</a></div></div><p>© <span id="year"></span> تكنولوجيا — جميع الحقوق محفوظة</p></div></footer>
 <script>
-const bubbleScene=document.getElementById("bubble-scene");for(let i=0;i<15;i++){const b=document.createElement("i");b.className="bubble";const size=32+Math.random()*115;b.style.width=size+"px";b.style.height=size+"px";b.style.left=(Math.random()*100)+"%";b.style.top=(Math.random()*100)+"%";b.style.setProperty("--dur",(16+Math.random()*23)+"s");b.style.setProperty("--delay",(-Math.random()*25)+"s");b.style.opacity=(.25+Math.random()*.45).toFixed(2);bubbleScene.append(b);}
 let allArticles=[];const box=document.getElementById('articles'),search=document.getElementById('search'),category=document.getElementById('category');
 function normalizeSearchText(value){return String(value??'').toLocaleLowerCase('ar').normalize('NFKD').replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/[\u200f\u200e]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();}
 function matchesSearch(query,values){const terms=normalizeSearchText(query).split(/\s+/).filter(Boolean);if(!terms.length)return true;const haystack=normalizeSearchText(values.filter(v=>v!==null&&v!==undefined).join(' '));return terms.every(term=>haystack.includes(term));}
 function render(){const q=search.value,c=category.value;const items=allArticles.filter(a=>(!c||a.category===c)&&matchesSearch(q,[a.title,a.category,a.excerpt,a.content,a.id]));box.replaceChildren();if(!items.length){const empty=document.createElement('p');empty.className='empty';empty.textContent='لا توجد مقالات تطابق بحثك حالياً.';box.append(empty);return;}items.forEach(a=>{const card=document.createElement('article');card.className='card';const thumb=document.createElement('div');thumb.className='thumb';thumb.textContent=({'الذكاء الاصطناعي':'🤖','التقنيات الرقمية':'☁️','أجهزة وتقنيات':'📱','الأمن الرقمي':'🔐','تطوير الويب':'🌐','ثقافة رقمية':'📰'})[a.category]||'💡';const body=document.createElement('div');body.className='card-body';const cat=document.createElement('div');cat.className='category';cat.textContent=a.category;const h=document.createElement('h3');h.textContent=a.title;const p=document.createElement('p');p.textContent=a.excerpt;const link=document.createElement('a');link.className='read';link.href='article.html?id='+encodeURIComponent(a.id);link.textContent='اقرأ المقال ←';body.append(cat,h,p,link);card.append(thumb,body);box.append(card);});}
-const homeNews=document.getElementById('home-news');const breakingText=document.getElementById('breaking-text');const newsSearch=document.getElementById('news-search');const homeNewsCount=document.getElementById('home-news-count');let publishedNews=[];
+const homeNews=document.getElementById('home-news');const newsSearch=document.getElementById('news-search');const homeNewsCount=document.getElementById('home-news-count');let publishedNews=[];
 function renderHomeNews(){const q=newsSearch.value;const matches=publishedNews.filter(n=>matchesSearch(q,[n.title,n.summary,n.category,n.sourceName,n.content,n.sourceUrl,n.id]));const visible=q?matches:matches.slice(0,3);homeNews.replaceChildren();homeNewsCount.textContent=q?('نتائج البحث: '+matches.length+' خبر'):('أحدث الأخبار المنشورة — '+publishedNews.length+' خبر متاح');if(!visible.length){const p=document.createElement('p');p.className='notice';p.textContent=q?'لا توجد أخبار تطابق عبارة البحث. جرّب كلمة أخرى.':'لا توجد أخبار موثقة منشورة بعد.';homeNews.append(p);return;}visible.forEach(n=>{const card=document.createElement('article');card.className='home-news-card';const img=document.createElement('img');img.className='home-news-image';img.src=n.imageUrl||'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85';img.alt=n.imageAlt||'صورة توضيحية للخبر التقني';img.loading='lazy';img.onerror=()=>{img.onerror=null;const techFallbacks=['https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85'];img.src=techFallbacks[Math.floor(Math.random()*techFallbacks.length)];};card.append(img);const time=document.createElement('time');time.dateTime=n.publishedAt;const d=new Date(n.publishedAt);time.textContent=Number.isNaN(d.getTime())?'':new Intl.DateTimeFormat('ar',{dateStyle:'medium'}).format(d);const h=document.createElement('h3');h.textContent=n.title;const source=document.createElement('small');source.textContent='المصدر: '+(n.sourceName||'غير محدد');const a=document.createElement('a');a.href='news-article.html?id='+encodeURIComponent(n.id);a.textContent='اقرأ الخبر ←';card.append(time,h,source,a);homeNews.append(card);});}
-const breakingBubble=document.getElementById('breaking-bubble');function setBreakingNewsLink(news){if(news&&news.id){breakingBubble.href='news-article.html?id='+encodeURIComponent(news.id);breakingBubble.classList.remove('is-disabled');breakingBubble.setAttribute('aria-label','افتح الخبر العاجل: '+news.title);}else{breakingBubble.removeAttribute('href');breakingBubble.classList.add('is-disabled');breakingBubble.setAttribute('aria-label','لا يوجد خبر عاجل منشور حالياً');}}
-
-function startBreakingBubbleMotion(){
- const bubble=document.getElementById('breaking-bubble');
- const boundsTop=document.querySelector('.top .wrap');
- const boundsBottom=document.querySelector('.site-search-wrap .cta');
- const area=document.querySelector('main.wrap');
- if(!bubble||!boundsTop||!boundsBottom||!area)return;
- const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
- let x=0,y=0,vx=0,vy=0,targetX=0,targetY=0,lastTime=0,nextTargetAt=0,raf=0;
- let dragging=false,moved=false,suppressClick=false,pointerId=null,offsetX=0,offsetY=0,startPointerX=0,startPointerY=0,lastPointerX=0,lastPointerY=0,lastPointerTime=0;
- function limits(){
-  const topRect=boundsTop.getBoundingClientRect(),bottomRect=boundsBottom.getBoundingClientRect(),areaRect=area.getBoundingClientRect(),size=bubble.getBoundingClientRect();
-  return {minX:Math.max(8,areaRect.left),maxX:Math.max(Math.max(8,areaRect.left),Math.min(innerWidth-size.width-8,areaRect.right-size.width)),minY:Math.max(8,topRect.top),maxY:Math.max(Math.max(8,topRect.top),Math.min(innerHeight-size.height-8,bottomRect.bottom-size.height))};
- }
- function chooseTarget(){
-  const l=limits();targetX=l.minX+Math.random()*Math.max(0,l.maxX-l.minX);targetY=l.minY+Math.random()*Math.max(0,l.maxY-l.minY);
-  nextTargetAt=performance.now()+2600+Math.random()*3200;
- }
- function place(){bubble.style.left=x+'px';bubble.style.top=y+'px';}
- function frame(now){
-  raf=requestAnimationFrame(frame);
-  if(document.hidden||dragging||reduced.matches){lastTime=now;return;}
-  const l=limits(),dt=Math.min(.04,(now-(lastTime||now))/1000);lastTime=now;
-  if(now>=nextTargetAt)chooseTarget();
-  const ax=(targetX-x)*1.05-vx*1.35,ay=(targetY-y)*1.05-vy*1.35;
-  vx+=ax*dt;vy+=ay*dt;x+=vx*dt;y+=vy*dt;
-  if(x<l.minX){x=l.minX;vx=Math.abs(vx)*.55;chooseTarget();}
-  if(x>l.maxX){x=l.maxX;vx=-Math.abs(vx)*.55;chooseTarget();}
-  if(y<l.minY){y=l.minY;vy=Math.abs(vy)*.55;chooseTarget();}
-  if(y>l.maxY){y=l.maxY;vy=-Math.abs(vy)*.55;chooseTarget();}
-  place();
- }
- function initialize(){
-  const l=limits();x=l.minX+Math.random()*Math.max(0,l.maxX-l.minX);y=l.minY+Math.random()*Math.max(0,l.maxY-l.minY);vx=vy=0;place();chooseTarget();
-  if(!raf)raf=requestAnimationFrame(frame);
- }
- function onPointerDown(event){
-  if(bubble.classList.contains('is-disabled')||event.button!==0&&event.pointerType==='mouse')return;
-  const rect=bubble.getBoundingClientRect();
-  dragging=true;moved=false;pointerId=event.pointerId;
-  offsetX=event.clientX-rect.left;offsetY=event.clientY-rect.top;
-  startPointerX=lastPointerX=event.clientX;startPointerY=lastPointerY=event.clientY;lastPointerTime=performance.now();
-  bubble.classList.add('is-dragging');
-  if(event.cancelable)event.preventDefault();
- }
- function onPointerMove(event){
-  if(!dragging||event.pointerId!==pointerId)return;
-  const dx=event.clientX-lastPointerX,dy=event.clientY-lastPointerY;
-  if(Math.hypot(event.clientX-startPointerX,event.clientY-startPointerY)>7)moved=true;
-  const now=performance.now(),elapsed=Math.max(.008,(now-lastPointerTime)/1000);
-  vx=dx/elapsed;vy=dy/elapsed;lastPointerX=event.clientX;lastPointerY=event.clientY;lastPointerTime=now;
-  const l=limits();x=Math.max(l.minX,Math.min(l.maxX,event.clientX-offsetX));y=Math.max(l.minY,Math.min(l.maxY,event.clientY-offsetY));place();
- }
- function onPointerUp(event){
-  if(!dragging||event.pointerId!==pointerId)return;
-  dragging=false;pointerId=null;bubble.classList.remove('is-dragging');
-  if(moved){suppressClick=true;window.setTimeout(()=>{suppressClick=false;},500);targetX=x+vx*.45;targetY=y+vy*.45;nextTargetAt=performance.now()+1700;}
- }
- bubble.addEventListener('pointerdown',onPointerDown,{passive:false});
- window.addEventListener('pointermove',onPointerMove,{passive:false});
- window.addEventListener('pointerup',onPointerUp);
- window.addEventListener('pointercancel',onPointerUp);
- bubble.addEventListener('click',event=>{
-  if(suppressClick){event.preventDefault();event.stopPropagation();suppressClick=false;return;}
-  const href=bubble.getAttribute('href');if(!href)return;
-  event.preventDefault();bubble.classList.add('is-popping');
-  window.setTimeout(()=>{window.location.href=href;},380);
- });
- window.addEventListener('resize',()=>{const l=limits();x=Math.max(l.minX,Math.min(l.maxX,x));y=Math.max(l.minY,Math.min(l.maxY,y));place();chooseTarget();},{passive:true});
- document.addEventListener('visibilitychange',()=>{if(!document.hidden){lastTime=0;chooseTarget();}});
- reduced.addEventListener?.('change',()=>{if(!reduced.matches&&!raf)initialize();});
- initialize();
-}
-fetch('news.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(items=>{publishedNews=items.filter(n=>n.published===true).sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt));if(publishedNews.length){breakingText.textContent=publishedNews[0].title;setBreakingNewsLink(publishedNews[0]);}else{breakingText.textContent='لا توجد أخبار منشورة حالياً';setBreakingNewsLink(null);}renderHomeNews();}).catch(()=>{breakingText.textContent='تعذر تحميل الأخبار حالياً';setBreakingNewsLink(null);homeNews.textContent='تعذر تحميل الأخبار حالياً. يرجى المحاولة لاحقاً.';homeNewsCount.textContent='تعذر تحميل قائمة الأخبار';});
+fetch('news.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(items=>{publishedNews=items.filter(n=>n.published===true).sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt));renderHomeNews();}).catch(()=>{homeNews.textContent='تعذر تحميل الأخبار حالياً. يرجى المحاولة لاحقاً.';homeNewsCount.textContent='تعذر تحميل قائمة الأخبار';});
 newsSearch.addEventListener('input',renderHomeNews);
 fetch('articles.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{allArticles=data;[...new Set(data.map(a=>a.category))].forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;category.append(o)});render();}).catch(()=>{box.replaceChildren();const empty=document.createElement('p');empty.className='empty';empty.textContent='تعذر تحميل المقالات. يرجى المحاولة لاحقاً.';box.append(empty);});
 search.addEventListener('input',render);category.addEventListener('change',render);
@@ -391,3 +315,8 @@ siteSearch.addEventListener('keydown',event=>{
 document.addEventListener('click',event=>{if(!event.target.closest('.site-search-wrap'))closeSearchSuggestions();});
 document.getElementById('year').textContent=new Date().getFullYear();
 </script></body></html>
+<style>
+/* Homepage hero without robot artwork */
+.hero{grid-template-columns:1fr}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+</style>
