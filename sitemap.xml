@@ -59,4 +59,28 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-39c310c23ba3fb01</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-805c523ed4bf278e</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-01d91e532b58ddf3</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-d62c8719f3858e8c</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
