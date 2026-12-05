@@ -322,7 +322,7 @@ function startBreakingBubbleMotion(){
  bubble.addEventListener('pointerdown',event=>{
   if(bubble.classList.contains('is-disabled'))return;
   dragging=true;moved=false;pointerId=event.pointerId;lastPointerX=event.clientX;lastPointerY=event.clientY;lastPointerTime=performance.now();
-  bubble.classList.add('is-dragging');bubble.setPointerCapture?.(pointerId);event.preventDefault();
+  bubble.classList.add('is-dragging');bubble.setPointerCapture?.(pointerId);
  });
  bubble.addEventListener('pointermove',event=>{
   if(!dragging||event.pointerId!==pointerId)return;
