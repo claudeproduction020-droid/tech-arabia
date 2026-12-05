@@ -24,6 +24,12 @@ jobs:
         with:
           ref: news-drafts
 
+      - name: Checkout production branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: production
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -74,17 +80,31 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_TECH_ARABIA_2026 }}
         run: python scripts/prepare_arabic_drafts.py
 
-      - name: Save new drafts
+      - name: Publish only drafts that pass every automatic quality check
+        run: python scripts/publish_ready_news.py
+
+      - name: Commit published news to production
+        working-directory: production
         run: |
-          if git diff --quiet -- pending-news.json; then
-            echo "No new drafts to save."
-            exit 0
+          if ! git diff --quiet -- news.json sitemap.xml; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add news.json sitemap.xml
+            git commit -m "Automatically publish quality-checked technology news"
+            git push origin main
+          else
+            echo "No automatically publishable news; production remains unchanged."
           fi
 
+      - name: Save updated review queue
+        run: |
+          if git diff --quiet -- pending-news.json; then
+            echo "No review queue changes to save."
+            exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
           git add pending-news.json
-          git commit -m "Collect technology news drafts"
+          git commit -m "Update automatically published news queue"
           git push origin HEAD:news-drafts
           
