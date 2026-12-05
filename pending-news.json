@@ -430,14 +430,18 @@
     "sourceName": "TechCrunch AI",
     "sourceUrl": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
     "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-    "content": "",
+    "content": "أدلى الرئيس التنفيذي لشركة إنفيديا، جنسن هوانغ، بشهادته أمام لجنة المصرفية بمجلس الشيوخ، مؤكداً أنه لم يُطرد من الشركة بل تقدم باستقالته في 12 نوفمبر بعد انتهاكه مدونة السلوك الخاصة بشركة إنفيديا عبر إقامه علاقة مع موظفة رفيعة المستوى. وأوضح هوانغ رداً على أسئلة السيناتور جون كينيدي أن قرار الاستقالة كان قراره بالكامل ولم يفرضه عليه مجلس الإدارة، مشدداً على أنه أخذ الأمر على محمل الجد.\n\nوخلال الجلسة، تطرق النقاش إلى وضع الموظفة المعنية، حيث نفى هوانغ اتهامات السيناتور بأنها لم تعد في الشركة، مؤكداً أن وضعها لم يتغير. وأوضح هوانغ أن مجلس الإدارة أعاده إلى منصبه بعد 11 يوماً من استقالته نتيجة الدعم والدعوات من الموظفين والشركاء وقطاع الصناعة لعودته، إلى جانب عريضة وقعها أكثر من 200 ألف شخص وتضمنت أكثر من 10 آلاف موظف حالي في إنفيديا، فضلاً عن تصريحات دعم من قادة صناعة مثل إيلون ماسك وبالمير لكي.\n\nوفي المقابل، أبدى بعض المشرعين تحفظاتهم، حيث صرح السيناتور رافائيل وارنوك بأن القيادة المناسبة له في هذه اللحظة كانت ستكون الاستقالة النهائية، منتقداً الافتراض بأن الثراء الفاحش مؤشر على فضيلة متأصلة.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 3,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "sourceFetchAttempts": 1
+    "aiStatus": "draft_ready",
+    "sourceFetchAttempts": 2,
+    "arabicTitle": "جنسن هوانغ يؤكد أمام مجلس الشيوخ استقالته بسبب انتهاك مدونة السلوك",
+    "arabicSummary": "صرح الرئيس التنفيذي لشركة إنفيديا جنسن هوانغ بأنه استقال بعد انتهاك مدونة السلوك الخاصة بالشركة بسبب علاقة مع موظفة رفيعة المستوى، مؤكداً أن مجلس الإدارة لم يطالبه بالمغادرة. وأوضح أن قرار عودته جاء بعد 11 يوماً إثر دعم واسع النطاق من الموظفين والشركاء وقطاع الصناعة.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-d6b6a32a1b442e60",
@@ -516,7 +520,8 @@
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 3,
     "aiStatus": "error",
-    "aiError": "Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "sourceFetchAttempts": 1
   },
   {
     "id": "draft-c3acc5dacdc840ae",
@@ -526,7 +531,7 @@
     "sourceName": "TechCrunch AI",
     "sourceUrl": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
     "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-    "content": "",
+    "content": "شنت السيناتور الديمقراطية إليزابيث وارن هجوماً لاذعاً على الرئيس التنفيذي لشركة نيديا جينسن هوانغ في بداية جلسة استماع للجنة البنوك والإسكان والشؤون الحضرية بمجلس الشيوخ. واتهمت وارن هوانغ بتعريض الأمن القومي الأمريكي للخطر من أجل تحقيق أرباح لشركته، فضلاً عن شراء نفوذ سياسي، والفشل في منع تسريب الرقائق، والضغط لتقويض ضوابط التصدير. وأشارت وارن إلى أن هوانغ كذب مراراً وتكراراً بشأن مبيعات الرقائق المتقدمة للشركات العسكرية الصينية وتهريبها.\n\nتحدثت وارن خلال الجلسة عن علاقات هوانغ بإدارة ترامب، مشيرة إلى تبرعات مالية قدمها مثل التبرع بميلغ مليون دولار لحفل تنصيب ترامب ومليون دولار أخرى لتناول العشاء في مار ألاغو، إلى جانب تعهد نيديا بتقديم 25 مليون دولار. وذكرت أن وزارة التجارة في عهد ترامب سمحت بصادرات نيديا وحصنتها، بينما واجه هوانغ تساؤلات حول علاقته بالعميلة الصينية المشتبه بها أليس هوانغ وعودته لمنصبه كرئيس تنفيذي بعد تدخل رئاسي.\n\nاختتمت وارن بالقول إن تصرفات نيديا تمثل تهديداً مستمراً للولايات المتحدة وفضيحة أمن قومي وفساد كبرى. وأكدت أن الكونغرس ملزم بتمرير قوانين لحماية البلاد، مشيرة إلى أن هوانغ يواصل معارضة التنظيمات الفيدرالية لحماية أرباح شركته بينما ستعمل اللجنة على كشف الحجم الكامل للأضرار ووقف هذه التهديدات.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
@@ -534,8 +539,10 @@
     "aiStatus": "draft_ready",
     "arabicTitle": "السناتور إليزابيث وارن تنتقد رئيس إنفيديا جينسن هوانغ",
     "arabicSummary": "انتقدت السناتور إليزابيث وارن الرئيس التنفيذي لشركة إنفيديا جينسن هوانغ بشأن مبيعات الرقح لصالح الصين وعلاقاته بإدارة ترامب. واعتبرت وارن هذا الجدل بمثابة فضيحة تتعلق بالأمن القومي والفساد السياسي.",
-    "editorialNote": "المعلومات مستمدة حصراً من موجز RSS المتاح، ويُفضل مراجعة النص الأصلي للمقال لضمان دقة تفاصيل الانتقادات الموجهة.",
-    "aiModel": "gemini-3.5-flash-lite"
+    "editorialNote": "",
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "editorialFlags": []
   },
   {
     "id": "draft-1e09a476ae1eea9e",
@@ -545,7 +552,7 @@
     "sourceName": "TechCrunch AI",
     "sourceUrl": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
     "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-    "content": "",
+    "content": "أعلنت شركة The Browser Company عن إغلاق متصفح Arc في وقت سابق من هذا الشهر بعد فشله في النمو خارج قاعدة معجبيه الأساسية، ليظهر بديل جديد يدعى Dew يضم ميزات مشابهة ووكلاء ذكاء اصطناعي لأتمتة سير العمل. المتصفح الجديد من تطوير مهياد غاسيميبويانغتشي، المؤسس المشارك والرئيس التنفيذي السابق لمتصفح SigmaOS المدعوم من واي كومبينايتور.\n\nيشبه متصفح Dew نظيره Arc في وجود شريط جانبي، وطريقة لتثبيت المواقع المفضلة، وإمكانية إنشاء مساحات عمل لمجموعات الاستخدام المختلفة. كما يتضمن شريط أوامر للتنقل وإجراء عمليات البحث، بالإضافة إلى ميزة البحث الكسول وميزة عرض النوافذ المصغرة وعرض علامات التبويب المقسمة.\n\nيعتمد المتصفح على ميزات الذكاء الاصطناعي لترتيب علامات التبويب والتنزيلات، ويوفر وكيل ذكاء اصطناعي للبحث وجمع المعلومات واستخدام المتصفح نيابة عن المستخدم. يمتلك Dew واجهة سطر أوامر وبروتوكول سياق النموذج الخاص به، ويعمل على محركي WebKit وChromium في نفس الوقت.\n\nتتيح الشركة للمستخدمين تجربة المتصفح مجاناً مع 500 رصيد ذكاء اصطناعي شهرياً، مع إمكانية إيقاف تشغيل ميزات الذكاء الاصطناعي بالكامل، وخطط مدفوعة تبدأ من 20 دولاراً شهرياً لـ 2000 رصيد. يعمل المتصفح حالياً على أجهزة ماك المزودة بشالكات أبل سيليكون، بينما تخطط الشركة لتوفير دعم لنظامي ويندوز ولينكس.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
@@ -553,8 +560,10 @@
     "aiStatus": "draft_ready",
     "arabicTitle": "متصفح Dew الجديد يقدم بديلاً لـ Arc مع وكلاء الذكاء الاصطناعي",
     "arabicSummary": "أفادت التقارير بأن متصفح Dew الجديد، الذي يُمثلاً بديلاً لمتصفح Arc مدعوماً بوكلاء الذكاء الاصطناعي، متوفر حالياً لنظام ماك فقط مع وجود خطط لدعم لينكس ويندوز.",
-    "editorialNote": "الوصف المستخرج مقتضب ويقتصر على تفاصيل الأجهزة المدعومة وميزات الذكاء الاصطناعي، لذا يُنصح بمراجعة النص الأصلي للمقال لمزيد من التفاصيل قبل النشر النهائي.",
-    "aiModel": "gemini-3.5-flash-lite"
+    "editorialNote": "",
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "editorialFlags": []
   },
   {
     "id": "draft-ab588bf038e29935",
@@ -569,11 +578,13 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 2,
-    "aiStatus": "draft_ready",
+    "aiStatus": "error",
     "arabicTitle": "شركة Automattic تستحوذ على أداة تصميم تعتمد على الذكاء الاصطناعي",
     "arabicSummary": "استحوذت شركة Automattic على أداة التصميم \"Miles\" التي طورها آندي بيتلينج وسط عملية إعادة هيكلة. وقد سبق لـ Automattic الاستحواذ على شركة ناشئة أخرى لبيتلينج تحمل اسم BuddyPress.",
     "editorialNote": "المعلومات الواردة مستمدة بالكامل من ملخص الـ RSS المختصر، ويُفضل مراجعة النص الأصلي للمقال لمزيد من التفاصيل حول إعادة الهكيلة.",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-4cb875fa8c036c79",
