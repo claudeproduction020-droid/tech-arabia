@@ -1,0 +1,12 @@
+/*
+  Cloudflare Pages security headers
+  Inline scripts/styles are currently used by the site, so CSP permits them
+  while restricting resource types, framing, plugins, and base URL injection.
+*/
+ /*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self' https:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self' https: data:; connect-src 'self' https:; upgrade-insecure-requests
+ */
