@@ -312,7 +312,7 @@ header .head nav a{font-size:15px!important;font-weight:800!important;padding:7p
 </style>
 </head>
 <body><div class="top"><div class="wrap">بوابتك العربية إلى عالم التقنية والابتكار</div></div>
-<header><div class="wrap head"><a class="brand" href="#">تكنولوجيا</a><nav aria-label="التنقل الرئيسي"><a href="news.html">آخر الأخبار</a><a href="#latest">آخر المقالات</a><a href="#ai">الذكاء الاصطناعي</a><a href="#devices">أجهزة وتقنيات</a><a href="#guides">شروحات</a><a href="#about">عن الموقع</a></nav></div></header>
+<header><div class="wrap head"><a class="brand" href="#"><img class="brand-photo" src="/assets/hero-ai.jpg" alt="" aria-hidden="true"><span class="brand-title">تكنولوجيا</span></a><nav aria-label="التنقل الرئيسي"><a href="news.html">آخر الأخبار</a><a href="#latest">آخر المقالات</a><a href="#ai">الذكاء الاصطناعي</a><a href="#devices">أجهزة وتقنيات</a><a href="#guides">شروحات</a><a href="#about">عن الموقع</a></nav></div></header>
 <main class="wrap">
 <section class="site-search-wrap" aria-label="البحث والمقدمة">
 <div class="site-search-panel"><div class="site-search-inner">
@@ -407,5 +407,51 @@ header .head nav a{
     justify-content:flex-start!important;
     padding:2px 0 7px;
   }
+}
+</style>
+
+<style>
+/* Reliable visible masthead image layer */
+header .head .brand{
+  position:relative!important;
+  isolation:isolate;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  background:#111923!important;
+  overflow:hidden!important;
+  text-decoration:none!important;
+}
+header .head .brand .brand-photo{
+  position:absolute!important;
+  inset:0!important;
+  z-index:-1!important;
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  min-height:100%!important;
+  object-fit:cover!important;
+  object-position:center 45%!important;
+  opacity:1!important;
+}
+header .head .brand .brand-title{
+  position:relative!important;
+  z-index:1!important;
+  color:#fff!important;
+  font-size:clamp(32px,5vw,46px)!important;
+  font-weight:950!important;
+  text-shadow:0 3px 18px #000!important;
+}
+header .head .brand:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:0;
+  background:linear-gradient(90deg,#050a12a8,#050a1250,#050a12a8);
+  pointer-events:none;
+}
+@media(max-width:700px){
+  header .head .brand{min-height:100px!important}
+  header .head .brand .brand-title{font-size:34px!important}
 }
 </style>
