@@ -13,9 +13,10 @@
     "editorialNote": "تمت مراجعة الخبر مقابل منشور Google Research بتاريخ 3 ديسمبر 2026. يجب إبقاء التحذير الطبي واضحًا وعدم وصف MedGemma كأداة تشخيص جاهزة.",
     "editorialFlags": [],
     "aiStatus": "editorially_reviewed",
-    "reviewStatus": "accepted",
-    "published": false,
-    "sourceFetchAttempts": 1
+    "reviewStatus": "published",
+    "published": true,
+    "sourceFetchAttempts": 1,
+    "updatedAt": "2026-12-05T00:00:00Z"
   },
   {
     "id": "draft-20261205-europe-ai-server",
@@ -31,9 +32,10 @@
     "editorialNote": "تمت مراجعة التفاصيل مقابل البيان الرسمي المنشور في 3 ديسمبر 2026. نُسب ادعاء «الأول أوروبيًا» إلى الشركتين، وفُصلت التسليمات الأولية عن الإتاحة الأوسع في 2027.",
     "editorialFlags": [],
     "aiStatus": "editorially_reviewed",
-    "reviewStatus": "accepted",
-    "published": false,
-    "sourceFetchAttempts": 1
+    "reviewStatus": "published",
+    "published": true,
+    "sourceFetchAttempts": 1,
+    "updatedAt": "2026-12-05T00:00:00Z"
   },
   {
     "id": "draft-20261205-aws-api-ai-security",
@@ -49,9 +51,10 @@
     "editorialNote": "تمت مراجعة الخبر مقابل AWS Security Blog بتاريخ 23 نوفمبر 2026. يجب عدم الإيحاء بأن الحماية تعمل تلقائيًا؛ يلزم تفعيل القواعد وربط الموارد ضمن AWS WAF.",
     "editorialFlags": [],
     "aiStatus": "editorially_reviewed",
-    "reviewStatus": "accepted",
-    "published": false,
-    "sourceFetchAttempts": 1
+    "reviewStatus": "published",
+    "published": true,
+    "sourceFetchAttempts": 1,
+    "updatedAt": "2026-12-05T00:00:00Z"
   },
   {
     "id": "draft-39c310c23ba3fb01",
