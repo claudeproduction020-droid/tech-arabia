@@ -16,8 +16,9 @@
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font-family:"Cairo",Tahoma,Arial,sans-serif}
 body{overflow-x:hidden}
-.site-header{display:block;width:100%;height:auto;min-height:90px;margin:0;padding:0;overflow:hidden;background:#0b1220}
-.site-header img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
+.site-header{display:block;width:100%;aspect-ratio:16/9;height:auto;min-height:0;margin:0;padding:0;overflow:hidden;background:#0b1220}
+.site-header img{display:block;width:100%;height:100%;max-width:100%;object-fit:cover;object-position:38% center}
+@media(min-width:700px){.site-header{aspect-ratio:2.4/1}.site-header img{object-position:center 42%}}
 .search-bar{width:100%;margin:0;padding:8px 12px;background:#211a48}
 .search-field{height:44px;display:flex;align-items:center;gap:10px;padding:0 14px;border:1px solid var(--purple-border);border-radius:999px;background:var(--purple);color:#e9e7ff}
 .search-field svg{width:19px;height:19px;flex:none;stroke:currentColor}
@@ -42,7 +43,7 @@ a:focus-visible,input:focus-visible{outline:2px solid #a5a0ff;outline-offset:3px
 </style>
 </head>
 <body>
-<header class="site-header"><img src="/assets/header.jpg" alt="" fetchpriority="high" onerror="this.onerror=null;this.src='/assets/hero-ai.jpg';"></header>
+<header class="site-header"><img src="/assets/header.jpg" alt="روبوت ذكاء اصطناعي يرمز إلى تطبيقات التكنولوجيا في مختلف المجالات" fetchpriority="high" onerror="this.onerror=null;this.src='/assets/hero-ai.jpg';"></header>
 <div class="search-bar">
 <label class="search-field" aria-label="البحث في الأخبار والمقالات التقنية">
 <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
