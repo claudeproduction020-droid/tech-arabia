@@ -56,7 +56,8 @@ jobs:
           draft = matches[0]
           title = (draft.get("arabicTitle") or "").strip()
           summary = (draft.get("arabicSummary") or "").strip()
-          scope_text = " ".join([title, summary, str(draft.get("category", "")), str(draft.get("content", ""))])
+          content = (draft.get("content") or "").strip()
+          scope_text = " ".join([title, summary, str(draft.get("category", "")), content])
           tech_terms = re.compile(
               r"\b(ai|artificial intelligence|technology|tech|software|hardware|cybersecurity|cyber|cloud|chip|semiconductor|processor|robot|smartphone|internet|telecom|data|privacy|encryption|algorithm|openai|google|nvidia|microsoft|apple|gemini|gpt)\b|"
               r"(تقني|تكنولوجيا|ذكاء اصطناعي|سيبراني|برمجيات|أجهزة|رقائق|معالج|هاتف|اتصالات|إنترنت|بيانات|خصوصية|تشفير|خوارزمية|منصة رقمية|حوسبة|روبوت|نموذج لغوي)",
@@ -70,8 +71,8 @@ jobs:
               raise SystemExit("This draft is already marked published.")
           title = (draft.get("arabicTitle") or "").strip()
           summary = (draft.get("arabicSummary") or "").strip()
-          if len(title) < 8 or len(summary) < 40:
-              raise SystemExit("The accepted draft must contain a valid Arabic title and summary.")
+          if len(title) < 8 or len(summary) < 40 or len(content) < 160:
+              raise SystemExit("The accepted draft must contain a valid Arabic title, summary, and a body of at least 160 characters.")
           if len(title) % 2 == 0 and title[:len(title)//2] == title[len(title)//2:]:
               raise SystemExit("The Arabic title appears to be duplicated; provide it once.")
           if "https://" not in draft.get("sourceUrl", ""):
@@ -127,7 +128,8 @@ jobs:
           draft = matches[0]
           title = (draft.get("arabicTitle") or "").strip()
           summary = (draft.get("arabicSummary") or "").strip()
-          scope_text = " ".join([title, summary, str(draft.get("category", "")), str(draft.get("content", ""))])
+          content = (draft.get("content") or "").strip()
+          scope_text = " ".join([title, summary, str(draft.get("category", "")), content])
           tech_terms = re.compile(
               r"\b(ai|artificial intelligence|technology|tech|software|hardware|cybersecurity|cyber|cloud|chip|semiconductor|processor|robot|smartphone|internet|telecom|data|privacy|encryption|algorithm|openai|google|nvidia|microsoft|apple|gemini|gpt)\b|"
               r"(تقني|تكنولوجيا|ذكاء اصطناعي|سيبراني|برمجيات|أجهزة|رقائق|معالج|هاتف|اتصالات|إنترنت|بيانات|خصوصية|تشفير|خوارزمية|منصة رقمية|حوسبة|روبوت|نموذج لغوي)",
@@ -141,8 +143,8 @@ jobs:
               raise SystemExit("This draft is already marked published.")
           title = (draft.get("arabicTitle") or "").strip()
           summary = (draft.get("arabicSummary") or "").strip()
-          if len(title) < 8 or len(summary) < 40:
-              raise SystemExit("The accepted draft must contain a valid Arabic title and summary.")
+          if len(title) < 8 or len(summary) < 40 or len(content) < 160:
+              raise SystemExit("The accepted draft must contain a valid Arabic title, summary, and a body of at least 160 characters.")
           if len(title) % 2 == 0 and title[:len(title)//2] == title[len(title)//2:]:
               raise SystemExit("The Arabic title appears to be duplicated; provide it once.")
           if "https://" not in draft.get("sourceUrl", ""):
