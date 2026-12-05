@@ -11,7 +11,7 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-05T01:40:21.780881Z",
-    "sourceFetchAttempts": 1,
+    "sourceFetchAttempts": 2,
     "aiStatus": "error",
     "aiError": "Gemini returned incomplete field: editorialNote"
   },
@@ -34,8 +34,8 @@
     "editorialFlags": [],
     "aiStatus": "error",
     "aiModel": "gemini-3.5-flash-lite",
-    "sourceFetchAttempts": 1,
-    "aiError": "Expecting ',' delimiter: line 4 column 1010 (char 1348)"
+    "sourceFetchAttempts": 2,
+    "aiError": "Expecting ',' delimiter: line 4 column 851 (char 1167)"
   },
   {
     "id": "draft-805c523ed4bf278e",
@@ -56,7 +56,7 @@
     "editorialFlags": [],
     "aiStatus": "error",
     "aiModel": "gemini-3.5-flash-lite",
-    "sourceFetchAttempts": 1,
+    "sourceFetchAttempts": 2,
     "aiError": "Gemini returned incomplete field: editorialNote"
   },
   {
@@ -78,7 +78,7 @@
     "editorialFlags": [],
     "aiStatus": "error",
     "aiModel": "gemini-3.5-flash-lite",
-    "sourceFetchAttempts": 1,
+    "sourceFetchAttempts": 2,
     "aiError": "Expecting ',' delimiter: line 2 column 29 (char 30)"
   },
   {
@@ -100,7 +100,7 @@
     "editorialFlags": [],
     "aiStatus": "error",
     "aiModel": "gemini-3.5-flash-lite",
-    "sourceFetchAttempts": 1,
+    "sourceFetchAttempts": 2,
     "aiError": "Gemini returned incomplete field: editorialNote"
   },
   {
