@@ -47,25 +47,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 
 
-/* Dark Slate identity: calm gray-blue, editorial contrast */
-:root{--bg:#edf1f5;--ink:#1d2938;--muted:#687789;--blue:#477daF;--dark:#202a36;--card:#f9fafb;--line:#d8e0e8;--accent:#729bc3}
-body{background:var(--bg);background-image:radial-gradient(ellipse at 80% 0%,#dce5ee 0,transparent 35%)}
-.top{background:#202a36;color:#cbd5e1}
-header{background:rgba(34,45,58,.97);border-bottom:1px solid #3a4859;color:#e8edf3}
-.brand{color:#f3f6fa}nav a{color:#d5deea}nav a:hover{background:#34465b;color:#fff}
-.hero{background:linear-gradient(125deg,#202a36 0%,#2c3d50 62%,#3c648c 100%);box-shadow:0 16px 38px #26394c25}
-.hero-art{background:radial-gradient(circle at 38% 32%,#759fc688,transparent 36%),linear-gradient(145deg,#34465b,#1b2531);color:#b8cce0}
-.cta{color:#263b51;background:#e8eef5}
-.section-title h2{color:#263545}.more,.news-home a,.read,.category{background:#e4ebf2;color:#3d6388}
-.toolbar{background:#f8fafc;border-color:#d8e0e8}
-.news-home article,.card{background:#f9fafb;border-color:#d8e0e8}
-.news-home article:hover,.card:hover{border-color:#9fb4c8;box-shadow:0 14px 28px #273a4d14}
-.thumb{background:linear-gradient(135deg,#dce4ec,#c8d5e2 55%,#b5c7d9)}
-#ai,#devices,#guides,#about{background:linear-gradient(120deg,#f8fafc,#edf2f6);border-color:#d8e0e8}
-.notice,.empty{background:#e5ebf1;border-color:#ccd7e2;border-right-color:#547da4;color:#42576c}
-footer{background:linear-gradient(120deg,#202a36,#2c3d50);color:#dce5ee}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
-
 /* drifting transparent bubbles and floating breaking ticker */
 .bubble-scene{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:radial-gradient(ellipse at 15% 15%,#477daf18,transparent 35%),radial-gradient(ellipse at 85% 70%,#38bdf812,transparent 38%)}
 .bubble{position:absolute;border-radius:50%;border:1px solid #8ccfff75;background:radial-gradient(circle at 28% 23%,#ffffffb8 0 3%,#c8eaff55 10%,#58a8ef20 42%,#0c3c7330 75%,#ffffff28 100%);box-shadow:inset -8px -12px 22px #063d7825,inset 5px 6px 15px #ffffff50,0 0 18px #55baff20;animation:bubble-drift var(--dur,22s) ease-in-out infinite alternate;animation-delay:var(--delay,0s)}
@@ -90,10 +71,6 @@ body>header,body>main,body>footer,body>.top{position:relative;z-index:1}
 .home-news-card a{width:max-content;padding:7px 12px;border-radius:9px;background:#dce6ef;transition:background .2s,color .2s}
 .home-news-card a:hover{background:#cbdbe9;color:#244c73}
 .breaking-bubble{border-color:#8bb4d4;background:linear-gradient(110deg,#d0e1efdd,#edf3f8ed,#d5e5f1dd);color:#203c57}
-/* Slightly deeper gray-blue news card frames */
-.home-news-card{background:#e9eef3;border-color:#cbd6e1}
-.home-news-image{background:linear-gradient(135deg,#cbd6e1,#aebfd0)}
-
 /* Tech Arabia electric dark visual identity */
 :root{--bg:#090c11;--ink:#f2f5f9;--muted:#a8b3c2;--blue:#398bff;--dark:#10151d;--card:#171d26;--line:#293342}
 html{background:#090c11;color-scheme:dark}
@@ -254,96 +231,48 @@ header nav a:nth-child(6):before{content:"ℹ️";background:#7895b818}
 @media(prefers-reduced-motion:reduce){#breaking-bubble.breaking-bubble.is-popping{animation:none!important;opacity:0!important}}
 
 
-/* Centered masthead with one real technology photo and simple section dividers */
-header .head{
-  display:flex!important;
-  flex-direction:column!important;
-  align-items:center!important;
-  justify-content:center!important;
-  gap:12px!important;
-  padding:12px 0 10px!important;
+\n/* Main story lives inside the original technology hero frame */\n.hero-main-news{display:block!important;padding:clamp(18px,3vw,34px)!important}\n.hero-main-news .featured-news{margin:0!important;width:100%}\n.hero-main-news .featured-label{color:#bfdbfe!important;font-size:clamp(20px,2.6vw,26px);margin-bottom:14px}\n.hero-main-news .featured-card{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);background:rgba(7,14,25,.42);border-color:#ffffff28;box-shadow:none}\n.hero-main-news .featured-image{min-height:290px}\n.hero-main-news .featured-body{padding:clamp(18px,3vw,30px)}\n.hero-main-news .featured-body h2{color:#fff!important}\n.hero-main-news .featured-body p{color:#dbeafe!important}\n.hero-main-news .featured-body small{color:#b9c9e4!important}\n@media(max-width:700px){.hero-main-news{padding:16px!important}.hero-main-news .featured-card{grid-template-columns:1fr}.hero-main-news .featured-image{height:205px;min-height:205px}}\n
+
+/* Homepage hero without robot artwork */
+.hero{grid-template-columns:1fr}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+
+
+.featured-news{margin:26px 0 36px}.featured-label{font-size:20px;font-weight:900;margin:0 0 14px;color:#398bff}.featured-card{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);overflow:hidden;border:1px solid #293342;border-radius:22px;background:linear-gradient(135deg,#171d26,#10151d);box-shadow:0 15px 35px #0005}.featured-image{width:100%;height:100%;min-height:300px;object-fit:cover;background:linear-gradient(135deg,#172638,#243d59)}.featured-body{padding:clamp(20px,4vw,36px);display:flex;flex-direction:column;justify-content:center;gap:12px}.featured-category{width:max-content;border-radius:25px;padding:5px 12px;background:#14253a;color:#75b2ff;font-size:13px;font-weight:800}.featured-body h2{font-size:clamp(22px,3.2vw,34px);line-height:1.55;margin:0;color:#f5f7fb}.featured-body p{font-size:16px;line-height:1.9;color:#b8c4d2;margin:0}.featured-body small{color:#95a4b6}.featured-link{width:max-content;margin-top:5px;padding:10px 15px;border-radius:10px;background:#398bff;color:white;font-weight:800}.featured-link:hover{background:#2677e8}@media(max-width:700px){.featured-card{grid-template-columns:1fr}.featured-image{min-height:190px;height:210px}.featured-body{padding:20px}.featured-body h2{font-size:22px}.featured-body p{font-size:14px}}
+
+/* Sticky primary navigation with horizontal scrolling on narrow screens */
+header{
+  position:sticky!important;
+  top:0!important;
+  z-index:100!important;
 }
-header .head .brand{
-  display:flex!important;
-  align-items:center!important;
-  justify-content:center!important;
-  width:100%!important;
-  min-height:118px;
-  margin:0!important;
-  border-radius:14px;
-  overflow:hidden;
-  color:#fff!important;
-  font-size:clamp(32px,5vw,46px)!important;
-  font-weight:950!important;
-  letter-spacing:0!important;
-  text-shadow:0 3px 18px #000b;
-  background:
-    linear-gradient(90deg,rgba(5,10,18,.66),rgba(5,10,18,.35),rgba(5,10,18,.66)),
-    url('/assets/hero-ai.jpg') center 45%/cover no-repeat;
-}
-header .head .brand:before{display:none!important}
 header .head nav{
-  width:100%;
-  justify-content:center!important;
-  gap:7px!important;
-  border-top:1px solid #ffffff20;
-  padding-top:9px!important;
+  display:flex;
+  flex-wrap:nowrap!important;
+  white-space:nowrap!important;
+  overflow-x:auto!important;
+  overflow-y:hidden!important;
+  max-width:100%;
+  min-width:0;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;
 }
-header .head nav a{font-size:15px!important;font-weight:800!important;padding:7px 13px!important}
-#latest-news,#latest,#ai,#devices,#guides,#about{
-  padding:22px 0 28px!important;
-  margin:0!important;
-  border:0!important;
-  border-bottom:1px solid #344252!important;
-  border-radius:0!important;
-  background:transparent!important;
-  box-shadow:none!important;
+header .head nav a{
+  flex:0 0 auto;
 }
-#ai,#devices,#guides,#about{border-right:0!important;border-left:0!important;border-top:0!important}
-.section-title{margin:8px 0 18px!important}
-.section-title h2{font-size:clamp(23px,3vw,29px)!important;font-weight:900!important}
 @media(max-width:700px){
-  header .head{width:92%!important;align-items:center!important;padding:9px 0!important}
-  header .head .brand{min-height:100px;font-size:34px!important;border-radius:12px}
-  header .head nav{justify-content:flex-start!important;overflow-x:auto!important;padding:8px 0 5px!important}
-  header .head nav a{font-size:14px!important;padding:7px 11px!important}
-  #latest-news,#latest,#ai,#devices,#guides,#about{padding:18px 0 22px!important}
+  header .head{width:100%;align-items:stretch!important}
+  header .head nav{
+    width:100%;
+    justify-content:flex-start!important;
+    padding:2px 0 7px;
+  }
 }
-
-/* Final masthead: render the photo as the link background, not as a layered img */
-header .head a.brand{
-  position:relative!important;
-  display:flex!important;
-  align-items:center!important;
-  justify-content:center!important;
-  flex:0 0 100%!important;
-  width:100%!important;
-  min-height:120px!important;
-  height:120px!important;
-  margin:0!important;
-  overflow:hidden!important;
-  border-radius:14px!important;
-  color:#fff!important;
-  background-color:#101827!important;
-  background-image:linear-gradient(rgba(5,10,18,.42),rgba(5,10,18,.42)),url('/assets/hero-ai.jpg')!important;
-  background-position:center 45%!important;
-  background-size:cover!important;
-  background-repeat:no-repeat!important;
-  font-size:clamp(34px,5vw,48px)!important;
-  font-weight:950!important;
-  text-shadow:0 3px 18px #000!important;
-}
-header .head a.brand:before,header .head a.brand:after{content:none!important;display:none!important}
-header .head a.brand .brand-photo{display:none!important}
-header .head a.brand .brand-title{position:relative!important;z-index:1!important;color:#fff!important;font-size:inherit!important;font-weight:950!important}
-@media(max-width:700px){
-  header .head a.brand{height:104px!important;min-height:104px!important;font-size:35px!important}
-}
-
 </style>
+
 </head>
 <body><div class="top"><div class="wrap">بوابتك العربية إلى عالم التقنية والابتكار</div></div>
-<header><div class="wrap head"><a class="brand" href="#"><img class="brand-photo" src="/assets/hero-ai.jpg" alt="" aria-hidden="true"><span class="brand-title">تكنولوجيا</span></a><nav aria-label="التنقل الرئيسي"><a href="news.html">آخر الأخبار</a><a href="#latest">آخر المقالات</a><a href="#ai">الذكاء الاصطناعي</a><a href="#devices">أجهزة وتقنيات</a><a href="#guides">شروحات</a><a href="#about">عن الموقع</a></nav></div></header>
+<header><div class="wrap head"><a class="brand" href="#">تكنولوجيا</a><nav aria-label="التنقل الرئيسي"><a href="news.html">آخر الأخبار</a><a href="#latest">آخر المقالات</a><a href="#ai">الذكاء الاصطناعي</a><a href="#devices">أجهزة وتقنيات</a><a href="#guides">شروحات</a><a href="#about">عن الموقع</a></nav></div></header>
 <main class="wrap">
 <section class="site-search-wrap" aria-label="البحث والمقدمة">
 <div class="site-search-panel"><div class="site-search-inner">
@@ -401,92 +330,8 @@ siteSearch.addEventListener('keydown',event=>{
 });
 document.addEventListener('click',event=>{if(!event.target.closest('.site-search-wrap'))closeSearchSuggestions();});
 document.getElementById('year').textContent=new Date().getFullYear();
-</script>\n<style>\n/* Main story lives inside the original technology hero frame */\n.hero-main-news{display:block!important;padding:clamp(18px,3vw,34px)!important}\n.hero-main-news .featured-news{margin:0!important;width:100%}\n.hero-main-news .featured-label{color:#bfdbfe!important;font-size:clamp(20px,2.6vw,26px);margin-bottom:14px}\n.hero-main-news .featured-card{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);background:rgba(7,14,25,.42);border-color:#ffffff28;box-shadow:none}\n.hero-main-news .featured-image{min-height:290px}\n.hero-main-news .featured-body{padding:clamp(18px,3vw,30px)}\n.hero-main-news .featured-body h2{color:#fff!important}\n.hero-main-news .featured-body p{color:#dbeafe!important}\n.hero-main-news .featured-body small{color:#b9c9e4!important}\n@media(max-width:700px){.hero-main-news{padding:16px!important}.hero-main-news .featured-card{grid-template-columns:1fr}.hero-main-news .featured-image{height:205px;min-height:205px}}\n</style>\n</body></html>
-<style>
-/* Homepage hero without robot artwork */
-.hero{grid-template-columns:1fr}
-@media(max-width:700px){.hero{grid-template-columns:1fr}}
-</style>
+</script>\n
+</body></html>
 
-<style>
-.featured-news{margin:26px 0 36px}.featured-label{font-size:20px;font-weight:900;margin:0 0 14px;color:#398bff}.featured-card{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);overflow:hidden;border:1px solid #293342;border-radius:22px;background:linear-gradient(135deg,#171d26,#10151d);box-shadow:0 15px 35px #0005}.featured-image{width:100%;height:100%;min-height:300px;object-fit:cover;background:linear-gradient(135deg,#172638,#243d59)}.featured-body{padding:clamp(20px,4vw,36px);display:flex;flex-direction:column;justify-content:center;gap:12px}.featured-category{width:max-content;border-radius:25px;padding:5px 12px;background:#14253a;color:#75b2ff;font-size:13px;font-weight:800}.featured-body h2{font-size:clamp(22px,3.2vw,34px);line-height:1.55;margin:0;color:#f5f7fb}.featured-body p{font-size:16px;line-height:1.9;color:#b8c4d2;margin:0}.featured-body small{color:#95a4b6}.featured-link{width:max-content;margin-top:5px;padding:10px 15px;border-radius:10px;background:#398bff;color:white;font-weight:800}.featured-link:hover{background:#2677e8}@media(max-width:700px){.featured-card{grid-template-columns:1fr}.featured-image{min-height:190px;height:210px}.featured-body{padding:20px}.featured-body h2{font-size:22px}.featured-body p{font-size:14px}}
 
-/* Sticky primary navigation with horizontal scrolling on narrow screens */
-header{
-  position:sticky!important;
-  top:0!important;
-  z-index:100!important;
-}
-header .head nav{
-  display:flex;
-  flex-wrap:nowrap!important;
-  white-space:nowrap!important;
-  overflow-x:auto!important;
-  overflow-y:hidden!important;
-  max-width:100%;
-  min-width:0;
-  -webkit-overflow-scrolling:touch;
-  scrollbar-width:thin;
-}
-header .head nav a{
-  flex:0 0 auto;
-}
-@media(max-width:700px){
-  header .head{width:100%;align-items:stretch!important}
-  header .head nav{
-    width:100%;
-    justify-content:flex-start!important;
-    padding:2px 0 7px;
-  }
-}
-</style>
 
-<style>
-/* Direct masthead photo: avoid layered pseudo-elements hiding the image */
-header .head .brand{
-  position:relative!important;
-  isolation:isolate!important;
-  display:flex!important;
-  align-items:center!important;
-  justify-content:center!important;
-  width:100%!important;
-  height:118px!important;
-  min-height:118px!important;
-  overflow:hidden!important;
-  background:#111923!important;
-  text-decoration:none!important;
-}
-header .head .brand:before,
-header .head .brand:after{display:none!important;content:none!important}
-header .head .brand .brand-photo{
-  position:absolute!important;
-  top:0!important;
-  right:0!important;
-  bottom:0!important;
-  left:0!important;
-  z-index:0!important;
-  display:block!important;
-  width:100%!important;
-  height:100%!important;
-  max-width:none!important;
-  min-height:100%!important;
-  object-fit:cover!important;
-  object-position:center 45%!important;
-  opacity:1!important;
-  filter:brightness(.62)!important;
-  pointer-events:none!important;
-}
-header .head .brand .brand-title{
-  position:relative!important;
-  z-index:1!important;
-  display:block!important;
-  color:#fff!important;
-  font-size:clamp(32px,5vw,46px)!important;
-  font-weight:950!important;
-  text-shadow:0 3px 18px #000!important;
-}
-@media(max-width:700px){
-  header .head .brand{height:100px!important;min-height:100px!important}
-  header .head .brand .brand-title{font-size:34px!important}
-}
-</style>
