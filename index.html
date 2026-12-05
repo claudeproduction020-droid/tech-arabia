@@ -191,17 +191,17 @@ header nav a:nth-child(6):before{content:"ℹ️";background:#7895b818}
 @media(max-width:700px){header nav a{gap:5px}header nav a:before{width:20px;height:20px;font-size:12px}}
 
 
-/* Hero artwork restored from the approved glass-bubble reference */
-.hero-art{overflow:hidden;padding:0;min-height:0;aspect-ratio:520/302;border:1px solid #8ccfff75!important;border-radius:22px;background:#071b34!important;box-shadow:0 16px 40px #0005,inset 0 0 25px #ffffff18!important}
-.hero-art img{display:block;width:100%;height:100%;min-height:190px;object-fit:cover;border-radius:inherit;filter:saturate(1.04)}
-@media(max-width:700px){.hero-art{min-height:0!important;aspect-ratio:16/9}.hero-art img{min-height:0}}
+/* Hero artwork: explicit dimensions prevent grid/image height collapse */
+.hero-art{position:relative!important;display:block!important;overflow:hidden!important;padding:0!important;width:100%;height:clamp(190px,26vw,302px)!important;min-height:190px!important;aspect-ratio:auto!important;border:1px solid #8ccfff75!important;border-radius:22px!important;background:#071b34!important;box-shadow:0 16px 40px #0005,inset 0 0 25px #ffffff18!important}
+.hero-art img{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;min-height:0!important;max-width:none!important;object-fit:cover!important;object-position:center!important;opacity:1!important;visibility:visible!important;border-radius:inherit!important;filter:saturate(1.04)}
+@media(max-width:700px){.hero-art{height:clamp(180px,56vw,260px)!important;min-height:180px!important}.hero-art img{min-height:0!important}}
 </style>
 </head>
 <body><div class="bubble-scene" id="bubble-scene" aria-hidden="true"></div><div class="top"><div class="wrap">بوابتك العربية إلى عالم التقنية والابتكار</div></div>
 <header><div class="wrap head"><a class="brand" href="#">تكنولوجيا</a><nav aria-label="التنقل الرئيسي"><a href="news.html">آخر الأخبار</a><a href="#latest">آخر المقالات</a><a href="#ai">الذكاء الاصطناعي</a><a href="#devices">أجهزة وتقنيات</a><a href="#guides">شروحات</a><a href="#about">عن الموقع</a></nav></div></header>
 <main class="wrap">
 <div class="breaking-bubble" aria-label="خبر عاجل"><strong>خبر عاجل</strong><span class="breaking-text" id="breaking-text">كلاودفلير تعجّل انتقالها إلى التشفير ما بعد الكم وتستهدف إكماله في 2027</span></div>
-<section class="hero"><div><div class="tag">تكنولوجيا · عالم التقنية بالعربية</div><h1>التكنولوجيا ببساطة، ومستقبلها بين يديك</h1><p>مقالات وشروحات تساعدك على فهم التقنية والذكاء الاصطناعي والأدوات الرقمية.</p><a class="cta" href="#latest">اكتشف المحتوى ←</a></div><div class="hero-art"><img src="/assets/hero-ai.jpg" alt="روبوت ذكاء اصطناعي داخل فقاعة زجاجية مضيئة مع شريحة AI ومدينة مستقبلية" width="520" height="302" fetchpriority="high"></div></section>
+<section class="hero"><div><div class="tag">تكنولوجيا · عالم التقنية بالعربية</div><h1>التكنولوجيا ببساطة، ومستقبلها بين يديك</h1><p>مقالات وشروحات تساعدك على فهم التقنية والذكاء الاصطناعي والأدوات الرقمية.</p><a class="cta" href="#latest">اكتشف المحتوى ←</a></div><div class="hero-art"><img src="/assets/hero-ai.jpg?v=3" alt="روبوت ذكاء اصطناعي داخل فقاعة زجاجية مضيئة مع شريحة AI ومدينة مستقبلية" width="520" height="302" fetchpriority="high"></div></section>
 <section id="latest-news"><div class="section-title"><h2>آخر الأخبار التقنية</h2><a class="more" href="news.html">كل الأخبار ←</a></div><div class="news-home" id="home-news"><p class="notice">جارٍ تحميل الأخبار…</p></div></section>
 <section id="latest"><div class="section-title"><h2>المقالات والأدلة</h2><span class="more">محتوى عربي مبسّط</span></div><div class="toolbar"><input id="search" type="search" placeholder="ابحث عن مقال أو موضوع…" aria-label="بحث المقالات"><select id="category" aria-label="تصفية حسب القسم"><option value="">كل الأقسام</option></select></div><div class="grid" id="articles"><p>جارٍ تحميل المحتوى…</p></div></section>
 <section id="ai"><div class="section-title"><h2>الذكاء الاصطناعي</h2></div><p class="notice">أدوات الذكاء الاصطناعي واستخداماتها وشروحاتها. نحرص على التحقق من الأخبار المتغيرة قبل نشرها.</p></section>
