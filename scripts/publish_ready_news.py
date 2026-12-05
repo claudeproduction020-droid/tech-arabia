@@ -13,7 +13,7 @@ NEWS = Path("production/news.json")
 SITEMAP = Path("production/sitemap.xml")
 MAX_PER_RUN = 5
 TECH = re.compile(
-    r"\\b(ai|artificial intelligence|technology|tech|software|hardware|cybersecurity|cyber|cloud|chip|semiconductor|processor|robot|smartphone|internet|telecom|data|privacy|encryption|algorithm|openai|google|nvidia|microsoft|apple|gemini|gpt)\\b|"
+    r"\b(ai|artificial intelligence|technology|tech|software|hardware|cybersecurity|cyber|cloud|chip|semiconductor|processor|robot|smartphone|internet|telecom|data|privacy|encryption|algorithm|openai|google|nvidia|microsoft|apple|gemini|gpt)\b|"
     r"(تقني|تكنولوجيا|ذكاء اصطناعي|سيبراني|برمجيات|أجهزة|رقائق|معالج|هاتف|اتصالات|إنترنت|بيانات|خصوصية|تشفير|خوارزمية|منصة رقمية|حوسبة|روبوت|نموذج لغوي)",
     re.I,
 )
@@ -68,7 +68,7 @@ def main():
             and arabic_chars / max(len(title), 1) >= 0.25
             and 60 <= len(summary) <= 650
             and 300 <= len(content) <= 7000
-            and len(content.split("\\n\\n")) >= 2
+            and len(content.split("\n\n")) >= 2
             and bool(TECH.search(text_scope))
             and (not item.get("imageUrl") or str(item["imageUrl"]).startswith("https://"))
             and not item.get("editorialNote", "").strip()
@@ -108,7 +108,7 @@ def main():
 
     if published:
         news.sort(key=lambda n: str(n.get("publishedAt", "")), reverse=True)
-        NEWS.write_text(json.dumps(news, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        NEWS.write_text(json.dumps(news, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
         namespace = "http://www.sitemaps.org/schemas/sitemap/0.9"
         ET.register_namespace("", namespace)
@@ -136,7 +136,7 @@ def main():
         ET.indent(tree, space="  ")
         tree.write(SITEMAP, encoding="utf-8", xml_declaration=True)
 
-    QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Automatically published: {len(published)}; held for editorial review: {rejected}.")
     for draft_id in published:
         print("PUBLISHED:", draft_id)
