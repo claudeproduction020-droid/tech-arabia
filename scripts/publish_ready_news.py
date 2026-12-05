@@ -9,6 +9,7 @@ from urllib.parse import quote
 import xml.etree.ElementTree as ET
 
 QUEUE = Path("pending-news.json")
+REVIEW_LOG = Path("review-deletion-log.jsonl")
 NEWS = Path("production/news.json")
 SITEMAP = Path("production/sitemap.xml")
 MAX_PER_RUN = 5
@@ -48,6 +49,16 @@ def main():
                 item["reviewFlaggedAt"] = now.isoformat().replace("+00:00", "Z")
                 retained.append(item)
             elif flagged_at <= review_cutoff:
+                record = {
+                    "id": item.get("id", "unknown"),
+                    "title": item.get("arabicTitle") or item.get("title") or "",
+                    "sourceName": item.get("sourceName") or "",
+                    "reason": "needs_editor_review تجاوزت مهلة المراجعة البالغة 10 ساعات",
+                    "reviewFlaggedAt": item.get("reviewFlaggedAt"),
+                    "deletedAt": now.isoformat().replace("+00:00", "Z"),
+                }
+                with REVIEW_LOG.open("a", encoding="utf-8") as log:
+                    log.write(json.dumps(record, ensure_ascii=False) + "\n")
                 deleted += 1
                 print("DELETED AFTER 10-HOUR REVIEW WINDOW:", item.get("id", "unknown"))
             else:
