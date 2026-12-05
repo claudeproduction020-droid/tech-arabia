@@ -242,7 +242,14 @@ header nav a:nth-child(6):before{content:"ℹ️";background:#7895b818}
 .breaking-bubble strong{padding:7px 15px!important;white-space:nowrap}
 .breaking-bubble .breaking-text{display:-webkit-box!important;max-width:100%!important;overflow:hidden!important;text-overflow:ellipsis!important;white-space:normal!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:4!important;line-height:1.45!important;font-size:13px!important;text-align:center!important}
 @media(max-width:700px){.breaking-bubble{width:158px!important;height:158px!important;min-width:158px!important;padding:15px!important;gap:7px!important}.breaking-bubble strong{font-size:12px!important;padding:5px 12px!important}.breaking-bubble .breaking-text{font-size:11px!important;-webkit-line-clamp:4!important}}
-\n</style>
+\n
+/* Random all-direction movement for the breaking-news bubble, bounded by the top tagline and Discover CTA */
+#breaking-bubble.breaking-bubble{position:fixed!important;z-index:80!important;top:0;left:0;margin:0!important;transform:none!important;transition:left 2.8s cubic-bezier(.4,0,.2,1),top 2.8s cubic-bezier(.4,0,.2,1)!important;will-change:left,top}
+#breaking-bubble.breaking-bubble:hover{transform:scale(1.035)!important}
+@media(max-width:700px){#breaking-bubble.breaking-bubble{position:fixed!important;transform:none!important}#breaking-bubble.breaking-bubble:hover{transform:scale(1.025)!important}}
+@media(prefers-reduced-motion:reduce){#breaking-bubble.breaking-bubble{transition:none!important}}
+
+</style>
 </head>
 <body><div class="bubble-scene" id="bubble-scene" aria-hidden="true"></div><div class="top"><div class="wrap">بوابتك العربية إلى عالم التقنية والابتكار</div></div>
 <header><div class="wrap head"><a class="brand" href="#">تكنولوجيا</a><nav aria-label="التنقل الرئيسي"><a href="news.html">آخر الأخبار</a><a href="#latest">آخر المقالات</a><a href="#ai">الذكاء الاصطناعي</a><a href="#devices">أجهزة وتقنيات</a><a href="#guides">شروحات</a><a href="#about">عن الموقع</a></nav></div></header>
@@ -272,6 +279,39 @@ function render(){const q=search.value,c=category.value;const items=allArticles.
 const homeNews=document.getElementById('home-news');const breakingText=document.getElementById('breaking-text');const newsSearch=document.getElementById('news-search');const homeNewsCount=document.getElementById('home-news-count');let publishedNews=[];
 function renderHomeNews(){const q=newsSearch.value;const matches=publishedNews.filter(n=>matchesSearch(q,[n.title,n.summary,n.category,n.sourceName,n.content,n.sourceUrl,n.id]));const visible=q?matches:matches.slice(0,3);homeNews.replaceChildren();homeNewsCount.textContent=q?('نتائج البحث: '+matches.length+' خبر'):('أحدث الأخبار المنشورة — '+publishedNews.length+' خبر متاح');if(!visible.length){const p=document.createElement('p');p.className='notice';p.textContent=q?'لا توجد أخبار تطابق عبارة البحث. جرّب كلمة أخرى.':'لا توجد أخبار موثقة منشورة بعد.';homeNews.append(p);return;}visible.forEach(n=>{const card=document.createElement('article');card.className='home-news-card';const img=document.createElement('img');img.className='home-news-image';img.src=n.imageUrl||'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85';img.alt=n.imageAlt||'صورة توضيحية للخبر التقني';img.loading='lazy';img.onerror=()=>{img.onerror=null;const techFallbacks=['https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85'];img.src=techFallbacks[Math.floor(Math.random()*techFallbacks.length)];};card.append(img);const time=document.createElement('time');time.dateTime=n.publishedAt;const d=new Date(n.publishedAt);time.textContent=Number.isNaN(d.getTime())?'':new Intl.DateTimeFormat('ar',{dateStyle:'medium'}).format(d);const h=document.createElement('h3');h.textContent=n.title;const source=document.createElement('small');source.textContent='المصدر: '+(n.sourceName||'غير محدد');const a=document.createElement('a');a.href='news-article.html?id='+encodeURIComponent(n.id);a.textContent='اقرأ الخبر ←';card.append(time,h,source,a);homeNews.append(card);});}
 const breakingBubble=document.getElementById('breaking-bubble');function setBreakingNewsLink(news){if(news&&news.id){breakingBubble.href='news-article.html?id='+encodeURIComponent(news.id);breakingBubble.classList.remove('is-disabled');breakingBubble.setAttribute('aria-label','افتح الخبر العاجل: '+news.title);}else{breakingBubble.removeAttribute('href');breakingBubble.classList.add('is-disabled');breakingBubble.setAttribute('aria-label','لا يوجد خبر عاجل منشور حالياً');}}
+
+function startBreakingBubbleMotion(){
+ const bubble=document.getElementById('breaking-bubble');
+ const boundsTop=document.querySelector('.top .wrap');
+ const boundsBottom=document.querySelector('.site-search-wrap .cta');
+ const area=document.querySelector('main.wrap');
+ if(!bubble||!boundsTop||!boundsBottom||!area)return;
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+ let moveTimer;
+ function moveRandomly(){
+  if(reduced.matches||document.hidden)return;
+  const topEdge=boundsTop.getBoundingClientRect().top;
+  const bottomEdge=boundsBottom.getBoundingClientRect().bottom;
+  const areaRect=area.getBoundingClientRect();
+  const size=bubble.getBoundingClientRect();
+  const minX=Math.max(8,areaRect.left);
+  const maxX=Math.max(minX,Math.min(window.innerWidth-size.width-8,areaRect.right-size.width));
+  const minY=Math.max(8,topEdge);
+  const maxY=Math.max(minY,Math.min(window.innerHeight-size.height-8,bottomEdge-size.height));
+  const x=minX+Math.random()*Math.max(0,maxX-minX);
+  const y=minY+Math.random()*Math.max(0,maxY-minY);
+  bubble.style.left=Math.round(x)+'px';
+  bubble.style.top=Math.round(y)+'px';
+  moveTimer=window.setTimeout(moveRandomly,2200+Math.random()*2300);
+ }
+ function restart(){window.clearTimeout(moveTimer);if(reduced.matches){bubble.style.left='';bubble.style.top='';return;}moveRandomly();}
+ restart();
+ window.addEventListener('resize',restart,{passive:true});
+ document.addEventListener('visibilitychange',()=>{window.clearTimeout(moveTimer);if(!document.hidden)moveRandomly();});
+ reduced.addEventListener?.('change',restart);
+}
+
+startBreakingBubbleMotion();
 fetch('news.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(items=>{publishedNews=items.filter(n=>n.published===true).sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt));if(publishedNews.length){breakingText.textContent=publishedNews[0].title;setBreakingNewsLink(publishedNews[0]);}else{breakingText.textContent='لا توجد أخبار منشورة حالياً';setBreakingNewsLink(null);}renderHomeNews();}).catch(()=>{breakingText.textContent='تعذر تحميل الأخبار حالياً';setBreakingNewsLink(null);homeNews.textContent='تعذر تحميل الأخبار حالياً. يرجى المحاولة لاحقاً.';homeNewsCount.textContent='تعذر تحميل قائمة الأخبار';});
 newsSearch.addEventListener('input',renderHomeNews);
 fetch('articles.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{allArticles=data;[...new Set(data.map(a=>a.category))].forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;category.append(o)});render();}).catch(()=>{box.innerHTML='<p class="empty">تعذر تحميل المقالات. يرجى المحاولة لاحقاً.</p>';});
