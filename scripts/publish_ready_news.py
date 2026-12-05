@@ -14,7 +14,7 @@ SITEMAP = Path("production/sitemap.xml")
 MAX_PER_RUN = 5
 TECH = re.compile(
     r"\b(ai|artificial intelligence|technology|tech|software|hardware|cybersecurity|cyber|cloud|chip|semiconductor|processor|robot|smartphone|internet|telecom|data|privacy|encryption|algorithm|openai|google|nvidia|microsoft|apple|gemini|gpt)\b|"
-    r"(تقني|تكنولوجيا|ذكاء اصطناعي|سيبراني|برمجيات|أجهزة|رقائق|معالج|هاتف|اتصالات|إنترنت|بيانات|خصوصية|تشفير|خوارزمية|منصة رقمية|حوسبة|روبوت|نموذج لغوي)",
+    r"(تقني|تقنية|تقنيات|تكنولوجيا|الذكاء الاصطناعي|ذكاء اصطناعي|إنفيديا|سيبراني|برمجيات|أجهزة|رقائق|معالج|هاتف|اتصالات|إنترنت|بيانات|خصوصية|تشفير|خوارزمية|منصة رقمية|حوسبة|روبوت|نموذج لغوي)",
     re.I,
 )
 
@@ -71,7 +71,7 @@ def main():
             and len(content.split("\n\n")) >= 2
             and bool(TECH.search(text_scope))
             and (not item.get("imageUrl") or str(item["imageUrl"]).startswith("https://"))
-            and not item.get("editorialNote", "").strip()
+            and not str(item.get("editorialNote") or "").strip()
         )
         if not valid:
             rejected += 1
