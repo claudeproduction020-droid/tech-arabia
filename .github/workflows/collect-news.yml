@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: collect-news-drafts
+  group: tech-arabia-news-queue
   cancel-in-progress: false
 
 jobs:
