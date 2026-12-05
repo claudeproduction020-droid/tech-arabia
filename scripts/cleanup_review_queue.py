@@ -5,6 +5,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 path = Path("pending-news.json")
+log_path = Path("review-deletion-log.jsonl")
 items = json.loads(path.read_text(encoding="utf-8"))
 now = datetime.now(timezone.utc)
 cutoff = now - timedelta(hours=10)
@@ -27,6 +28,16 @@ for item in items:
         item["reviewFlaggedAt"] = now.isoformat().replace("+00:00", "Z")
         kept.append(item)
     elif flagged <= cutoff:
+        record = {
+            "id": item.get("id", "unknown"),
+            "title": item.get("arabicTitle") or item.get("title") or "",
+            "sourceName": item.get("sourceName") or "",
+            "reason": "needs_editor_review تجاوزت مهلة المراجعة البالغة 10 ساعات",
+            "reviewFlaggedAt": item.get("reviewFlaggedAt"),
+            "deletedAt": now.isoformat().replace("+00:00", "Z"),
+        }
+        with log_path.open("a", encoding="utf-8") as log:
+            log.write(json.dumps(record, ensure_ascii=False) + "\n")
         deleted.append(item.get("id", "unknown"))
     else:
         kept.append(item)
