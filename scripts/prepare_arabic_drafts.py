@@ -106,39 +106,61 @@ def generate(api_key, item, source_text):
 - لا تستخدم معلوماتك العامة لسد النقص، ولا تستنتج نتائج لم يذكرها المصدر.
 - لا تدّع الاطلاع على أجزاء غير موجودة في النص المستخرج.
 - انسب الادعاءات والتوقعات إلى الجهة أو المصدر عند الحاجة.
-- اكتب المتن بالعربية الفصحى في 3 إلى 5 فقرات مترابطة دون حشو. إذا لم تدعم المادة ذلك، اكتب أقصر ما تسمح به واذكر النقص في editorialNote.
+- اكتب المتن بالعربية الفصحى في 3 إلى 5 فقرات مترابطة دون حشو. إذا لم تدعم المادة ذلك، اكتب أقصر ما تسمح به.
 - لا تكتب مقدمة عامة أو خاتمة إنشائية.
-- أخرج JSON صالحاً فقط بالمفاتيح: arabicTitle, arabicSummary, content, editorialNote.
+- أخرج JSON صالحاً فقط بالمفاتيح المطلوبة: arabicTitle, arabicSummary, content.
+- editorialNote اختياري، وإن لم يكن هناك تنبيه فاكتب سلسلة فارغة.
 - العنوان موجز، والملخص جملتان كحد أقصى، والمتن فقرات تفصل بينها سطور فارغة.
 بيانات المصدر:
 """ + json.dumps(source, ensure_ascii=False)
-    body = json.dumps({
-        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {"responseMimeType": "application/json",
-                             "maxOutputTokens": 1800}
-    }).encode("utf-8")
-    req = urllib.request.Request(
-        f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
-        data=body,
-        headers={"Content-Type": "application/json", "x-goog-api-key": api_key,
-                 "User-Agent": "TechArabiaEditorialAssistant/1.0"},
-        method="POST"
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=55) as response:
-            payload = json.loads(response.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"Gemini HTTP {exc.code}: {detail[:500]}") from exc
-    result = json.loads(payload["candidates"][0]["content"]["parts"][0]["text"])
-    for key in ("arabicTitle", "arabicSummary", "content", "editorialNote"):
-        if not isinstance(result.get(key), str) or not result[key].strip():
-            raise ValueError(f"Gemini returned incomplete field: {key}")
-    result["content"] = result["content"].strip()
-    if not 160 <= len(result["content"]) <= 7000:
-        raise ValueError("Generated article body length is outside the allowed range")
-    return result
 
+    last_error = None
+    for attempt in range(1, 3):
+        body = json.dumps({
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": {
+                "responseMimeType": "application/json",
+                "maxOutputTokens": 3000,
+                "temperature": 0.2
+            }
+        }).encode("utf-8")
+        req = urllib.request.Request(
+            f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
+            data=body,
+            headers={"Content-Type": "application/json", "x-goog-api-key": api_key,
+                     "User-Agent": "TechArabiaEditorialAssistant/1.0"},
+            method="POST"
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=55) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+            candidates = payload.get("candidates") or []
+            if not candidates:
+                raise ValueError("Gemini returned no candidates")
+            candidate = candidates[0]
+            parts = candidate.get("content", {}).get("parts", [])
+            text = "".join(part.get("text", "") for part in parts if isinstance(part, dict))
+            if not text.strip():
+                raise ValueError("Gemini returned empty response text")
+            result = json.loads(text)
+            for key in ("arabicTitle", "arabicSummary", "content"):
+                if not isinstance(result.get(key), str) or not result[key].strip():
+                    raise ValueError(f"Gemini returned incomplete field: {key}")
+            note = result.get("editorialNote", "")
+            result["editorialNote"] = note.strip() if isinstance(note, str) else ""
+            result["content"] = result["content"].strip()
+            if not 160 <= len(result["content"]) <= 7000:
+                raise ValueError("Generated article body length is outside the allowed range")
+            return result
+        except urllib.error.HTTPError as exc:
+            detail = exc.read().decode("utf-8", errors="replace")
+            raise RuntimeError(f"Gemini HTTP {exc.code}: {detail[:500]}") from exc
+        except (KeyError, ValueError, json.JSONDecodeError) as exc:
+            last_error = exc
+            print(f"Gemini response attempt {attempt}/2 could not be parsed/validated: {str(exc)[:200]}")
+            if attempt < 2:
+                time.sleep(2)
+    raise ValueError(f"Gemini response failed validation after 2 attempts: {str(last_error)[:300]}")
 
 def quality_checks(item, result, source_text):
     flags = []
