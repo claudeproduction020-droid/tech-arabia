@@ -144,10 +144,12 @@ const search=document.getElementById('search');
 const category=document.getElementById('category');
 const resultCount=document.getElementById('result-count');
 function dateLabel(value){const d=new Date(value);return Number.isNaN(d.getTime())?'تاريخ غير متاح':new Intl.DateTimeFormat('ar',{dateStyle:'medium'}).format(d);}
+function normalizeSearchText(value){return String(value??'').toLocaleLowerCase('ar').normalize('NFKD').replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/[\u200f\u200e]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();}
+function matchesSearch(query,values){const terms=normalizeSearchText(query).split(/\s+/).filter(Boolean);if(!terms.length)return true;const haystack=normalizeSearchText(values.filter(v=>v!==null&&v!==undefined).join(' '));return terms.every(term=>haystack.includes(term));}
 function render(){
- const q=search.value.trim().toLocaleLowerCase('ar');
+ const q=search.value;
  const c=category.value;
- const items=allNews.filter(n=>n.published===true&&(!c||n.category===c)&&(!q||[n.title,n.summary,n.category,n.sourceName].join(' ').toLocaleLowerCase('ar').includes(q)));
+ const items=allNews.filter(n=>n.published===true&&(!c||n.category===c)&&matchesSearch(q,[n.title,n.summary,n.content,n.category,n.sourceName,n.sourceUrl,n.id]));
  box.replaceChildren();
  resultCount.textContent=items.length===1?'خبر واحد مطابق':items.length+' أخبار مطابقة';
  if(!items.length){const p=document.createElement('p');p.className='empty';p.textContent=allNews.length?'لا توجد أخبار تطابق بحثك.':'لا توجد أخبار موثقة منشورة بعد. نضيف الخبر هنا بعد التحقق من مصدره وتاريخ نشره.';box.append(p);return;}
