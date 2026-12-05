@@ -1,5 +1,21 @@
 [
   {
+    "id": "draft-39c310c23ba3fb01",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-05T01:29:08Z",
+    "sourceName": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-05T01:40:21.780881Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini returned incomplete field: editorialNote"
+  },
+  {
     "id": "draft-8070e13f8298167d",
     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
     "category": "الذكاء الاصطناعي",
@@ -16,8 +32,10 @@
     "arabicSummary": "تشير التقارير إلى أن الإيرادات السنوية لشركة OpenAI تبلغ نحو 50 مليار دولار، مع الإشارة إلى وجود مشكلة في الفوترة تخص نموذجين جديدين.",
     "editorialNote": "الوصف الوارد قصير ويحتوي على تفاصيل محدودة، لذا يجب التحقق من المقال الأصلي للحصول على مزيد من السياق والتفاصيل حول الإيرادات وإعلانات الشركة.",
     "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiStatus": "error",
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "aiError": "Expecting ',' delimiter: line 4 column 1010 (char 1348)"
   },
   {
     "id": "draft-805c523ed4bf278e",
@@ -36,8 +54,10 @@
     "arabicSummary": "تشير البيانات الواردة إلى أن شركة TSMC تخطط لضخ 100 مليار دولار إضافية في مصنعها للرقائق في أريزونا.",
     "editorialNote": "الوصف الوارد قصير جداً، ويجب التحقق من النص الأصلي للمقال للتأكد من تفاصيل وحيثيات الاستثمار قبل النشر.",
     "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiStatus": "error",
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "aiError": "Gemini returned incomplete field: editorialNote"
   },
   {
     "id": "draft-01d91e532b58ddf3",
@@ -56,8 +76,10 @@
     "arabicSummary": "أفاد مسؤول في شركة \"أبولو ريسيرش\" بأن OpenAI تفرض قيوداً على المقيّمين المستقلين ضمن برنامجها التجريبي لاستضافة المقيّمين في مختبرها، مما أدى إلى ظهور شكاوى.",
     "editorialNote": "الوصف المستخرج قصير ويقتصر على جملة واحدة، لذا يجب التحقق من النص الأصلي للمقال لمزيد من التفاصيل حول طبيعة القيود والشكاوى قبل النشر النهائي.",
     "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiStatus": "error",
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "aiError": "Expecting ',' delimiter: line 2 column 29 (char 30)"
   },
   {
     "id": "draft-d62c8719f3858e8c",
@@ -76,8 +98,10 @@
     "arabicSummary": "أفادت البيانات أن شهادة جنسن هوانغ أمام الكابيتول هيل لإيقاف قصة تهريب شرائح كان لها تأثير عكسي وأدت إلى تفاقم أزمة شركة إنفيديا. تم استقراء هذا الملخص من وصف قصير للمصدر.",
     "editorialNote": "المعلومات الواردة مختصرة للغاية وتقتصر على عنوان ووصف موجزين، مما يتطلب مراجعة النص الأصلي للتحقق من التفاصيل الكاملة والسياق.",
     "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiStatus": "error",
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "aiError": "Gemini returned incomplete field: editorialNote"
   },
   {
     "id": "draft-7dd96501f27b5a89",
@@ -136,19 +160,6 @@
     "editorialNote": "النص مستند حصراً على ملخص RSS المتاح، ويُنصح بمراجعة المقال الأصلي للتحقق من تفاصيل جلسة الاستماع في مجلس الشيوخ.",
     "aiStatus": "draft_ready",
     "aiModel": "gemini-3.5-flash-lite"
-  },
-  {
-    "id": "draft-e8cc8d69a1654c13",
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-04T00:14:12Z",
-    "sourceName": "TechCrunch AI",
-    "sourceUrl": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-    "content": "",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-05T01:27:33.334469Z"
   },
   {
     "id": "draft-d5586bff1aad9fb6",
@@ -464,19 +475,6 @@
     "aiModel": "gemini-3.5-flash-lite"
   },
   {
-    "id": "draft-945434b71ed25cba",
-    "title": "How we measure alignment",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-03T12:00:00Z",
-    "sourceName": "OpenAI",
-    "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
-    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-    "content": "",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-05T01:27:33.334469Z"
-  },
-  {
     "id": "draft-3e66faa090f5761e",
     "title": "Pillsbury is rethinking access to its collective legal knowledge",
     "category": "الذكاء الاصطناعي",
@@ -570,19 +568,6 @@
     "arabicSummary": "نشرت OpenAI بحثاً اقتصادياً يتناول نمو استخدام الشركات لنماذج الاستدلال المتقدمة وكيفية تباين هذا الاستخدام بحسب الأدوار والقدرات. يُظهر التقرير تفاصيل استخدام هذه النماذج في بيئة الأعمال.",
     "editorialNote": "الوصف الوارد مقتضب للغاية، لذا يجب مراجعة النص الأصلي للرابط للتأكد من التفاصيل الكاملة للأرقام والنتائج الواردة في البحث قبل النشر.",
     "aiModel": "gemini-3.5-flash-lite"
-  },
-  {
-    "id": "draft-cb268dfcb2ffdabc",
-    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-02T20:00:00Z",
-    "sourceName": "OpenAI",
-    "sourceUrl": "https://openai.com/business/customer-stories/leave-a-nest",
-    "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-    "content": "",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-05T01:27:33.334469Z"
   },
   {
     "id": "draft-d2fdc11d0eb5e025",
@@ -852,19 +837,6 @@
     "aiModel": "gemini-3.5-flash-lite"
   },
   {
-    "id": "draft-02aec8b53abe4b23",
-    "title": "Bringing dots to more people in ChatGPT",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-02T00:00:00Z",
-    "sourceName": "OpenAI",
-    "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-    "content": "",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-05T01:27:33.334469Z"
-  },
-  {
     "id": "draft-019b4423fc9b0bdf",
     "title": "The unfolding Jensen Huang scandal: a timeline",
     "category": "الذكاء الاصطناعي",
@@ -962,19 +934,6 @@
     "editorialNote": "الرجاء التحقق من المقال الأصلي للتأكد من تفاصيل التوافر والخدمات، حيث أن الوصف المستورد مقتضب.",
     "editorialFlags": [],
     "aiModel": "gemini-3.5-flash-lite"
-  },
-  {
-    "id": "draft-44bff40c9fe9a872",
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-01T17:01:46Z",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "summary": "",
-    "content": "",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-05T01:27:33.334469Z"
   },
   {
     "id": "draft-8865f1872d6a4d13",
