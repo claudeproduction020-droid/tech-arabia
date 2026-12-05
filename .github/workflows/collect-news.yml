@@ -33,7 +33,7 @@ jobs:
 
       - name: Prepare Arabic editorial drafts when Gemini key is configured
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_TECH_ARABIA_2026 }}
         run: python scripts/prepare_arabic_drafts.py
 
       - name: Save new drafts
