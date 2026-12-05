@@ -11,34 +11,34 @@ function safeJson(value) {
 }
 
 function setMeta(html, attribute, name, content) {
-  const escapedName = name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const pattern = new RegExp('<meta\\b(?=[^>]*\\b' + attribute + '=["\\']' + escapedName + '["\\'])[^>]*>', "i");
+  const escapedName = name.replace(/[.*+?^$()|[\]\\]/g, "\\$&");
+  const pattern = new RegExp("<meta\\b(?=[^>]*\\b" + attribute + "=[\"']" + escapedName + "[\"'])[^>]*>", "i");
   const tag = '<meta ' + attribute + '="' + escapeHtml(name) + '" content="' + escapeHtml(content) + '">';
   if (pattern.test(html)) return html.replace(pattern, tag);
-  return html.replace("</head>", tag + "\\n</head>");
+  return html.replace("</head>", tag + "\n</head>");
 }
 
 function setCanonical(html, url) {
-  const pattern = /<link\\b(?=[^>]*\\brel=["']canonical["'])[^>]*>/i;
+  const pattern = /<link\b(?=[^>]*\brel=["']canonical["'])[^>]*>/i;
   const tag = '<link rel="canonical" href="' + escapeHtml(url) + '">';
-  return pattern.test(html) ? html.replace(pattern, tag) : html.replace("</head>", tag + "\\n</head>");
+  return pattern.test(html) ? html.replace(pattern, tag) : html.replace("</head>", tag + "\n</head>");
 }
 
 function setTitle(html, title) {
   const safe = escapeHtml(title);
-  return /<title>[\\s\\S]*?<\\/title>/i.test(html)
-    ? html.replace(/<title>[\\s\\S]*?<\\/title>/i, "<title>" + safe + "</title>")
-    : html.replace("</head>", "<title>" + safe + "</title>\\n</head>");
+  return /<title>[\s\S]*?<\/title>/i.test(html)
+    ? html.replace(/<title>[\s\S]*?<\/title>/i, "<title>" + safe + "</title>")
+    : html.replace("</head>", "<title>" + safe + "</title>\n</head>");
 }
 
 function paragraphs(value) {
-  return String(value ?? "").trim().split(/\\n\\s*\\n/).map((part) => part.trim()).filter(Boolean)
-    .map((part) => "<p>" + escapeHtml(part).replace(/\\n/g, "<br>") + "</p>").join("");
+  return String(value ?? "").trim().split(/\n\s*\n/).map((part) => part.trim()).filter(Boolean)
+    .map((part) => "<p>" + escapeHtml(part).replace(/\n/g, "<br>") + "</p>").join("");
 }
 
 function injectSchema(html, schema) {
   const script = '<script type="application/ld+json">' + safeJson(schema) + "</script>";
-  return html.replace("</head>", script + "\\n</head>");
+  return html.replace("</head>", script + "\n</head>");
 }
 
 function metadata(html, { title, description, canonical, image, imageAlt, schema, type }) {
@@ -64,8 +64,8 @@ function metadata(html, { title, description, canonical, image, imageAlt, schema
 
 function renderNews(html, item, canonical) {
   const title = item.title || "خبر تقني";
-  const description = String(item.summary || title).replace(/\\s+/g, " ").trim().slice(0, 300);
-  const image = item.imageUrl && /^https:\\/\\//i.test(item.imageUrl)
+  const description = String(item.summary || title).replace(/\s+/g, " ").trim().slice(0, 300);
+  const image = item.imageUrl && /^https:\/\//i.test(item.imageUrl)
     ? item.imageUrl : SITE + "/assets/hero-ai.jpg";
   const imageAlt = item.imageAlt || title;
   const publisher = {
@@ -95,26 +95,26 @@ function renderNews(html, item, canonical) {
   let story = '<div class="category">' + escapeHtml(item.category || "تقنية") + '</div>' +
     "<h1>" + escapeHtml(title) + '</h1><time class="meta" datetime="' + escapeHtml(item.publishedAt || "") + '">' +
     escapeHtml(dateText) + "</time>";
-  if (item.imageUrl && /^https:\\/\\//i.test(item.imageUrl)) {
+  if (item.imageUrl && /^https:\/\//i.test(item.imageUrl)) {
     story += '<figure class="hero-figure"><img class="hero-image" src="' + escapeHtml(item.imageUrl) +
       '" alt="' + escapeHtml(imageAlt) + '" loading="eager" decoding="async">';
-    if (item.imageCredit) story += "<figcaption class=\"hero-caption\">الصورة: " + escapeHtml(item.imageCredit) + "</figcaption>";
+    if (item.imageCredit) story += '<figcaption class="hero-caption">الصورة: ' + escapeHtml(item.imageCredit) + "</figcaption>";
     story += "</figure>";
   }
   story += '<p class="summary">' + escapeHtml(item.summary || "") + "</p>";
   if (item.content) story += '<div class="content">' + paragraphs(item.content) + "</div>";
   story += '<div class="sourcebox"><strong>المصدر الأصلي: ' + escapeHtml(item.sourceName || "غير محدد") + "</strong>";
-  if (item.sourceUrl && /^https:\\/\\//i.test(item.sourceUrl)) {
+  if (item.sourceUrl && /^https:\/\//i.test(item.sourceUrl)) {
     story += '<br><a href="' + escapeHtml(item.sourceUrl) + '" target="_blank" rel="noopener noreferrer">فتح المصدر الأصلي</a>';
   }
   story += "</div>";
-  html = html.replace(/(<article\\b[^>]*\\bid=["']story["'][^>]*>)[\\s\\S]*?(<\\/article>)/i, "$1" + story + "$2");
+  html = html.replace(/(<article\b[^>]*\bid=["']story["'][^>]*>)[\s\S]*?(<\/article>)/i, "$1" + story + "$2");
   return metadata(html, { title: title + " | تكنولوجيا", description, canonical, image, imageAlt, schema, type: "article" });
 }
 
 function renderArticle(html, item, canonical) {
   const title = item.title || "مقال تقني";
-  const description = String(item.excerpt || title).replace(/\\s+/g, " ").trim().slice(0, 300);
+  const description = String(item.excerpt || title).replace(/\s+/g, " ").trim().slice(0, 300);
   const image = SITE + "/assets/hero-ai.jpg";
   const imageAlt = "تكنولوجيا — " + title;
   const body = String(item.content || "");
@@ -135,13 +135,13 @@ function renderArticle(html, item, canonical) {
     url: canonical,
     isAccessibleForFree: true,
     articleBody: body.slice(0, 5000),
-    wordCount: body.trim().split(/\\s+/).filter(Boolean).length
+    wordCount: body.trim().split(/\s+/).filter(Boolean).length
   };
   const article = '<div class="category">' + escapeHtml(item.category || "تقنية") + "</div>" +
     "<h1>" + escapeHtml(title) + '</h1><div class="date">' + escapeHtml(item.date || "") + "</div>" +
     '<p class="excerpt">' + escapeHtml(item.excerpt || "") + '</p><div class="content">' +
     paragraphs(body) + '</div><p class="note">هذا محتوى توعوي عام. الأخبار العاجلة والمعلومات المتغيرة تحتاج إلى مصادر وتواريخ تحقق واضحة.</p>';
-  html = html.replace(/(<article\\b[^>]*\\bid=["']article["'][^>]*>)[\\s\\S]*?(<\\/article>)/i, "$1" + article + "$2");
+  html = html.replace(/(<article\b[^>]*\bid=["']article["'][^>]*>)[\s\S]*?(<\/article>)/i, "$1" + article + "$2");
   return metadata(html, { title: title + " | تكنولوجيا", description, canonical, image, imageAlt, schema, type: "article" });
 }
 
@@ -180,10 +180,7 @@ export async function renderDetailPage(context, kind) {
     headers.set("Content-Type", "text/html; charset=utf-8");
     headers.set("Cache-Control", "public, max-age=0, s-maxage=300, stale-while-revalidate=3600");
     headers.set("X-Robots-Tag", "index, follow, max-image-preview:large");
-    return new Response(request.method === "HEAD" ? null : html, {
-      status: 200,
-      headers
-    });
+    return new Response(request.method === "HEAD" ? null : html, { status: 200, headers });
   } catch (error) {
     return fallback();
   }
