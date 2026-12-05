@@ -1,5 +1,26 @@
 [
   {
+    "id": "draft-30dcb36e482c6904",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-05T20:22:40Z",
+    "sourceName": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "content": "أصدرت شركتا أوبن إيه آي وأنروبيك بياناً مشتركاً يناقش أبحاث التشفير الحديثة التي أثارت مخاوف الوكالات الأمنية الفيدرالية. وذكرت الشركات أن الباحثين في الشركتين وجدوا بشكل منفصل نقاط ضعف في بعض خوارزميات التشفير التي تحمي الإنترنت، مبينة أن هذه الثغرات تكمن في الرياضيات الأساسية ووجدت منذ القدم، وأن اكتشافاتها لا تشكل تهديداً فورياً للجمهور.\n\nأوضحت الشركتان أنهما تعملان بشكل وثيق مع الحكومة الأمريكية، وأعربتا عن دعمها القوي لدعوة الحكومة لتسريع الانتقال إلى التشفير ما بعد الكمي، حيث تعتمد المعايير الجديدة على مبادئ رياضية مختلفة لا تشترك في نفس نقاط الضعف. وذكرت الشركتان أنهما قيدتا الوصول إلى هذه النتائج، وشددتا الأمن حول نماذجهما الأكثر قدرة، ولم تنشرا طرقهما أو جداولها الزمنية الدقيقة للاكتشاف.\n\nتسبب الحديث عن هذه الثغرات في تكهنات حول تأثر أنظمة مثل RSA أو التشفير المنحني الإهليلجي، مما أدى إلى عمليات بيع واسعة النطاق لبيتكوين والعملات المشفرة الأخرى وسط مخاوف المتداولين من تعرضها لهجمات سيبرانية بالذكاء الاصطناعي. من جانبها، دعت وكالة الأمن القومي ووكالات أمنية أخرى إلى ترقية البنية التحتية الرقمية والقدرات السيبرانية بالتعاون بين الصناعة والحكومة.",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-05T21:57:48.875167Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "أوبن إيه آي وأنروبيك: ثغرات التشفير المكتشفة لا تشكل تهديداً فورياً",
+    "arabicSummary": "أصدرت شركتا أوبن إيه آي وأنروبيك بياناً مشتركاً يؤكد أن نقاط الضعف في التشفير التي تم اكتشافها لا تمثل تهديداً فورياً للجمهور. وأشارت الشركات إلى أنها تعمل مع الحكومة الأمريكية لتسريع الانتقال إلى التشفير ما بعد الكمي.",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "editorialFlags": [],
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
+  },
+  {
     "id": "draft-5b5935909a686805",
     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
     "category": "الذكاء الاصطناعي",
@@ -418,13 +439,14 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 3,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "sourceFetchAttempts": 1,
     "arabicTitle": "أسعار تأجير وحدات معالجة الرسومات تسجل استقراراً وسط تقييم سوق الحوسبة",
     "arabicSummary": "تحافظ أسعار تأجير وحدات معالجة الرسومات في قطاع الذكاء الاصطناعي على استقرارها رغم التقلبات المرتبطة بشركة إنفيديا والقيود التنظيمية الجديدة. ولا تزال مؤشرات السوق تظهر طلباً مستمراً على الحوسبة دون وجود أدلة على انخفاض الطلب حتى الآن.",
-    "editorialNote": "",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "editorialFlags": [],
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-6c88cc0705e85188",
@@ -439,13 +461,14 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 3,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "sourceFetchAttempts": 1,
     "arabicTitle": "رئيس إيفيديا التنفيذي يحمل سلاسل الإمداد مسؤولية تهريب الرقاقات",
     "arabicSummary": "شهد الرئيس التنفيذي لشركات إنفيديا جينسن هوانغ أمام لجنة الشيوخ المصرفية بشأن وصول رقاقات الشركة إلى الصين. وأرجع هوانغ صعوبة تتبع الشحنات إلى التعقيد الكبير لسلاسل الإمداد.",
-    "editorialNote": "",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "editorialFlags": [],
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-75e5dd0c4a7c72c1",
@@ -480,13 +503,14 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 3,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "sourceFetchAttempts": 1,
     "arabicTitle": "سام ستانويك: الحوسبة المعجلة تسرع الجدول الزمني للحوسبة الكمومية",
     "arabicSummary": "استعرض سام ستانويك مدير منتجات الحوسبة الكمومية في إنيديا، خلال فعالية في واشنطن العاصمة، التقدم المحرز في تسريع بناء الأجهزة الكمومية وتقليل الموارد المطلوبة للتطبيقات. وأعلن عن تطورات في تصحيح الأخطاء الكمومية والمعايرة التلقائية والمحاكاة.",
-    "editorialNote": "",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "editorialFlags": [],
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-99b5421dfae28939",
@@ -501,13 +525,14 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 3,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "sourceFetchAttempts": 2,
     "arabicTitle": "جنسن هوانغ يؤكد أمام مجلس الشيوخ استقالته بسبب انتهاك مدونة السلوك",
     "arabicSummary": "صرح الرئيس التنفيذي لشركة إنفيديا جنسن هوانغ بأنه استقال بعد انتهاك مدونة السلوك الخاصة بالشركة بسبب علاقة مع موظفة رفيعة المستوى، مؤكداً أن مجلس الإدارة لم يطالبه بالمغادرة. وأوضح أن قرار عودته جاء بعد 11 يوماً إثر دعم واسع النطاق من الموظفين والشركاء وقطاع الصناعة.",
-    "editorialNote": "",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "editorialFlags": [],
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-d6b6a32a1b442e60",
@@ -522,13 +547,14 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T22:11:19.478095Z",
     "aiAttempts": 3,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "sourceFetchAttempts": 1,
     "arabicTitle": "تحديثات الذكاء الاصطناعي من جوجل لشهر نوفمبر",
     "arabicSummary": "نشرت جوجل ملخصاً لأبرز تحديثات الذكاء الاصطناعي لشهر نوفمبر، تضمن إطلاق سلسلة نماذج Gemini 4 وتطويرات في البحث والتطبيقات والعتاد.",
-    "editorialNote": "",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "editorialFlags": [],
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-a874373c84227709",
@@ -543,13 +569,14 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 3,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "sourceFetchAttempts": 1,
     "arabicTitle": "هوانغ يوضح أسباب حظر نفيديا لشركة ميغاسبيد في يونيو 2025",
     "arabicSummary": "أوضح الرئيس التنفيذي لشركة نفيديا، جنسن هوانغ، للمشرعين أن الشركة أوقفت توريد رقائق الذكاء الاصطناعي لشركة ميغاسبيد الماليزية. وجاء ذلك بعد مقاومة ميغاسبيد لجهود تفتيش معداتها وسط مخاوف من تهريب الرقائق إلى الصين.",
-    "editorialNote": "",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "editorialFlags": [],
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-84c0f1c5bed17988",
@@ -564,13 +591,14 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 3,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "sourceFetchAttempts": 1,
     "arabicTitle": "أيكيدو تصبح أعلى الشركات الناشئة في مجال الأمن السيبراني قيمة في أوروبا بعد جولة تمويلية بقيمة 370 مليون دولار",
     "arabicSummary": "أعلنت شركة أيكيدو الناشئة عن جمع 370 مليون دولار لترتفع قيمتها إلى 4 مليارات دولار. وشهدت إيرادات الشركة نمواً بنسبة 400% لتصل إلى نحو 100 مليون دولار.",
-    "editorialNote": "",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "editorialFlags": [],
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-01df601e34740c06",
@@ -585,13 +613,14 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 3,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "sourceFetchAttempts": 2,
     "arabicTitle": "روري كيلي هير: الذكاء الاصطناعي الخارق يدعم قطاع الرعاية الصحية",
     "arabicSummary": "أكد مسؤول في شركة إنفيديا أن الذكاء الاصطناعي الخارق يمكن أن يسهم في تقديم مزيد من الرعاية والإنجازات للمرضى في ظل النقص المتوقع في العاملين الصحيين بحلول عام 2030. واستعرضت جلسة متخصصة أحدث التقنيات والأدوات المدعومة بالذكاء الاصطناعي لتحسين تشخيص وعلاج المرضى.",
-    "editorialNote": "",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "editorialFlags": [],
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-c3acc5dacdc840ae",
@@ -606,13 +635,14 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 3,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "arabicTitle": "السناتور إليزابيث وارن تنتقد رئيس إنفيديا جينسن هوانغ",
     "arabicSummary": "انتقدت السناتور إليزابيث وارن الرئيس التنفيذي لشركة إنفيديا جينسن هوانغ بشأن مبيعات الرقح لصالح الصين وعلاقاته بإدارة ترامب. واعتبرت وارن هذا الجدل بمثابة فضيحة تتعلق بالأمن القومي والفساد السياسي.",
-    "editorialNote": "",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 1,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-1e09a476ae1eea9e",
@@ -627,13 +657,14 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 2,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "arabicTitle": "متصفح Dew الجديد يقدم بديلاً لـ Arc مع وكلاء الذكاء الاصطناعي",
     "arabicSummary": "أفادت التقارير بأن متصفح Dew الجديد، الذي يُمثلاً بديلاً لمتصفح Arc مدعوماً بوكلاء الذكاء الاصطناعي، متوفر حالياً لنظام ماك فقط مع وجود خطط لدعم لينكس ويندوز.",
-    "editorialNote": "",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 1,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-ab588bf038e29935",
@@ -648,13 +679,14 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 2,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "arabicTitle": "شركة Automattic تستحوذ على أداة تصميم تعتمد على الذكاء الاصطناعي",
     "arabicSummary": "استحوذت شركة Automattic على أداة التصميم \"Miles\" التي طورها آندي بيتلينج وسط عملية إعادة هيكلة. وقد سبق لـ Automattic الاستحواذ على شركة ناشئة أخرى لبيتلينج تحمل اسم BuddyPress.",
-    "editorialNote": "",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 2,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-4cb875fa8c036c79",
@@ -669,13 +701,14 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 2,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "arabicTitle": "تعاون بين إنتويت وأوبن إيه آي لتطوير نظام NightFalcon الأمنية",
     "arabicSummary": "أعلنت شركة أوبن إيه آي عن بناء نظام NightFalcon بالتعاون مع إنتويت لدمج سياق الأعمال والقدرات السيبرانية. يهدف النظام الجديد إلى أتمتة التحقيقات وتوجيه عمليات المعالجة.",
-    "editorialNote": "",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 1,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-3a538bff38163b68",
@@ -754,11 +787,12 @@
     "aiAttempts": 1,
     "arabicTitle": "شركة Pillsbury تعيد التفكير في استخدام المعرفة القانونية عبر الذكاء الاصطناعي",
     "arabicSummary": "أوضح مسؤول الذكاء الاصطناعي أوز بينامرام كيف يمكن للتقنية مساعدة المحامين في الاستفادة من الأعمال السابقة للfirm مع الحفاظ على التقييم القانوني بأيديهم. تشير البيانات إلى أن الخطوة تأتي في إطار إعادة التفكير في الوصول إلى المعرفة القانونية الجماعية للشركة.",
-    "editorialNote": "",
-    "aiStatus": "draft_ready",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "aiStatus": "needs_editor_review",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 1,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-98225834297b63c0",
@@ -775,11 +809,12 @@
     "aiAttempts": 1,
     "arabicTitle": "أوبن إيه آي تتراجع عن قطع خدمة كورسور",
     "arabicSummary": "تراجعت شركة أوبن إيه آي عن قرار قطع خدمة كورسور بعد إبرام صفقة جديدة مع سبيس إكس. وتشير البيانات إلى أن هذا القرار جاء رغم التاريخ الطويل والمعقد بين قادة الشركتين.",
-    "editorialNote": "",
-    "aiStatus": "draft_ready",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "aiStatus": "needs_editor_review",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 1,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-0570db0b3beb70ac",
@@ -796,11 +831,12 @@
     "aiAttempts": 1,
     "arabicTitle": "مرور عام على مشروع Genesis التابع لوزارة الطاقة الأمريكية وNVIDIA",
     "arabicSummary": "ناقش داريو جيل من وزارة الطاقة الأمريكية وإيان باك من NVIDIA إنجازات مشروع Genesis خلال عامه الأول. انتقل المشروع من مجرد أمر تنفيذي إلى مئات المشاريع التي تشمل طاقة الاندماج والمواد الحيوية.",
-    "editorialNote": "",
-    "aiStatus": "draft_ready",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "aiStatus": "needs_editor_review",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 1,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-92c8a776335a37be",
@@ -817,11 +853,12 @@
     "aiAttempts": 1,
     "arabicTitle": "بيرني ساندرز يعتبر الذكاء الاصطناعي طوارئ وطنية",
     "arabicSummary": "أعلن السيناتور بيرني ساندرز أن الذكاء الاصطناعي يمثل \"طوارئ وطنية\"، مطالباً الكونغرس بالتحرك لمنع كارثة تهدد البشرية. وتأتي هذه التحذيرات في وقت يشهد نقاشاً واسعاً في الكونغرس مع شهادة الرئيس التنفيذي لشركة إنفيديا أمام المشرعين.",
-    "editorialNote": "",
-    "aiStatus": "draft_ready",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "aiStatus": "needs_editor_review",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 1,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-b29cd02dde08de01",
@@ -836,13 +873,14 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 2,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "arabicTitle": "الطلب على الذكاء المتقدم وفقاً لأبحاث OpenAI",
     "arabicSummary": "نشرت OpenAI بحثاً اقتصادياً يتناول نمو استخدام الشركات لنماذج الاستدلال المتقدمة وكيفية تباين هذا الاستخدام بحسب الأدوار والقدرات. يُظهر التقرير تفاصيل استخدام هذه النماذج في بيئة الأعمال.",
-    "editorialNote": "",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 2,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-d2fdc11d0eb5e025",
@@ -859,11 +897,12 @@
     "aiAttempts": 1,
     "arabicTitle": "بيرپلكسيتي ترصد مخترق ذكاء اصطناعي ذاتي",
     "arabicSummary": "أفادت التقارير بأن هجوماً سيبرانياً استهدف منصة بيرپلكسيتي باستخدام أداة مفتوحة المصدر تُدعى Cairn. وتشير البيانات إلى أن الهجوم يشبه أداة القرصنة الواسعة الانتشار Artex.",
-    "editorialNote": "",
-    "aiStatus": "draft_ready",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "aiStatus": "needs_editor_review",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 1,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-11c889721f6161ad",
@@ -880,11 +919,12 @@
     "aiAttempts": 1,
     "arabicTitle": "الرئيس التنفيذي لشركة سونار: مصانع برمجيات الذكاء الاصطناعي تحتاج إلى العنصر البشري",
     "arabicSummary": "صرح طارق شوكت، الرئيس التنفيذي لشركة سونار، بأن البشر سيظلون يلعبون دوراً كبيراً في تزويد وكلاء البرمجة بالمعلومات والسياق الصحيح. وأشار إلى أن هذه الحاجة للمساعدة البشرية ستستمر على الأقل في المستقبل المنظور.",
-    "editorialNote": "",
-    "aiStatus": "draft_ready",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "aiStatus": "needs_editor_review",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 1,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-f171c9b3b361ab4d",
@@ -901,11 +941,12 @@
     "aiAttempts": 1,
     "arabicTitle": "شهادة جينسن هوانغ الرئيس التنفيذي لشركه إنفيديا",
     "arabicSummary": "أفادت التقارير الواردة من جلسة استماع مغلقة أن الرئيس التنفيذي لشركة إنفيديا، جينسن هوانغ، أقر بتحويل رقائق إلى الصين. كما أشار إلى ضغوط مورست من قبل جي دي فانس لإعادته إلى مجلس الإدارة.",
-    "editorialNote": "",
-    "aiStatus": "draft_ready",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "aiStatus": "needs_editor_review",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 1,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-cc755601990bba4c",
@@ -922,11 +963,12 @@
     "aiAttempts": 1,
     "arabicTitle": "إنستغرام تشدد إجراءاتها ضد المحتوى الواقعي المولد بالذكاء الاصطناعي غير المُفصح عنه",
     "arabicSummary": "أفادت الشركة بأن المحتوى المولد بالذكاء الاصطناعي والذي قد يُخلط بينه وبين الصور الحقيقية بحاجة إلى توضيح يفيد بأنه مولد بالذكاء الاصطناعي. ويأتي هذا في إطار تشديد إنستغرام لتدابيرها بشأن هذا النوع من المحتوى.",
-    "editorialNote": "",
-    "aiStatus": "draft_ready",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "aiStatus": "needs_editor_review",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 1,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-b2e297b851d6969d",
@@ -943,11 +985,12 @@
     "aiAttempts": 1,
     "arabicTitle": "أوبن إي آي تطرح وكيل Dots لمشتركي ChatGPT Plus",
     "arabicSummary": "أفادت تقارير بأن شركة أوبن إي آي تقوم بطرح وكيل Dots لمشتركي ChatGPT Plus، وتحديث تصميم تطبيق الجوال ليضم تبويبًا مخصصًا له. ولم توفر البيانات الواردة تفاصيل إضافية حول آلية عمل الميزة الجديدة.",
-    "editorialNote": "",
-    "aiStatus": "draft_ready",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "aiStatus": "needs_editor_review",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 1,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-48e73841b742e248",
@@ -964,11 +1007,12 @@
     "aiAttempts": 1,
     "arabicTitle": "أمازون تدير نماذج كلود من أنثروبيك محلياً لأول مرة عبر خدماتها",
     "arabicSummary": "أفادت تقارير بأن أمازون ويب سيرفيسز (AWS) توفر نموذج كلود من شركة أنثروبيك محلياً للمرة الأولى. ويأتي ذلك من خلال إتاحة الخيار ضمن بنيتها التحتية المدارة بالكامل لمصانع الذكاء الاصطناعي.",
-    "editorialNote": "",
-    "aiStatus": "draft_ready",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "aiStatus": "needs_editor_review",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 1,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-eb890834b9db8071",
@@ -985,11 +1029,12 @@
     "aiAttempts": 1,
     "arabicTitle": "شراكة بين جيو التابعة لأمباني وأكسنتشر في مجال الذكاء الاصطناعي",
     "arabicSummary": "أفادت تقارير بأن مشروعاً مشتركاً بقيمة 480 مليون دولار يهدف إلى استهداف سوق الذكاء الاصطناعي للشركات في الولايات المتحدة عبر تطوير واختبار منتجات الذكاء الاصطناعي واستخدام قاعدة عملاء أكسنتشر.",
-    "editorialNote": "",
-    "aiStatus": "draft_ready",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "aiStatus": "needs_editor_review",
     "aiModel": "gemini-3.5-flash-lite",
     "sourceFetchAttempts": 1,
-    "editorialFlags": []
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-155d82526fe9c0d3",
@@ -999,16 +1044,19 @@
     "sourceName": "TechCrunch AI",
     "sourceUrl": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
     "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
-    "content": "",
+    "content": "أعلنت شركة أورا الناشئة ومقرها سان فرانسيسكو عن خروجها من وضع التخفي مع حصولها على تمويل بقيمة 75 مليون دولار. قادت سيكويا كابيتال وإندكس فنتشرز جولة تمويل البذرة، بينما قاد بيسمير فينتشر بارتنرز جولة السلسلة أ، بمشاركة مستثمرين بارزين مثل أندرو نج ومارك بينيوف وآخرين. ووصلت قيمة الشركة إلى 435 مليون دولار حسبما صرح المؤسس المشارك والرئيس التنفيذي عساف إيلوفيتش.\n\nتأتي هذه الخطوة لمواجهة ما يسمى بـ ضريبة الوكلاء، حيث تضطر وكلاء الذكاء الاصطناعي إلى محاكاة السلوك البشري عبر فتح المتصفحات والنقر على الأزرار لإتمام المهام البسيطة، مما يجعلها بطيئة ومكلفة. وأظهرت أبحاث أورا أن الوكلاء الذين يتصفحون مواقع مصممة للبشر قد يستهلكون رموزاً تعادل 45 ضعف ما تستهلكه المواقع المحسنة للوكلاء.\n\nتتيح أورا للشركات إدخال عناوين مواقعهم في أداة عبر الإنترنت للحصول على تقييم حول مدى قدرة وكلاء الذكاء الاصطناعي على استخدام خدماتهم ومجالات التحسين. وقامت الشركة بتوقيع عقود مع عشرات العملاء الدافعين من بينهم مونغوبدي وفيرسيل، بالإضافة إلى العمل مع جوجل وأنثروبيك وأوبن إيه آي على أبحاث ومعايير تفاعل وكلاء الذكاء الاصطناعي مع الخدمات عبر الإنترنت.\n\nتضم الشركة حالياً 25 موظفاً موزعين بين سان فرانسيسكو وتل أبيب مع تركيزها على السوق الأمريكية، وقد أسسها في شهر مايو الماضي كل من عساف إيلوفيتش ولياد يوسف الذي شغل مسبقاً منصباً في شوبيفاي ويرأس مجموعة عمل الويب الخاص بالوكلاء التابعة لاتحاد شبكة الويب العالمية.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:58.118979Z",
     "aiAttempts": 1,
     "arabicTitle": "شركة Ora تجمع 75 مليون دولار بدعم من Sequoia وIndex وBessemer",
     "arabicSummary": "جعلت شركة Ora الويب جاهزاً لوكلاء الذكاء الاصطناعي بدعم استثماري، ووصلت قيمتها إلى 435 مليون دولار بعد ستة أشهر فقط من تأسيسها مع العمل على أبحاث وكلاء الذكاء الاصطناعي.",
-    "editorialNote": "الوصف المستخرج مقتضب ولا يحتوي على تفاصيل كاملة، لذا يجب التحقق من النص الأصلي للمقال لضمان دقة الأرقام والجهات المذكورة.",
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-5bd1befd09e03063",
@@ -1018,16 +1066,19 @@
     "sourceName": "OpenAI",
     "sourceUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography",
     "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-    "content": "",
+    "content": "أصدرت شركات أمازون، وأنثروبيك، وأبل، وكلاود فلير، وجوجل، وميتا، ومايكروسوفت، وأوبن إيه آي، وأوراكل بياناً مشتركاً يعلن عن دعمها القوي للتوجيه الصادر عن الحكومة الأمريكية. يحث هذا التوجيه المؤسسات على الانتقال إلى الخوارزميات الواردة في معايير التشفير ما بعد الكم الصادرة عن المعهد الوطني للعمليات والمعايير والتكنولوجيا.\n\nتدعو الجهات الموقعة على البيان إلى تسريع عملية الهجرة في أقرب وقت ممكن. كما تؤكد هذه الشركات أنها تعمل على دعم المؤسسات والحكومات في تنفيذ هذا التغيير عبر الإنترنت.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 1,
     "arabicTitle": "بيان مشترك بشأن الانتقال إلى التشفير ما بعد الكمي",
     "arabicSummary": "أعلنت شركات تكنولوجيا كبرى مثل أمازون وأبل وجوجل ومايكروسوفت وأوبن إيه آي دعمها لدعوة الولايات المتحدة لتسريع تبني معايير المعهد الوطني للقياس والتقنية (Nist) للتشفير ما بعد الكمي. ويأتي هذا الموقف المشترك في ظل سعى الشركات لتعزيز أمن البيانات لمواجهة التهديدات المستقبلية.",
-    "editorialNote": "المعلومات المستند إليها مختصرة وتقتصر على ما ورد في بيانات RSS، ويُفضل مراجعة النص الأصلي للرابط لمزيد من التفاصيل قبل النشر النهائي.",
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-208b3a1dea49e9e6",
@@ -1037,16 +1088,19 @@
     "sourceName": "NVIDIA",
     "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
     "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
-    "content": "",
+    "content": "صرح ريف ليباريديان، نائب الرئيس لمحاكاة الذكاء الاصطناعي الفيزيائي في شركة إنفيديا، يوم الثلاثاء في مؤتمر GTC في واشنطن العاصمة، بأن موجات التكنولوجيا السابقة كانت رقمية بينما الموجة القادمة مادية. وأشار إلى أنه يجب بناء أشياء في العالم الحقيقي لتشغيله، موضحاً أن الذكاء الخارق يعمل على الطاقة وإنتاجها يتطلب بنية تحتية ضخمة تخلق وظائف وتفتح نمواً عبر الصناعات.\n\nذكر ليباريديان أن الاستثمار في البنية التحتية للذكاء الخارق في أمريكا تجاوز 600 مليار دولار خلال العام الماضي وساهم في نمو الناتج المحلي الإجمالي الأمريكي ودعم ملايين الوظائف. وأوضح أن ثلاثة أنواع من المصانع تعمل معاً لبناء البنية التحتية التي تشغل الذكاء الخارق، وهي مصانع أشباه الموصلات، ومصانع تجميع المكونات والأنظمة، والمصانع التي تساعد في تصميم وتشغيل النوعين الآخرين وتشغيل الأتمتة والروبوتات بداخلهما.\n\nأكد ليباريديان أن المستقبل يقوم على استخدام البشر والآلات معاً بأكثر الطرق كفاءة لمواجهة النقص في الوظائف، مشيراً إلى أن الروبوتات تساعد بالفعل في المستودعات والمصانع الأمريكية. وأعلن في المؤتمر عن نماذج مفتوحة جديدة للروبوتات البشرية والملاحة، ورقاقة روبوت معتمدة للسلامة، وروبوت بحثي بشري تم بناؤه بالتعاون مع شركة Agile Robots.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 2,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "arabicTitle": "مسؤول في إنفيديا يتحدث عن دمج البشر بالآلات في المصانع الأمريكية",
     "arabicSummary": "صرح ريف ليباريديان، نائب الرئيس للذكاء الاصطناعي والمحاكاة الفيزيائية في إنفيديا، أن الموجة التقنية القادمة ستكون فيزيائية. وأعلن خلال مؤتمر في واشنطن عن نماذج مفتوحة جديدة للروبوتات البشرية والملاحة، إلى جانب شريحة روبوت معتمدة للسلامة.",
-    "editorialNote": "الوصف الوارد مقتطف وغير مكتمل (ينتهي بعبارة غير كاملة)، لذا يجب التحقق من النص الأصلي للمقال لضمان دقة تفاصيل الإعلانات الجديدة.",
-    "aiModel": "gemini-3.5-flash-lite"
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-1e64b36b869d8d72",
@@ -1056,16 +1110,19 @@
     "sourceName": "OpenAI",
     "sourceUrl": "https://openai.com/index/expanding-our-salesforce-partnership",
     "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-    "content": "",
+    "content": "أعلنت شركتا أوبن إيه آي وسيلزفورس عن توسيع شراكتهما بهدف دمج مسارات عمل جديدة للمبيعات والتسويق وإدارة الإيرادات داخل شات جي بي تي، فضلاً عن تشغيل المزيد من منتجات سيلزفورس بنماذج أوبن إيه آي. وفي السياق ذاته، تعتزم سيلزفورس إتاحة شات جي بي تي إنتربرايز وكودكس لجميع مطوريها وعمال المعرفة.\n\nومع توفر المكون الإضافي المحسن لسيلزفورس في مرحلة التجربة النسخة التجريبية، يمكن لفرق الذهاب إلى السوق مناقشة معلومات العملاء صوتياً في شات جي بي تي وتفويض المهام الجارية لتطبيق دوتس التابع لأوبن إيه آي. ويضيف هذا المكون مهام من سحابتي التسويق والإيرادات إلى جانب مهارات سحابة المبيعات الحالية، مما يتيح للفرق تقليل الوقت المستغرق في جمع بيانات العملاء.\n\nوتجدر الإشارة إلى أن الشركتين تتعاونان معاً منذ عام 2023، حيث تُشغل نماذج أوبن إيه آي بالفعل خدمات مثل إجنت فورس وفين ولسن لابز وكواليفايد. كما تعمل الشركتان على توسيع القدرات الصوتية عبر منتجات سيلزفورس، بما في ذلك ميزة سلاك فويس المدعومة بنماذج جي بي تي-لايف التابعة لأوبن إيه آي.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 1,
     "arabicTitle": "توسيع الشراكة بين OpenAI وسيلزفورس",
     "arabicSummary": "أعلنت OpenAI وسيلزفورس عن توسيع شراكتهما لدمج مسارات عمل المبيعات والتسويق في ChatGPT وdots عبر إضافة محدثة. وتشمل الشراكة الجديدة توفير عمليات الإيرادات والعمليات المرتبطة بها.",
-    "editorialNote": "الوصف المستلم مقتضب للغاية ويقتصر على تفاصيل الشراكة العامة، لذا يُنصح بمراجعة النص الأصلي للمقال لمزيد من التفاصيل حول آلية عمل الإضافة والتحديثات التقنية.",
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "sourceFetchAttempts": 1,
+    "editorialFlags": [],
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-a6f2c84b91d73e50",
@@ -1157,12 +1214,13 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 2,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "arabicTitle": "مسؤولة في إنفيديا: النماذج المفتوحة تقود تحولاً أساسياً في بناء البرمجيات",
     "arabicSummary": "صرحت كاري بريسكي، نائبة الرئيس للنماذج المفتوحة والبرمجيات في إنفيديا، بأن صناعة البرمجيات تمر بتحول أساسي. وأوضحت خلال جلسة في مؤتمر GTC بواشنطن العاصمة أن المطورين انتقلوا من برمجة المنطق والتعليمات إلى استخدام برمجيات قادرة على الاستدلال.",
     "editorialNote": "الوصف المستخرج من RSS غير مكتمل (ينتهي بـ [...])، لذا يرجى مراجعة النص الأصلي للمقال لضمان دقة نقل باقي التصريحات.",
     "editorialFlags": [],
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-d0e9259108e0dd67",
@@ -1181,8 +1239,9 @@
     "arabicSummary": "أشار جوستين بويطانو نائب الرئيس في إنفيديا إلى أهمية بناء بنية تحتية آمنة وموثوقة لعمل وكلاء الذكاء الاصطناعي في مختلف القطاعات. جاء ذلك خلال مشاركته في مؤتمر إنفيديا GTC بواشنطن العاصمة.",
     "editorialNote": "تم الاعتماد حصراً على ملخص RSS المتاح نظراً لعدم توفر النص الكامل للمقال، ويُفضل مراجعة المقال الأصلي للتحقق من كافة التفاصيل.",
     "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-1f282b975e7eca92",
@@ -1201,8 +1260,9 @@
     "arabicSummary": "أعلن إيان باك من شركة نفيديا خلال مؤتمر GTC في واشنطن أن الشركة تخطط لإطلاق نظام الحوسبة Vera Rubin إلى المدار بالتعاون مع سبيس إكس في عام 2027. وذكر المصدر أن النظام الجديد أعيد تصميمه ليناسب الحوسبة المدارية.",
     "editorialNote": "يجب التحقق من النص الأصلي للمقال لضمان دقة تفاصيل التعاون مع سبيس إكس ومواعيد الإطلاق نظراً لاختصار البيانات الواردة في موجز RSS.",
     "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-38c35aacca94d0ae",
@@ -1217,12 +1277,13 @@
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 2,
-    "aiStatus": "draft_ready",
+    "aiStatus": "needs_editor_review",
     "arabicTitle": "NVIDIA وAWS تطلقان منصة Vera Rubin على Amazon EC2",
     "arabicSummary": "أعلنت NVIDIA وAWS عن توفر خوادم Amazon EC2 P7 UltraServers وأنظمة مدعومة بمنصة NVIDIA Vera Rubin بشكل عام. تهدف هذه الخطوة لتوسيع نطاق الوصول إلى الحوسبة المتسارعة لتدريب النماذج والاستدلال والذكاء الاصطناعي.",
     "editorialNote": "الرجاء التحقق من المقال الأصلي للتأكد من تفاصيل التوافر والخدمات، حيث أن الوصف المستورد مقتضب.",
     "editorialFlags": [],
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-8865f1872d6a4d13",
@@ -1241,8 +1302,9 @@
     "arabicSummary": "أعلنت غوجل ديپمايند عن تخصيصات جديدة في الأدب العلمي لتحويل الأوراق البحثية إلى مجموعات بيانات ومخطوطات موثقة. تهدف هذه الأدوات إلى تحسين دقة تنظيم البيانات العلمية والتحقق من الاستشهادات.",
     "editorialNote": "الوصف الوارد في بيانات آر إس إس قصير جداً ويقتصر على جملة واحدة، لذا يجب مراجعة النص الأصلي للمقال لمزيد من التفاصيل حول آلية عمل الأدوات الجديدة.",
     "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-0578a492dd719d53",
@@ -1278,8 +1340,9 @@
     "arabicSummary": "أعلنت إنفيديا عن مجموعة «Nvidia Aerial Sense» مفتوحة المصدر لاستخراج المعلومات من إشارات شبكات الجيل الخامس والجيل السادس المستقبلية لاكتشاف وتتبع وتحديد مواقع الأشياء دون الحاجة إلى أجهزة رادار مخصصة. ووفقاً للبيانات الواردة، تتضمن هذه المجموعة برمجيات وأدوات للمطورين ومجموعات بيانات.",
     "editorialNote": "الوصف المستلم قصير ويقتصر على التفاصيل العامة لإعلان إنفيديا، لذا يُنصح بالرجوع إلى المقال الأصلي للحصول على مزيد من التفاصيل التقنية والتحقق منها قبل النشر النهائي.",
     "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
     "id": "draft-b84e219ff43e3a58",
