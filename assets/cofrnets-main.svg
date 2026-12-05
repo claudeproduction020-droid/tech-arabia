@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#123b70"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#38bdf8" stop-opacity=".42"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<circle cx="1250" cy="220" r="340" fill="url(#glow)" filter="url(#blur)"/>
+<g opacity=".18" stroke="#9ac8ff" stroke-width="1"><path d="M0 150H1600M0 300H1600M0 450H1600M0 600H1600M0 750H1600"/><path d="M200 0V900M400 0V900M600 0V900M800 0V900M1000 0V900M1200 0V900M1400 0V900"/></g>
+<g transform="translate(170 140)">
+ <text x="0" y="0" fill="#9bcaff" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="5">IBM RESEARCH · AI ARCHITECTURE</text>
+ <text x="0" y="105" fill="#fff" font-family="Arial,sans-serif" font-size="76" font-weight="700">CoFrNets</text>
+ <text x="0" y="158" fill="#c7ddf7" font-family="Arial,sans-serif" font-size="30">Continued Fraction Neural Networks</text>
+ <g transform="translate(0 245)">
+  <rect x="0" y="0" width="1260" height="330" rx="28" fill="#07111f" fill-opacity=".58" stroke="#6abaff" stroke-opacity=".35" stroke-width="2"/>
+  <g stroke="url(#line)" stroke-width="5" fill="none" opacity=".9">
+   <path d="M135 165L350 80L565 165L780 80L995 165L1120 80"/>
+   <path d="M135 165L350 250L565 165L780 250L995 165L1120 250"/>
+   <path d="M350 80L350 250M565 165L565 165M780 80L780 250M995 165L995 165"/>
+  </g>
+  <g fill="#0d2848" stroke="#67c8ff" stroke-width="5">
+   <circle cx="135" cy="165" r="35"/><circle cx="350" cy="80" r="35"/><circle cx="350" cy="250" r="35"/>
+   <circle cx="565" cy="165" r="42"/><circle cx="780" cy="80" r="35"/><circle cx="780" cy="250" r="35"/>
+   <circle cx="995" cy="165" r="42"/><circle cx="1120" cy="80" r="30"/><circle cx="1120" cy="250" r="30"/>
+  </g>
+  <g fill="#e7f5ff" font-family="Arial,sans-serif" font-size="25" text-anchor="middle" font-weight="700">
+   <text x="135" y="174">x</text><text x="350" y="89">1</text><text x="350" y="259">2</text>
+   <text x="565" y="174">ƒ</text><text x="780" y="89">3</text><text x="780" y="259">4</text>
+   <text x="995" y="174">AI</text><text x="1120" y="89">+</text><text x="1120" y="259">=</text>
+  </g>
+  <g fill="#a9c8eb" font-family="Arial,sans-serif" font-size="22">
+   <text x="65" y="300">INPUT</text><text x="510" y="300">NEURAL LAYERS</text><text x="1060" y="300">OUTPUT</text>
+  </g>
+ </g>
+ <text x="0" y="665" fill="#d7eaff" font-family="Arial,sans-serif" font-size="27">A new mathematical structure for more efficient AI models</text>
+</g></svg>
