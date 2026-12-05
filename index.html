@@ -254,9 +254,9 @@ let activeSuggestion=-1;
 function searchSuggestionCandidates(query){
  const q=normalizeSearchText(query);if(q.length<2)return [];
  const candidates=new Set();
- const add=(value)=>{if(typeof value!=='string'||!value.trim())return;const clean=value.trim().replace(/\s+/g,' ');const normalized=normalizeSearchText(clean);if(normalized&&normalized.split(' ').some(word=>word.startsWith(q)))candidates.add(clean);};
+ const add=(value)=>{if(typeof value!=='string'||!value.trim())return;const clean=value.trim().replace(/\s+/g,' ');const normalized=normalizeSearchText(clean);if(normalized&&normalized!==q&&normalized.startsWith(q))candidates.add(clean);};
  const records=[...allArticles,...publishedNews];
- records.forEach(item=>{add(item.category);const title=String(item.title||'').trim();add(title);const words=title.split(/\s+/).filter(Boolean);for(let i=0;i<words.length;i++){for(let size=1;size<=3&&i+size<=words.length;size++)add(words.slice(i,i+size).join(' '));}});
+ records.forEach(item=>{add(item.category);const title=String(item.title||'').trim();add(title);const words=title.split(/\s+/).filter(Boolean);for(let i=0;i<words.length;i++){if(i+1<words.length)add(words.slice(i,i+2).join(' '));}});
  return [...candidates].sort((a,b)=>{const an=normalizeSearchText(a),bn=normalizeSearchText(b);const ae=an.startsWith(q)?0:1,be=bn.startsWith(q)?0:1;return ae-be||a.length-b.length;}).slice(0,6);
 }
 function closeSearchSuggestions(){suggestionList.replaceChildren();suggestionList.classList.remove('is-open');siteSearch.setAttribute('aria-expanded','false');activeSuggestion=-1;}
