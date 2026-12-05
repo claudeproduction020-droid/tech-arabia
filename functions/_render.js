@@ -108,7 +108,7 @@ function renderNews(html, item, canonical) {
     story += '<br><a href="' + escapeHtml(item.sourceUrl) + '" target="_blank" rel="noopener noreferrer">فتح المصدر الأصلي</a>';
   }
   story += "</div>";
-  html = html.replace(/(<article\b[^>]*\bid=["']story["'][^>]*>)[\s\S]*?(<\/article>)/i, "$1" + story + "$2");
+  html = html.replace(/(<article\b[^>]*\bid=["']story["'][^>]*>)[\s\S]*?(<\/article>)/i, (match, opening, closing) => opening + story + closing);
   return metadata(html, { title: title + " | تكنولوجيا", description, canonical, image, imageAlt, schema, type: "article" });
 }
 
@@ -141,7 +141,7 @@ function renderArticle(html, item, canonical) {
     "<h1>" + escapeHtml(title) + '</h1><div class="date">' + escapeHtml(item.date || "") + "</div>" +
     '<p class="excerpt">' + escapeHtml(item.excerpt || "") + '</p><div class="content">' +
     paragraphs(body) + '</div><p class="note">هذا محتوى توعوي عام. الأخبار العاجلة والمعلومات المتغيرة تحتاج إلى مصادر وتواريخ تحقق واضحة.</p>';
-  html = html.replace(/(<article\b[^>]*\bid=["']article["'][^>]*>)[\s\S]*?(<\/article>)/i, "$1" + article + "$2");
+  html = html.replace(/(<article\b[^>]*\bid=["']article["'][^>]*>)[\s\S]*?(<\/article>)/i, (match, opening, closing) => opening + article + closing);
   return metadata(html, { title: title + " | تكنولوجيا", description, canonical, image, imageAlt, schema, type: "article" });
 }
 
