@@ -115,13 +115,23 @@ def generate(api_key, item, source_text):
 """ + json.dumps(source, ensure_ascii=False)
 
     last_error = None
-    for attempt in range(1, 3):
+    for attempt in range(1, 4):
         body = json.dumps({
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {
                 "responseMimeType": "application/json",
-                "maxOutputTokens": 3000,
-                "temperature": 0.2
+                "responseSchema": {
+                    "type": "OBJECT",
+                    "properties": {
+                        "arabicTitle": {"type": "STRING"},
+                        "arabicSummary": {"type": "STRING"},
+                        "content": {"type": "STRING"},
+                        "editorialNote": {"type": "STRING"}
+                    },
+                    "required": ["arabicTitle", "arabicSummary", "content", "editorialNote"]
+                },
+                "maxOutputTokens": 4000,
+                "temperature": 0.1
             }
         }).encode("utf-8")
         req = urllib.request.Request(
@@ -157,10 +167,10 @@ def generate(api_key, item, source_text):
             raise RuntimeError(f"Gemini HTTP {exc.code}: {detail[:500]}") from exc
         except (KeyError, ValueError, json.JSONDecodeError) as exc:
             last_error = exc
-            print(f"Gemini response attempt {attempt}/2 could not be parsed/validated: {str(exc)[:200]}")
-            if attempt < 2:
+            print(f"Gemini response attempt {attempt}/3 could not be parsed/validated: {str(exc)[:200]}")
+            if attempt < 3:
                 time.sleep(2)
-    raise ValueError(f"Gemini response failed validation after 2 attempts: {str(last_error)[:300]}")
+    raise ValueError(f"Gemini response failed validation after 3 attempts: {str(last_error)[:300]}")
 
 def quality_checks(item, result, source_text):
     flags = []
