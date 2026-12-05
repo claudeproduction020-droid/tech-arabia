@@ -195,11 +195,38 @@ header nav a:nth-child(6):before{content:"ℹ️";background:#7895b818}
 .hero-art{position:relative!important;display:block!important;overflow:hidden!important;padding:0!important;width:100%;height:clamp(190px,26vw,302px)!important;min-height:190px!important;aspect-ratio:auto!important;border:1px solid #8ccfff75!important;border-radius:22px!important;background:#071b34!important;box-shadow:0 16px 40px #0005,inset 0 0 25px #ffffff18!important}
 .hero-art img{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;min-height:0!important;max-width:none!important;object-fit:cover!important;object-position:center!important;opacity:1!important;visibility:visible!important;border-radius:inherit!important;filter:saturate(1.04)}
 @media(max-width:700px){.hero-art{height:clamp(180px,56vw,260px)!important;min-height:180px!important}.hero-art img{min-height:0!important}}
+
+/* Unified homepage search: raised blue glass frame and live Arabic suggestions */
+.site-search-wrap{position:relative;z-index:8;margin:20px auto 24px}
+.site-search-panel{position:relative;padding:5px;border-radius:19px;background:linear-gradient(135deg,#72c9ff,#2867c9 38%,#163b70 72%,#9bdcff);box-shadow:0 10px 0 #102c50,0 15px 28px #0005,inset 0 2px 2px #ffffffa8;transform:translateY(-2px)}
+.site-search-inner{display:flex;align-items:center;gap:12px;min-height:62px;padding:0 18px;border:1px solid #ffffff55;border-radius:15px;background:linear-gradient(180deg,#202d3e,#111b29);box-shadow:inset 0 3px 8px #0008,inset 0 1px 0 #ffffff20}
+.site-search-icon{width:25px;height:25px;flex:none;color:#79c8ff;filter:drop-shadow(0 0 5px #398bff88)}
+.site-search-input{width:100%;min-width:0;padding:15px 0!important;border:0!important;outline:0!important;background:transparent!important;box-shadow:none!important;color:#f5f9ff!important;font:inherit;font-size:16px!important}
+.site-search-input::placeholder{color:#a9bad0!important;opacity:1}
+.site-search-hint{margin:9px 5px 0;color:#a9bad0;font-size:12px}
+.site-search-suggestions{position:absolute;top:calc(100% + 12px);right:0;left:0;z-index:30;display:none;overflow:hidden;border:1px solid #398bff66;border-radius:15px;background:#111b29;box-shadow:0 18px 38px #0009}
+.site-search-suggestions.is-open{display:block}
+.site-search-suggestions button{display:block;width:100%;padding:12px 17px;border:0!important;border-bottom:1px solid #ffffff12!important;border-radius:0!important;background:transparent!important;color:#e8f2ff!important;text-align:right;font:inherit;cursor:pointer}
+.site-search-suggestions button:last-child{border-bottom:0!important}
+.site-search-suggestions button:hover,.site-search-suggestions button[aria-selected="true"]{background:#1b3656!important;color:#8dccff!important}
+.site-search-suggestions button:before{content:"⌕";display:inline-block;margin-left:10px;color:#6dbdff;font-size:18px;vertical-align:middle}
+.news-search{display:none!important}#latest .toolbar input#search{display:none!important}
+#latest .toolbar{justify-content:flex-start}
+@media(max-width:700px){.site-search-wrap{margin:14px auto 19px}.site-search-inner{min-height:56px;padding:0 13px}.site-search-input{font-size:15px!important}.site-search-panel{border-radius:16px;box-shadow:0 7px 0 #102c50,0 11px 20px #0005,inset 0 2px 2px #ffffffa8}.site-search-hint{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.site-search-panel{transform:none}}
 </style>
 </head>
 <body><div class="bubble-scene" id="bubble-scene" aria-hidden="true"></div><div class="top"><div class="wrap">بوابتك العربية إلى عالم التقنية والابتكار</div></div>
 <header><div class="wrap head"><a class="brand" href="#">تكنولوجيا</a><nav aria-label="التنقل الرئيسي"><a href="news.html">آخر الأخبار</a><a href="#latest">آخر المقالات</a><a href="#ai">الذكاء الاصطناعي</a><a href="#devices">أجهزة وتقنيات</a><a href="#guides">شروحات</a><a href="#about">عن الموقع</a></nav></div></header>
 <main class="wrap">
+<section class="site-search-wrap" aria-label="البحث الشامل">
+<div class="site-search-panel"><div class="site-search-inner">
+<svg class="site-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+<input id="site-search" class="site-search-input" type="search" placeholder="ابحث في الأخبار والمقالات التقنية…" aria-label="البحث في الأخبار والمقالات" aria-autocomplete="list" aria-controls="site-search-suggestions" aria-expanded="false" autocomplete="off">
+</div></div>
+<div id="site-search-suggestions" class="site-search-suggestions" role="listbox" aria-label="اقتراحات البحث"></div>
+<p class="site-search-hint">ابحث في الأخبار والمقالات معًا — ستظهر الاقتراحات أثناء الكتابة</p>
+</section>
 <div class="breaking-bubble" aria-label="خبر عاجل"><strong>خبر عاجل</strong><span class="breaking-text" id="breaking-text">لا توجد أخبار منشورة حالياً</span></div>
 <section class="hero"><div><div class="tag">تكنولوجيا · عالم التقنية بالعربية</div><h1>التكنولوجيا ببساطة، ومستقبلها بين يديك</h1><p>مقالات وشروحات تساعدك على فهم التقنية والذكاء الاصطناعي والأدوات الرقمية.</p><a class="cta" href="#latest">اكتشف المحتوى ←</a></div><div class="hero-art"><img src="/assets/hero-ai.jpg?v=3" alt="روبوت ذكاء اصطناعي داخل فقاعة زجاجية مضيئة مع شريحة AI ومدينة مستقبلية" width="520" height="302" fetchpriority="high"></div></section>
 <section id="latest-news"><div class="section-title"><h2>آخر الأخبار التقنية</h2><a class="more" href="news.html">كل الأخبار ←</a></div><div class="toolbar news-search"><input id="news-search" type="search" placeholder="ابحث في الأخبار المنشورة…" aria-label="البحث في الأخبار"></div><p id="home-news-count" class="notice" aria-live="polite">أحدث الأخبار المنشورة</p><div class="news-home" id="home-news"><p class="notice">جارٍ تحميل الأخبار…</p></div></section>
@@ -220,5 +247,35 @@ function renderHomeNews(){const q=newsSearch.value;const matches=publishedNews.f
 fetch('news.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(items=>{publishedNews=items.filter(n=>n.published===true).sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt));if(publishedNews.length)breakingText.textContent=publishedNews[0].title;else breakingText.textContent='لا توجد أخبار منشورة حالياً';renderHomeNews();}).catch(()=>{breakingText.textContent='تعذر تحميل الأخبار حالياً';homeNews.textContent='تعذر تحميل الأخبار حالياً. يرجى المحاولة لاحقاً.';homeNewsCount.textContent='تعذر تحميل قائمة الأخبار';});
 newsSearch.addEventListener('input',renderHomeNews);
 fetch('articles.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{allArticles=data;[...new Set(data.map(a=>a.category))].forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;category.append(o)});render();}).catch(()=>{box.innerHTML='<p class="empty">تعذر تحميل المقالات. يرجى المحاولة لاحقاً.</p>';});
-search.addEventListener('input',render);category.addEventListener('change',render);document.getElementById('year').textContent=new Date().getFullYear();
+search.addEventListener('input',render);category.addEventListener('change',render);
+const siteSearch=document.getElementById('site-search');
+const suggestionList=document.getElementById('site-search-suggestions');
+let activeSuggestion=-1;
+function searchSuggestionCandidates(query){
+ const q=normalizeSearchText(query);if(q.length<2)return [];
+ const candidates=new Set();
+ const add=(value)=>{if(typeof value!=='string'||!value.trim())return;const clean=value.trim().replace(/\\s+/g,' ');const normalized=normalizeSearchText(clean);if(normalized&&normalized.split(' ').some(word=>word.startsWith(q)))candidates.add(clean);};
+ const records=[...allArticles,...publishedNews];
+ records.forEach(item=>{add(item.category);const title=String(item.title||'').trim();add(title);const words=title.split(/\\s+/).filter(Boolean);for(let i=0;i<words.length;i++){for(let size=1;size<=3&&i+size<=words.length;size++)add(words.slice(i,i+size).join(' '));}});
+ return [...candidates].sort((a,b)=>{const an=normalizeSearchText(a),bn=normalizeSearchText(b);const ae=an.startsWith(q)?0:1,be=bn.startsWith(q)?0:1;return ae-be||a.length-b.length;}).slice(0,6);
+}
+function closeSearchSuggestions(){suggestionList.replaceChildren();suggestionList.classList.remove('is-open');siteSearch.setAttribute('aria-expanded','false');activeSuggestion=-1;}
+function showSearchSuggestions(){
+ const values=searchSuggestionCandidates(siteSearch.value);suggestionList.replaceChildren();activeSuggestion=-1;
+ if(!values.length){closeSearchSuggestions();return;}
+ values.forEach((value,index)=>{const option=document.createElement('button');option.type='button';option.id='site-search-option-'+index;option.setAttribute('role','option');option.setAttribute('aria-selected','false');option.textContent=value;option.addEventListener('click',()=>applySiteSearch(value));suggestionList.append(option);});
+ suggestionList.classList.add('is-open');siteSearch.setAttribute('aria-expanded','true');
+}
+function applySiteSearch(value){siteSearch.value=value;search.value=value;newsSearch.value=value;closeSearchSuggestions();render();renderHomeNews();}
+function syncSiteSearch(){const value=siteSearch.value;search.value=value;newsSearch.value=value;render();renderHomeNews();showSearchSuggestions();}
+siteSearch.addEventListener('input',syncSiteSearch);
+siteSearch.addEventListener('keydown',event=>{
+ const options=[...suggestionList.querySelectorAll('button[role="option"]')];
+ if(event.key==='ArrowDown'&&options.length){event.preventDefault();activeSuggestion=(activeSuggestion+1)%options.length;options.forEach((o,i)=>o.setAttribute('aria-selected',String(i===activeSuggestion)));options[activeSuggestion].scrollIntoView({block:'nearest'});}
+ else if(event.key==='ArrowUp'&&options.length){event.preventDefault();activeSuggestion=(activeSuggestion-1+options.length)%options.length;options.forEach((o,i)=>o.setAttribute('aria-selected',String(i===activeSuggestion)));options[activeSuggestion].scrollIntoView({block:'nearest'});}
+ else if(event.key==='Enter'&&activeSuggestion>=0&&options[activeSuggestion]){event.preventDefault();applySiteSearch(options[activeSuggestion].textContent);}
+ else if(event.key==='Escape')closeSearchSuggestions();
+});
+document.addEventListener('click',event=>{if(!event.target.closest('.site-search-wrap'))closeSearchSuggestions();});
+document.getElementById('year').textContent=new Date().getFullYear();
 </script></body></html>
