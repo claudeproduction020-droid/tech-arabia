@@ -98,7 +98,9 @@ def main():
             and 300 <= len(content) <= 7000
             and len(content.split("\n\n")) >= 2
             and bool(TECH.search(text_scope))
-            and (not item.get("imageUrl") or str(item["imageUrl"]).startswith("https://"))
+            and bool(str(item.get("imageUrl") or "").strip())
+            and str(item.get("imageUrl") or "").startswith("https://")
+            and bool(str(item.get("imageAlt") or "").strip())
             and not str(item.get("editorialNote") or "").strip()
         )
         if not valid:
