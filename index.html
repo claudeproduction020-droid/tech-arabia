@@ -264,9 +264,8 @@ header nav a:nth-child(6):before{content:"ℹ️";background:#7895b818}
 <input id="site-search" class="site-search-input" type="search" placeholder="ابحث في الأخبار والمقالات التقنية…" aria-label="البحث في الأخبار والمقالات" aria-autocomplete="list" aria-controls="site-search-suggestions" aria-expanded="false" autocomplete="off">
 </div></div>
 <div id="site-search-suggestions" class="site-search-suggestions" role="listbox" aria-label="اقتراحات البحث"></div>
-<section class="hero"><div><div class="tag">تكنولوجيا · عالم التقنية بالعربية</div><h1>التكنولوجيا ببساطة، ومستقبلها بين يديك</h1><p>مقالات وشروحات تساعدك على فهم التقنية والذكاء الاصطناعي والأدوات الرقمية.</p><a class="cta" href="#latest">اكتشف المحتوى ←</a></div></section>
+<section class="hero hero-main-news" aria-label="الخبر الرئيسي"><div class="featured-news"><div class="featured-label">الخبر الرئيسي</div><div id="featured-story"><p class="notice">جارٍ تحميل الخبر الرئيسي…</p></div></div></section>
 </section>
-<section id="featured-news" class="featured-news" aria-label="الخبر الرئيسي"><div class="featured-label">أهم خبر اليوم</div><div id="featured-story"><p class="notice">جارٍ تحميل الخبر الرئيسي…</p></div></section>
 <section id="latest-news"><div class="section-title"><h2>آخر الأخبار التقنية</h2><a class="more" href="news.html">كل الأخبار ←</a></div><div class="toolbar news-search"><input id="news-search" type="search" placeholder="ابحث في الأخبار المنشورة…" aria-label="البحث في الأخبار"></div><p id="home-news-count" class="notice" aria-live="polite">أحدث الأخبار المنشورة</p><div class="news-home" id="home-news"><p class="notice">جارٍ تحميل الأخبار…</p></div></section>
 <section id="latest"><div class="section-title"><h2>المقالات والأدلة</h2><span class="more">محتوى عربي مبسّط</span></div><div class="toolbar"><input id="search" type="search" placeholder="ابحث عن مقال أو موضوع…" aria-label="بحث المقالات"><select id="category" aria-label="تصفية حسب القسم"><option value="">كل الأقسام</option></select></div><div class="grid" id="articles"><p>جارٍ تحميل المحتوى…</p></div></section>
 <section id="ai"><div class="section-title"><h2>الذكاء الاصطناعي</h2></div><p class="notice">أدوات الذكاء الاصطناعي واستخداماتها وشروحاتها. نحرص على التحقق من الأخبار المتغيرة قبل نشرها.</p></section>
@@ -315,7 +314,7 @@ siteSearch.addEventListener('keydown',event=>{
 });
 document.addEventListener('click',event=>{if(!event.target.closest('.site-search-wrap'))closeSearchSuggestions();});
 document.getElementById('year').textContent=new Date().getFullYear();
-</script></body></html>
+</script>\n<style>\n/* Main story lives inside the original technology hero frame */\n.hero-main-news{display:block!important;padding:clamp(18px,3vw,34px)!important}\n.hero-main-news .featured-news{margin:0!important;width:100%}\n.hero-main-news .featured-label{color:#bfdbfe!important;font-size:clamp(20px,2.6vw,26px);margin-bottom:14px}\n.hero-main-news .featured-card{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);background:rgba(7,14,25,.42);border-color:#ffffff28;box-shadow:none}\n.hero-main-news .featured-image{min-height:290px}\n.hero-main-news .featured-body{padding:clamp(18px,3vw,30px)}\n.hero-main-news .featured-body h2{color:#fff!important}\n.hero-main-news .featured-body p{color:#dbeafe!important}\n.hero-main-news .featured-body small{color:#b9c9e4!important}\n@media(max-width:700px){.hero-main-news{padding:16px!important}.hero-main-news .featured-card{grid-template-columns:1fr}.hero-main-news .featured-image{height:205px;min-height:205px}}\n</style>\n</body></html>
 <style>
 /* Homepage hero without robot artwork */
 .hero{grid-template-columns:1fr}
