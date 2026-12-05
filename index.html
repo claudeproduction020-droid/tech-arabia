@@ -292,7 +292,7 @@ function startBreakingBubbleMotion(){
  if(!bubble||!boundsTop||!boundsBottom||!area)return;
  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
  let x=0,y=0,vx=0,vy=0,targetX=0,targetY=0,lastTime=0,nextTargetAt=0,raf=0;
- let dragging=false,moved=false,suppressClick=false,pointerId=null,offsetX=0,offsetY=0,lastPointerX=0,lastPointerY=0,lastPointerTime=0;
+ let dragging=false,moved=false,suppressClick=false,pointerId=null,offsetX=0,offsetY=0,startPointerX=0,startPointerY=0,lastPointerX=0,lastPointerY=0,lastPointerTime=0;
  function limits(){
   const topRect=boundsTop.getBoundingClientRect(),bottomRect=boundsBottom.getBoundingClientRect(),areaRect=area.getBoundingClientRect(),size=bubble.getBoundingClientRect();
   return {minX:Math.max(8,areaRect.left),maxX:Math.max(Math.max(8,areaRect.left),Math.min(innerWidth-size.width-8,areaRect.right-size.width)),minY:Math.max(8,topRect.top),maxY:Math.max(Math.max(8,topRect.top),Math.min(innerHeight-size.height-8,bottomRect.bottom-size.height))};
@@ -324,14 +324,14 @@ function startBreakingBubbleMotion(){
   const rect=bubble.getBoundingClientRect();
   dragging=true;moved=false;pointerId=event.pointerId;
   offsetX=event.clientX-rect.left;offsetY=event.clientY-rect.top;
-  lastPointerX=event.clientX;lastPointerY=event.clientY;lastPointerTime=performance.now();
+  startPointerX=lastPointerX=event.clientX;startPointerY=lastPointerY=event.clientY;lastPointerTime=performance.now();
   bubble.classList.add('is-dragging');
   if(event.cancelable)event.preventDefault();
  }
  function onPointerMove(event){
   if(!dragging||event.pointerId!==pointerId)return;
   const dx=event.clientX-lastPointerX,dy=event.clientY-lastPointerY;
-  if(Math.hypot(event.clientX-(lastPointerX-(moved?0:dx)),event.clientY-(lastPointerY-(moved?0:dy)))>7)moved=true;
+  if(Math.hypot(event.clientX-startPointerX,event.clientY-startPointerY)>7)moved=true;
   const now=performance.now(),elapsed=Math.max(.008,(now-lastPointerTime)/1000);
   vx=dx/elapsed;vy=dy/elapsed;lastPointerX=event.clientX;lastPointerY=event.clientY;lastPointerTime=now;
   const l=limits();x=Math.max(l.minX,Math.min(l.maxX,event.clientX-offsetX));y=Math.max(l.minY,Math.min(l.maxY,event.clientY-offsetY));place();
