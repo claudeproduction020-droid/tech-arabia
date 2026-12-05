@@ -203,7 +203,7 @@ jobs:
               loc = ET.SubElement(url_node, loc_tag)
               loc.text = "https://tech-arabia-3gd.pages.dev/news-article.html?id=" + quote(str(item["id"]), safe="")
               lastmod = ET.SubElement(url_node, lastmod_tag)
-              published_at = str(item.get("publishedAt") or "")
+              published_at = str(item.get("updatedAt") or item.get("publishedAt") or "")
               lastmod.text = published_at[:10] if len(published_at) >= 10 else today
               changefreq = ET.SubElement(url_node, f"{{{namespace}}}changefreq")
               changefreq.text = "monthly"
