@@ -1,5 +1,25 @@
 [
   {
+    "id": "draft-20261206-gemini4-live-arabic",
+    "title": "Google تطلق Gemini 4 Live لتسريع المحادثات الصوتية والترجمة الفورية",
+    "arabicTitle": "Google تطلق Gemini 4 Live لتسريع المحادثات الصوتية والترجمة الفورية",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "sourceName": "Google Blog",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "summary": "كشفت Google عن Gemini 4 Live للمحادثات الصوتية الأسرع، وGemini 4 Live Translate لترجمة الكلام مباشرة عبر أكثر من 70 لغة، مع تحسينات في زمن الاستجابة وجودة الترجمة.",
+    "arabicSummary": "كشفت Google عن Gemini 4 Live للمحادثات الصوتية الأسرع، وGemini 4 Live Translate لترجمة الكلام مباشرة عبر أكثر من 70 لغة، مع تحسينات في زمن الاستجابة وجودة الترجمة.",
+    "content": "أعلنت Google في 2 ديسمبر عن نموذجي Gemini 4 Live وGemini 4 Live Translate، في خطوة تستهدف جعل التفاعل الصوتي مع الذكاء الاصطناعي أكثر سرعة وطبيعية، وتحسين ترجمة الكلام أثناء المحادثات دون انتظار طويل.\\n\\nبحسب الشركة، يقلل Gemini 4 Live زمن بدء الرد الصوتي بأكثر من ثلاثة أضعاف مقارنة بالجيل السابق Gemini 3.8 Live، ليصل إلى نحو 0.39 ثانية. كما يتيح مستوى تفكير أعلى للطلبات متعددة الخطوات، بحيث يستطيع النموذج متابعة تنفيذ المهام المعقدة مع إبقاء التفاعل الصوتي أكثر سلاسة.\\n\\nأما Gemini 4 Live Translate، فيخفض زمن بدء الترجمة الفورية إلى ما يقارب النصف، ويدعم الترجمة عبر أكثر من 70 لغة، مع تحسين الدقة وطبيعية التعبير وتقليل صدى الصوت عند التشغيل عبر السماعات والأجهزة القابلة للارتداء.\\n\\nوتقول Google إن النماذج الجديدة بدأت بالوصول إلى تطبيق Gemini وميزات Search Live وGoogle Translate وGoogle Meet، كما توفر للمطورين عبر Google AI Studio وGemini Live API. وتضم أدوات المطورين أكثر من 2000 صوت جاهز، فيما تتوفر بعض الميزات المتقدمة تدريجيًا أو ضمن معاينات للمطورين.\\n\\nوتشير الشركة إلى أن الصوت الناتج عن النموذجين يحمل علامة SynthID غير مسموعة للمساعدة في التعرف على المحتوى الصوتي المولّد بالذكاء الاصطناعي. وتبقى ميزات التوفر مرتبطة بالتطبيق والمنطقة ونوع الحساب.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "لوحة إلكترونية ومعالج دقيق يرمزان إلى تقنيات الذكاء الاصطناعي والصوت المباشر",
+    "reviewStatus": "accepted",
+    "published": false,
+    "collectedAt": "2026-12-06T15:00:00Z",
+    "editorialNote": "مسودة عربية مستندة إلى إعلان Google الرسمي بتاريخ 2 ديسمبر 2026. الصورة مجانية من Unsplash؛ تحقق من رابط الصورة أثناء dry-run.",
+    "editorialFlags": [],
+    "aiStatus": "editorially_reviewed"
+  },
+  {
     "id": "draft-30dcb36e482c6904",
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "category": "الذكاء الاصطناعي",
