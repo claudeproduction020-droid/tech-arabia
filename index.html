@@ -122,10 +122,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #a5a0
  <h2>أحدث الأخبار</h2>
  <ul>
   <li><a href="/news-article.html?id=draft-4f74d0be62886077">OpenAI وAnthropic تكشفان عن نقاط ضعف في بعض تقنيات تشفير الإنترنت</a></li>
-  <li><a href="/news-article.html?id=draft-5b5935909a686805">يوتيوب تستبعد المقاطع المصنوعة بالذكاء الاصطناعي كلياً من عائدات الاشتراكات</a></li>
+  <li><a href="/news-article.html?id=draft-5b5935909a686805">YouTube تستبعد المقاطع المصنوعة بالذكاء الاصطناعي كلياً من عائدات الاشتراكات</a></li>
   <li><a href="/news-article.html?id=draft-d713d88d2fef15b8">جنسن هوانغ يتكرر نفيه للذاكرة والمعرفة في شهادة كونغرس مغلقة</a></li>
   <li><a href="/news-article.html?id=draft-75e5dd0c4a7c72c1">Google تتيح تحديث تعليمات وأدوات Gemini API أثناء المحادثة</a></li>
-  <li><a href="/news-article.html?id=draft-39c310c23ba3fb01">إنفيديا توجه انتقادات لإدارتها العليا في إفصاح جديد لهيئة الأوراق المالية والبورصات</a></li>
+  <li><a href="/news-article.html?id=draft-39c310c23ba3fb01">NVIDIA توجه انتقادات لإدارتها العليا في إفصاح جديد لهيئة الأوراق المالية والبورصات</a></li>
   <li><a href="/news-article.html?id=draft-20261205-ibm-cofrnets">IBM تفتح مصدر CoFrNets لتجربة بنية جديدة للشبكات العصبية</a></li>
   <li><a href="/news-article.html?id=draft-20261205-aws-agent-identity">AWS تمنح وكلاء الذكاء الاصطناعي هويات رقمية مستقلة لتقييد صلاحياتهم</a></li>
   <li><a href="/news-article.html?id=draft-20261205-crowdstrike-openshell">CrowdStrike تضيف زر إيقاف للوكلاء الذكيين داخل بيئة OpenShell</a></li>
@@ -161,6 +161,7 @@ function setEditorialText(element,value){
  element.dir="rtl";
  element.style.textAlign="right";
 }
+document.querySelectorAll(".crawlable-news a").forEach(link=>setEditorialText(link,link.textContent));
 
 function editorialCategory(item){
  const text=[item.title,item.summary,item.content,item.sourceName].join(" ").toLocaleLowerCase("ar");
