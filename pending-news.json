@@ -1492,13 +1492,18 @@
     "sourceName": "NVIDIA",
     "sourceUrl": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
     "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
-    "content": "",
+    "content": "أعلنت شركة إنفيديا عن إطلاق مجموعة Model Risk Bench، وهي حزمة تُبنى على أعمال مشتركة لإدارة المخاطر والتقييم مع شركة مايكروسوفت ومساهمات من النظام البيئي الأوسع، لمساعدة المطورين والمؤسسات على تقييم مخاطر النماذج وتقييم الحلول المحتملة لتخفيفها.\n\nمن خلال العمل مع شركاء عبر تحالف الأمان المفتوح للذكاء الاصطناعي (Open Secure AI Alliance) والنظام البيئي الأوسع، تجمع المجموعة بين تعريفات المخاطر المشتركة، والتقييمات، والمعالجة اللاحقة المستهدفة. وقد طورت إنفيديا ومايكروسوفت تصنيفاً مشتركاً للمخاطر وتوجيهات للتقييم تشمل مجالات الأمن السيبراني، وحماية البيانات، والمحتوى، والتفاعل بين البشر والذكاء الاصطناعي، والتحيز.\n\nعلى صعيد متصل، قامت Artificial Analysis بتطبيق عناصر من التصنيف ونهج التقييم بشكل مستقل في مؤشر الأمان الخاص بها، بينما تساهم جهات أخرى مثل ALICE، وApplied Compute، وFleet AI، وGray Swan، وHirundo، وHugging Face، وMercor، وReflection، وScale AI، وAfterQuery، وAI21، وInflection AI، وNous Research، وPrime Intellect، وStraiker، وCisco، وGoodfire بمجموعة متنوعة من بيانات التقييم، ومقاييس الأمان، وأدوات الحماية، ودراسات الحالة.\n\nتساعد هذه المساهمات المشتركة المؤسسات على اختيار النماذج، وتقييم القدرات، وقياس المخاطر، وتطبيق تدابير التخفيف بما في ذلك التدريب اللاحق وإعادة تقييم سلوك النماذج الناتجة. ويمكن تشغيل النماذج التي خضعت للتدريب اللاحق كخدمات مصغرة عبر منصات تشمل ريد هات وأنظمة تشغيل أخرى.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:48.050475Z",
-    "sourceFetchAttempts": 1,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "sourceFetchAttempts": 2,
+    "aiStatus": "needs_editor_review",
+    "arabicTitle": "إنفيديا تعلن عن مجموعة Model Risk Bench لتحديد المخاطر الأمنية وتخفيفها",
+    "arabicSummary": "أعلنت شركة إنفيديا عن إطلاق مجموعة ModelRiskBench لمساعدة المطورين والمؤسسات على تقييم مخاطر النماذج وتخفيفها. وتعتمد هذه المجموعة على أعمال مشتركة مع مايكروسوفت ومساهمات من النظام البيئي الأوسع.",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "editorialFlags": [],
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-06T04:10:55.133755Z"
   },
   {
     "id": "draft-c82f17a5d60ec650",
@@ -1594,10 +1599,18 @@
     "sourceName": "OpenAI",
     "sourceUrl": "https://openai.com/business/customer-stories/netomi-2026",
     "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-    "content": "",
+    "content": "أعلنت شركة Netomi عن إطلاق استوديو التجربة الرقمية (ADX Studio) الذي يستخدم قدرات الذكاء الاصطناعي المتقدمة من OpenAI لتشكيل العالم الرقمي للعلامة التجارية أثناء استكشاف كل عميل له. وأوضحت الشركة أن الشركات العالمية الكبرى كانت تعتمد تقليدياً على تقسيم المهام بين التسويق والتجارة والخدمات، واستخدام روبوتات الدردشة كوكلاء للدعم، لكن تطبيق الحكم الجماعي لملايين العملاء يتجاوز طاقة الفرق البشرية، مما دفع Netomi لتطوير نظام يعتمد على الاستدلال لتقييم المفاضلات واتخاذ الإجراءات في الوقت الفعلي عبر مواقع التطبيقات والويب.\n\nيعتمد استوديو ADX على ثلاثة ابتكارات تقنية طورتها Netomi تشمل الأنظمة الموجهة القائمة على التدفق، ونماذج العالم الرقمي المهيكلة على شكل رسوم بيانية، والاستدلال المُجهّز مسبقاً. ويتيح النظام للشركات تشغيل حضورها الرقمي بالكامل كنظام ذكي واحد يتكيف باستمرار مع كل عميل بناءً على توجيهات العلامة التجارية. وتقوم Netomi خلال زيارات العملاء بجمع إشارات من سلوكيات الجلسة والبيانات وظروف العالم الواقعي لتوليد تجارب ملائمة، بينما تتيح واجهة Cortex للفرق استخدام اللغة الطبيعية للتحقق من الأداء وطلب التغييرات.\n\nمن جانبه، أشار نيكونج هاندا، رئيس المنتجات في واجهة برمجة تطبيقات OpenAI، إلى أن الذكاء الاصطناعي المتقدم يتيح تحويل العلاقة بين الشركات وعملائها لتشكل التجربة بشكل مستمر. وبدوره، شبه مؤسس Netomi، بونيت ميثا، عمل النظام بالسيارات ذاتية القيادة التي ترسم الخرائط وقواعد المرور قبل الرحلة ثم تستجيب للإشارات الحية. كما يدعم الاستوديو تقنية GPT-Live لإجراء محادثات منطوقة وعناصر تفاعلية مباشرة داخل التجربة الرقمية للعلامة التجارية ضمن قيود زمن الاستجابة والتكلفة الخاصة بالويب.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:48.050475Z"
+    "collectedAt": "2026-12-03T20:28:48.050475Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "شركة Netomi تطلق استوديو التجربة الرقمية الموجهة بالذكاء الاصطناعي",
+    "arabicSummary": "أطلقت شركة Netomi استوديو التجربة الرقمية Agentic Digital Experience (ADX) بالاعتماد على نماذج ذكاء اصطناعي متقدمة من شركة OpenAI. ويهدف هذا النظام إلى تشكيل العالم الرقمي للعلامات التجارية واستجابتها لتفاعل العملاء في الوقت الفعلي.",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "editorialFlags": [],
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-06T04:10:55.133755Z"
   },
   {
     "id": "draft-ed36a6f663ddfbb0",
@@ -1607,10 +1620,18 @@
     "sourceName": "OpenAI",
     "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
     "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-    "content": "",
+    "content": "أكدت شركة أوبن إيه آي وكل من سام ألتمان وگريغ بروكمان أن الاعتقاد الأساسي يتمثل في وجوب أن يعظم الذكاء الاصطناعي تمكين البشر ويضمن بقاءهم في مسك الزمام تجاه المستقبل. وأشارت المادة إلى أن الذكاء الاصطناعي يسهم حالياً في تسريع الاكتشافات العلمية، وتمكين الشركات الجديدة، وإيجاد علاجات للأمراض، وتعزيز الأمن القومي، مع ضرورة الحفاظ على الوكالة الفردية والحرية وسيطرة البشرية على مستقبلها.\n\nتتم دراسة تطوير الذكاء الاصطناعي عبر عدسات تجارية ووطنية وبشرية. ومن الناحية التجارية، يدفع التنافس نحو التقدم ويمنع تركز السلطة، بينما ترى الدول أن الأنظمة الأكثر قدرة حيوية لأمنها وتنافسيتها. واقترحت الجهة مبدأين لتشكيل معايير مشتركة؛ الأول هو وجود حدود متطورة لمدى ذكاء الذكاء الاصطناعي الفائق مقارنة بالبشر، والثاني يتطلب إثبات توفر ضمانات كافية قبل تجاوز عتبات القدرات المتعاقبة.\n\nترى أوبن إيه آي أن استخدام ما يسمى بالحيرة كتقريب لذكاء النموذج إلى جانب تقييمات أخرى يوفر أساساً واعداً لمعايير مشتركة قائمة على عتبات القدرات. وأوضحت الشركة أنها أوقفت تدريب وتقييم نماذجها الأكثر قدرة لتنفيذ أعمال السلامة والأمن، مشددة على أن المعايير المشتركة تعد بالغة الأهمية لتجنب اتخاذ قرارات السلامة دون معرفة التزام المختبرات الأخرى بمعايير مماثلة، ومؤكدة تفضيل عدم بناء الذكاء الاصطناعي الفائق على بنائه بطريقة تفقد البشرية سيطرتها.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:48.050475Z"
+    "collectedAt": "2026-12-03T20:28:48.050475Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "بقاء البشرية في قيادة المستقبل",
+    "arabicSummary": "اقترحت شركة أوبن إيه آي نقطة بداية لمعايير سلامة الذكاء الاصطناعي المشتركة لضمان بقاء البشر في قيادة المستقبل مع زيادة قدرات الأنظمة. وتتضمن المقترحات وضع حدود لتطور الفائق الذكاء وربط تجاوز عتبات القدرات بوجود ضمانات كافية.",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "editorialFlags": [],
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-06T04:10:55.133755Z"
   },
   {
     "id": "draft-a435f3dde9cf1dba",
@@ -1620,10 +1641,18 @@
     "sourceName": "OpenAI",
     "sourceUrl": "https://openai.com/business/customer-stories/smart-biz-it-dots",
     "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-    "content": "",
+    "content": "تقوم شركة Smart Biz iT الموجودة في ديترويت بمساعدة الشركات الناشئة والصغيرة على حماية بياناتها والاستعداد للمراجعات الأمنية، وتعمل في الوقت ذاته على تطوير منتجها المسمى SecuriNav. وأوضح المؤسس شون ثورنتون أن فريقه يستخدم أداة نقطة (dot) سماها ألفريد كمدير مكتب للمساعدة في إدارة عمل العملاء وتطوير منتج SecuriNav.\n\nقال شون إن هذه النقطة تقوم بتصفية الضوضاء وإحضار الأمور التي تحتاج إلى انتباهه حقاً، مما يتيح له قضاء وقت أطول مع العملاء وفي اتخاذ قرارات المنتج. كما يستخدم الفريق شات جي بي تي (ChatGPT) في أعمال العملاء بما في ذلك هندسة الأمان ومراجعة الضوابط الأمنية والأدلة واستكشاف الأخطاء وإصلاحها والتخطيط للإصلاحات، بينما تساعد النقطة في فرز الطلبات وتنظيم الجدول الزمني وتنسيق تطوير المنتج.\n\nمن جهة أخرى، صممت شركة Smart Biz iT منتج SecuriNav ليكون بمثابة مدرب سيبراني يساعد أصحاب الأعمال على معرفة ما يجب معالجته أولاً بلغة بسيطة. وتأمل الشركة في المستقبل بناء نقاط مخصصة للهندسة والتسويق وهندسة الأمان، بالإضافة إلى تخصيص نقطة لكل عميل، بهدف وضع الأمن السيبراني القوي في متناول الشركات الصغيرة.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:48.050475Z"
+    "collectedAt": "2026-12-03T20:28:48.050475Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "شركة Smart Biz iT تطور مساعداً سيبرانياً للشركات الصغيرة باستخدام تقنية النقاط",
+    "arabicSummary": "تستخدم شركة Smart Biz iT نظام نقاط لتنسيق المهام والمتابعة وتطوير منتج SecuriNav السيبراني. يساعد هذا النظام المؤسس شون ثورنتون وفريقه على خدمة العملاء بكفاءة أكبر.",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "editorialFlags": [],
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-06T04:10:55.133755Z"
   },
   {
     "id": "draft-bfa1ad995803f938",
@@ -1633,10 +1662,20 @@
     "sourceName": "NVIDIA",
     "sourceUrl": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
     "summary": "Get the Latest GFN News at GeForceNOW.com Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Ambassadors share their reasons to love […]",
-    "content": "",
+    "content": "تحتفل خدمة جيفورس ناو (GeForce NOW) هذا الأسبوع بالأعضاء ومنسقي المحتوى ومسؤولي المجتمعات الذين يشاركون تجاربهم وأسباب حبهم للألعاب السحابية، مثل تكوين صداقات جديدة واستكشاف عوالم مختلفة عبر أجهزة متعددة.\n\nتتضمن العروض الحالية خصماً بنسبة 30% على عضويات بيرفورمانس وأولتميت لمدة ستة أشهر ضمن تخفيضات الجمعة السوداء، بالإضافة إلى عرض موسمي خاص عبر أجهزة أمازون فاير تي في ستيك. كما حصلت لعبة وار ثاندر (War Thunder) على تحديث رسومي بفضل تقنية إنفيديا دي إل إس إس 5 (NVIDIA DLSS 5) لأعضاء فئة أولتميت، مع توفر حزمة (Ready for Battle Pack) لجميع فئات العضوية، إلى جانب انضمام اثنتي عشرة لعبة جديدة إلى مكتبة الخدمة.\n\nشارك عدد من سفراء الخدمة ومنسقي مجتمعات الديسكورد والريديت تجاربهم الإيجابية مع الألعاب السحابية، مشيرين إلى أنها ساعدتهم على تجاوز قيود الأجهزة المحلية الضعيفة، وتسهيل البث، ولعب ألعاب الفئة الأولى (AAA) على أجهزة مثل ستيم ديك (Steam Deck).\n\nانتهت العروض الحالية بنهاية شهر نوفمبر، بينما تتيح الخدمة للمشتركين تجربة أداء فئات بيرفورمانس أو أولتميت واستكشاف المزايا عبر الأجهزة المدعومة كالكمبيوترات وأجهزة التلفاز ومنصات اللعب المحمولة.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:58.118979Z"
+    "collectedAt": "2026-12-03T20:28:58.118979Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "جيفورس ناو تحتفل بمجتمع اللاعبين وتكشف عن مزايا جديدة",
+    "arabicSummary": "تحتفل خدمة جيفورس ناو (GeForce NOW) بمجتمع اللاعبين ومنسقي المحتوى عبر إبراز تجاربهم، إلى جانب تقديم عروض تخفيضات ومزايا جديدة تشمل ألعاباً وتحديثات رسومية.",
+    "editorialNote": "",
+    "editorialFlags": [
+      "بيانات RSS قد تكون ترويجية أو وصف صورة"
+    ],
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-06T04:10:55.133755Z"
   },
   {
     "id": "draft-0d108e7b71c40649",
