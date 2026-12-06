@@ -55,6 +55,23 @@ def entry_link(entry):
                 return child.text.strip()
     return ""
 
+def entry_image(entry):
+    """Return an HTTPS image advertised by the RSS/Atom entry, if any."""
+    for node in entry.iter():
+        tag = node.tag.rsplit("}", 1)[-1].lower()
+        candidates = []
+        if tag in ("thumbnail", "content") and node.attrib.get("url"):
+            candidates.append((node.attrib.get("url"), node.attrib.get("type", "")))
+        elif tag == "enclosure" and node.attrib.get("url"):
+            candidates.append((node.attrib.get("url"), node.attrib.get("type", "")))
+        for url, media_type in candidates:
+            if url.startswith("https://") and (
+                media_type.startswith("image/") or not media_type
+            ):
+                return url
+    return ""
+
+
 def parse_date(value):
     if not value:
         return None
@@ -119,6 +136,7 @@ def main():
                     "sourceLanguage": "en",
                     "sourceUrl": link,
                     "summary": summary,
+                    "sourceImageUrl": entry_image(entry),
                     "content": "",
                     "published": False,
                     "reviewStatus": "pending",
