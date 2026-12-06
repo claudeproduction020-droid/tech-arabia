@@ -132,8 +132,6 @@ box-shadow:0 8px 24px #0005,inset 0 1px 0 #ffffff08!important;
 <body>
 <header><div class="wrap head"><a class="brand" href="index.html">تكنولوجيا</a><a class="back" href="index.html">العودة إلى الرئيسية ←</a></div></header>
 <main class="wrap">
-<section class="intro"><h1>آخر الأخبار التقنية</h1><p>متابعة للأخبار مع تاريخ النشر والمصدر الأصلي، لتمييز المعلومة الموثوقة من المحتوى غير المؤكد.</p></section>
-<div class="tools"><input id="search" type="search" placeholder="اكتب كلمة وستظهر النتائج مباشرة…" aria-label="البحث المباشر في الأخبار"><select id="category" aria-label="تصفية حسب القسم"><option value="">كل الأقسام</option></select></div>
 <p id="result-count" class="meta" aria-live="polite">تظهر الأخبار المطابقة أثناء الكتابة أو تغيير القسم.</p>
 <section class="list" id="news" aria-live="polite"><p class="empty">جارٍ تحميل الأخبار…</p></section>
 </main>
@@ -141,8 +139,6 @@ box-shadow:0 8px 24px #0005,inset 0 1px 0 #ffffff08!important;
 <script>
 let allNews=[];
 const box=document.getElementById('news');
-const search=document.getElementById('search');
-const category=document.getElementById('category');
 const resultCount=document.getElementById('result-count');
 function editorialCategory(item){
  const text=[item.title,item.summary,item.content,item.sourceName].join(" ").toLocaleLowerCase("ar");
@@ -170,9 +166,7 @@ function dateLabel(value){const d=new Date(value);return Number.isNaN(d.getTime(
 function normalizeSearchText(value){return String(value??'').toLocaleLowerCase('ar').normalize('NFKD').replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/[\u200f\u200e]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();}
 function matchesSearch(query,values){const terms=normalizeSearchText(query).split(/\s+/).filter(Boolean);if(!terms.length)return true;const haystack=normalizeSearchText(values.filter(v=>v!==null&&v!==undefined).join(' '));return terms.every(term=>haystack.includes(term));}
 function render(){
- const q=search.value;
- const c=category.value;
- const items=allNews.filter(n=>n.published===true&&(!c||editorialCategory(n)===c)&&matchesSearch(q,[n.title,n.summary,n.content,n.category,n.sourceName,n.sourceUrl,n.id]));
+ const items=allNews.filter(n=>n.published===true);
  box.replaceChildren();
  resultCount.textContent=items.length===1?'خبر واحد مطابق':items.length+' أخبار مطابقة';
  if(!items.length){const p=document.createElement('p');p.className='empty';p.textContent=allNews.length?'لا توجد أخبار تطابق بحثك.':'لا توجد أخبار موثقة منشورة بعد. نضيف الخبر هنا بعد التحقق من مصدره وتاريخ نشره.';box.append(p);return;}
@@ -192,10 +186,8 @@ function render(){
 }
 fetch('news.json').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
  allNews=Array.isArray(data)?data:[];
- [...new Set(allNews.filter(n=>n.published===true).map(n=>editorialCategory(n)).filter(Boolean))].forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;category.append(o);});
  render();
 }).catch(()=>{box.innerHTML='<p class="empty">تعذر تحميل الأخبار الآن. يرجى المحاولة لاحقاً.</p>';});
-search.addEventListener('input',render);category.addEventListener('change',render);
 </script>
 </body>
 </html>
