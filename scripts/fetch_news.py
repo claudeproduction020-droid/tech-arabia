@@ -16,12 +16,20 @@ PENDING_FILE = ROOT / "pending-news.json"
 PUBLISHED_FILE = ROOT / "news.json"
 MAX_PER_FEED = 8
 MAX_AGE = timedelta(days=10)
+# English-language primary and specialist technology feeds.
+# RSS collection is discovery; every article is checked against its original page
+# and remains a review-only draft until editorial approval.
 FEEDS = [
     {"name": "OpenAI", "url": "https://openai.com/news/rss.xml", "category": "الذكاء الاصطناعي"},
     {"name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml", "category": "الذكاء الاصطناعي"},
     {"name": "Google AI", "url": "https://blog.google/technology/ai/rss/", "category": "الذكاء الاصطناعي"},
     {"name": "NVIDIA", "url": "https://blogs.nvidia.com/feed/", "category": "أجهزة وتقنيات"},
     {"name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "category": "الذكاء الاصطناعي"},
+    {"name": "The Verge AI", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "category": "الذكاء الاصطناعي"},
+    {"name": "The Verge Technology", "url": "https://www.theverge.com/rss/tech/index.xml", "category": "أجهزة وتقنيات"},
+    {"name": "Ars Technica AI", "url": "https://arstechnica.com/ai/feed/", "category": "الذكاء الاصطناعي"},
+    {"name": "Ars Technica Technology Lab", "url": "https://feeds.arstechnica.com/arstechnica/technology-lab", "category": "أجهزة وتقنيات"},
+    {"name": "MIT Technology Review", "url": "https://www.technologyreview.com/feed/", "category": "الذكاء الاصطناعي"},
 ]
 
 def clean_text(value):
@@ -108,6 +116,7 @@ def main():
                     "category": feed["category"],
                     "publishedAt": published_at.isoformat().replace("+00:00", "Z"),
                     "sourceName": feed["name"],
+                    "sourceLanguage": "en",
                     "sourceUrl": link,
                     "summary": summary,
                     "content": "",
