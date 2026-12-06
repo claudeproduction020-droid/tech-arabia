@@ -25,18 +25,16 @@
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 
-.reading-tools{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:14px 0;padding:10px 13px;background:#fff;border:1px solid #e4eaf2;border-radius:12px;color:#536176;font-size:13px}.reading-tools button{font:inherit;font-weight:800;min-width:38px;padding:7px 10px;border:1px solid #d8e3f3;background:#eff5ff;color:#1d4ed8;border-radius:8px;cursor:pointer}.reading-tools button:hover{background:#dbeafe}.reading-tools button:focus-visible{outline:3px solid #60a5fa;outline-offset:2}
 
 /* Dark Slate editorial article */
 
 body{color:#1d2938}
-header, .reading-tools{background:#202a36;border-color:#3a4859;color:#dce5ee}.brand{color:#f3f6fa}
+header.brand{color:#f3f6fa}
 .back{background:#34465b;color:#b9d0e5}.story{background:linear-gradient(145deg,#f9fafb,#edf2f6);border-color:#d8e0e8;box-shadow:0 12px 38px #273a4d0d;transition:box-shadow .25s ease}
 .hero-image{filter:none;transition:filter .3s ease}
 .hero-image:hover{filter:none}
 .category{background:#e4ebf2;color:#3d6388}.summary{color:#46586b;border-color:#d8e0e8}.content{color:#293849}
 .sourcebox{background:#e5ebf1;border-right-color:#547da4;color:#42576c}.sourcebox a{background:#d4e0eb;color:#345a7d}
-.reading-tools button{background:#34465b;border-color:#536579;color:#e4edf5}.reading-tools button:hover{background:#40566d}
 footer{background:linear-gradient(120deg,#202a36,#2c3d50)}
 
 
@@ -53,7 +51,7 @@ h1,h2,h3,.section-title h2{color:#f5f7fb!important}
 .tag{color:#8fc2ff!important;border-color:#398bff55!important;background:#398bff12!important}
 .cta{background:#398bff!important;color:#fff!important;box-shadow:0 6px 22px #398bff35!important}
 .section-title h2{color:#f4f7fb!important}.more{background:#14243a!important;color:#75b2ff!important}
-.toolbar,.filters,.searchbar,.reading-tools{background:#111720!important;border-color:#2a3544!important;color:#c1cfdf!important}
+.toolbar,.filters,.searchbar
 .toolbar input,.toolbar select,input,select,button{background:#0b1017!important;color:#f2f5f9!important;border-color:#303b4a!important}
 input::placeholder{color:#8795a7!important}
 .news-home article,.card,.home-news-card,.item,.news-card,article{background:linear-gradient(145deg,#1a212b,#141a22)!important;border-color:#2a3544!important;color:#f2f5f9!important;box-shadow:0 8px 25px #0005!important}
@@ -69,7 +67,6 @@ input::placeholder{color:#8795a7!important}
 .back{background:#14253a!important;color:#75b2ff!important}
 .summary,.excerpt{color:#c2cedd!important;border-color:#2a3544!important}.content{color:#e0e7ef!important}
 .hero-caption{color:#9eacbf!important}.sourcebox a{background:#14253a!important;color:#75b2ff!important}
-.reading-tools button{background:#14253a!important;border-color:#30465e!important;color:#75b2ff!important}
 .breaking-bubble{background:linear-gradient(110deg,#111d2bdf,#192638ed,#14243adf)!important;border-color:#398bff66!important;color:#e5f1ff!important;box-shadow:0 10px 28px #0006,inset 0 1px 5px #ffffff0b!important}
 .breaking-bubble strong{background:linear-gradient(135deg,#1769df,#398bff)!important}
 .bubble-scene{background:radial-gradient(ellipse at 15% 15%,#398bff10,transparent 35%),radial-gradient(ellipse at 85% 70%,#398bff0c,transparent 38%)!important}
@@ -115,7 +112,7 @@ box-shadow:0 8px 24px #0005,inset 0 1px 0 #ffffff08!important;
 </head>
 <body>
 <header><div class="wrap"><a class="brand" href="index.html">تكنولوجيا</a></div></header>
-<main class="wrap"><a class="back" href="news.html">← العودة إلى الأخبار</a><div class="reading-tools" role="group" aria-label="إعدادات قراءة النص"><span>حجم النص</span><button type="button" id="text-smaller" aria-label="تصغير النص">أ−</button><button type="button" id="text-reset" aria-label="الحجم الافتراضي">عادي</button><button type="button" id="text-larger" aria-label="تكبير النص">أ+</button><span id="text-size-status" aria-live="polite">الحجم الافتراضي</span></div><article class="story" id="story"><p>جارٍ تحميل الخبر…</p></article></main>
+<main class="wrap"><a class="back" href="news.html">← العودة إلى الأخبار</a><article class="story" id="story"><p>جارٍ تحميل الخبر…</p></article></main>
 <footer><div class="wrap">تكنولوجيا — نوضح مصدر الخبر وتاريخ نشره.</div></footer>
 <script>
 (async()=>{
@@ -154,13 +151,6 @@ box-shadow:0 8px 24px #0005,inset 0 1px 0 #ffffff08!important;
  }catch(e){box.textContent='تعذر تحميل الخبر. يرجى المحاولة لاحقاً.';}
 })();
 
-function getReadingText(){return document.querySelector(".content");}
-let readingSize=18;
-const sizeStatus=document.getElementById("text-size-status");
-function updateReadingSize(){const readingText=getReadingText();if(readingText)readingText.style.fontSize=readingSize+"px";sizeStatus.textContent=readingSize===18?"الحجم الافتراضي":"حجم النص "+readingSize+"px";}
-document.getElementById("text-smaller").addEventListener("click",()=>{readingSize=Math.max(16,readingSize-1);updateReadingSize();});
-document.getElementById("text-larger").addEventListener("click",()=>{readingSize=Math.min(24,readingSize+1);updateReadingSize();});
-document.getElementById("text-reset").addEventListener("click",()=>{readingSize=18;updateReadingSize();});
 </script>
 </body>
 </html>
