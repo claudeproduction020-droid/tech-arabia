@@ -12,18 +12,29 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0b1220;--purple:#2d2459;--purple-border:#7f77dd;--text:#f5f7fb;--muted:#aab6c8}
+:root{color-scheme:dark;--bg:#0b1220;--panel:#111c2d;--line:#26364e;--purple:#2d2459;--purple-border:#7f77dd;--text:#f5f7fb;--muted:#aab6c8}
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font-family:"Cairo",Tahoma,Arial,sans-serif}
 body{overflow-x:hidden}
-.site-header{display:block;width:100%;aspect-ratio:16/9;height:auto;min-height:0;margin:0;padding:0;overflow:hidden;background:#0b1220}
-.site-header img{display:block;width:100%;height:100%;max-width:100%;object-fit:cover;object-position:38% center}
-@media(min-width:700px){.site-header{aspect-ratio:2.4/1}.site-header img{object-position:center 42%}}
-.search-bar{width:100%;margin:0;padding:8px 12px;background:#211a48}
-.search-field{height:44px;display:flex;align-items:center;gap:10px;padding:0 14px;border:1px solid var(--purple-border);border-radius:999px;background:var(--purple);color:#e9e7ff}
+.topbar{height:66px;width:100%;display:flex;align-items:center;justify-content:space-between;padding:0 14px;background:#0b1220;border-bottom:1px solid #202d40}
+.brand{display:flex;align-items:center;gap:9px;color:#f5f7fb;text-decoration:none;font-size:21px;font-weight:700}
+.brand-face{width:35px;height:35px;border-radius:50%;object-fit:cover;object-position:center 28%;border:1px solid #344963;background:#142237}
+.menu-button{width:38px;height:38px;display:flex;align-items:center;justify-content:center;border:0;border-radius:10px;background:transparent;color:#f3f6fb;cursor:pointer}
+.menu-button svg{width:24px;height:24px;fill:currentColor}
+.drawer-backdrop{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.65);opacity:0;visibility:hidden;transition:opacity .22s,visibility .22s}
+.drawer{position:fixed;z-index:21;top:0;right:0;width:min(84vw,360px);height:100dvh;overflow-y:auto;padding:18px 16px 28px;background:#101a2b;border-left:1px solid #2b3b55;transform:translateX(105%);transition:transform .24s ease;box-shadow:-16px 0 40px rgba(0,0,0,.25)}
+body.drawer-open .drawer-backdrop{opacity:1;visibility:visible}
+body.drawer-open .drawer{transform:translateX(0)}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.drawer-title{margin:0;font-size:19px;font-weight:700}
+.drawer-close{border:0;background:transparent;color:#dce5f2;font-size:27px;line-height:1;cursor:pointer;padding:4px 8px}
+.search-field{height:45px;display:flex;align-items:center;gap:10px;padding:0 13px;border:1px solid var(--purple-border);border-radius:999px;background:var(--purple);color:#e9e7ff;margin-bottom:18px}
 .search-field svg{width:19px;height:19px;flex:none;stroke:currentColor}
 .search-field input{width:100%;height:100%;padding:0;border:0;outline:0;background:transparent;color:#fff;font:400 14px "Cairo",Tahoma,sans-serif}
 .search-field input::placeholder{color:#c8c3ed;opacity:1}
+.category-list{display:flex;flex-direction:column;gap:7px}
+.category-button{width:100%;padding:12px 13px;text-align:right;border:1px solid #26364e;border-radius:10px;background:#142136;color:#e7edf7;font:500 15px "Cairo",Tahoma,sans-serif;cursor:pointer}
+.category-button:hover,.category-button.active{border-color:#6578a8;background:#1c2d48;color:#fff}
 .featured{position:relative;width:100%;height:300px;margin:0;overflow:hidden;background:#111c2e}
 .featured-link{position:absolute;inset:0;display:block;color:inherit;text-decoration:none}
 .featured-image{display:block;width:100%;height:100%;object-fit:cover}
@@ -35,29 +46,71 @@ body{overflow-x:hidden}
 .news-item{min-height:104px;display:flex;align-items:stretch;gap:12px;padding:9px;border:1px solid #24334a;border-radius:12px;background:#111c2d;color:inherit;text-decoration:none;overflow:hidden}
 .news-item-image{width:112px;min-width:112px;height:86px;align-self:center;object-fit:cover;border-radius:8px;background:#17263b}
 .news-item-copy{min-width:0;display:flex;flex:1;flex-direction:column;justify-content:center;align-items:flex-start;gap:4px}
+.news-item-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .news-item .news-tag{margin:0;font-size:10px}
+.news-time{color:#98a8bd;font-size:11px}
 .news-item-title{margin:0;color:#f2f5fa;font-size:14px;font-weight:500;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .empty-state{padding:20px 14px;text-align:center;color:var(--muted);font-size:14px}
-a:focus-visible,input:focus-visible{outline:2px solid #a5a0ff;outline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #a5a0ff;outline-offset:3px}
 @media(min-width:700px){.featured{height:360px}.featured-title{font-size:22px}.news-list{max-width:900px;margin-inline:auto}.news-item-image{width:140px;min-width:140px;height:94px}.news-item-title{font-size:16px}}
 </style>
 </head>
 <body>
-<header class="site-header"><img src="/assets/header.jpg" alt="روبوت ذكاء اصطناعي يرمز إلى تطبيقات التكنولوجيا في مختلف المجالات" fetchpriority="high" onerror="this.onerror=null;this.src='/assets/hero-ai.jpg';"></header>
-<div class="search-bar">
-<label class="search-field" aria-label="البحث في الأخبار والمقالات التقنية">
-<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
-<input id="news-search" type="search" placeholder="ابحث في الأخبار والمقالات التقنية..." autocomplete="off">
-</label>
-</div>
+<header class="topbar">
+ <div style="display:flex;align-items:center;gap:10px">
+  <button class="menu-button" id="menu-open" type="button" aria-label="فتح قائمة الأقسام" aria-expanded="false">
+   <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.1"/><circle cx="12" cy="12" r="2.1"/><circle cx="19" cy="12" r="2.1"/></svg>
+  </button>
+  <a class="brand" href="/" aria-label="تكنولوجيا - الصفحة الرئيسية"><img class="brand-face" src="/assets/header.jpg" alt=""><span>تكنولوجيا</span></a>
+ </div>
+</header>
+<div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+<aside class="drawer" id="section-drawer" aria-label="قائمة أقسام الموقع" aria-hidden="true">
+ <div class="drawer-head"><h2 class="drawer-title">الأقسام والبحث</h2><button class="drawer-close" id="menu-close" type="button" aria-label="إغلاق القائمة">×</button></div>
+ <label class="search-field" aria-label="البحث في الأخبار والمقالات التقنية">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+  <input id="news-search" type="search" placeholder="ابحث في الأخبار والمقالات التقنية..." autocomplete="off">
+ </label>
+ <nav class="category-list" aria-label="أقسام الأخبار">
+  <button class="category-button active" data-category="" type="button">كل الأخبار</button>
+  <button class="category-button" data-category="الذكاء الاصطناعي" type="button">الذكاء الاصطناعي</button>
+  <button class="category-button" data-category="الإعلام وصناعة المحتوى" type="button">الإعلام وصناعة المحتوى</button>
+  <button class="category-button" data-category="الاقتصاد" type="button">الاقتصاد</button>
+  <button class="category-button" data-category="الصناعات" type="button">الصناعات</button>
+  <button class="category-button" data-category="التعليم والبحث العلمي" type="button">التعليم والبحث العلمي</button>
+  <button class="category-button" data-category="الطب" type="button">الطب</button>
+  <button class="category-button" data-category="القانون" type="button">القانون</button>
+ </nav>
+</aside>
 <section class="featured" id="featured-news" aria-label="أبرز خبر"></section>
 <main class="news-list" id="news-list" aria-label="بقية الأخبار"></main>
 <script>
 const newsSearch=document.getElementById("news-search");
 const featuredContainer=document.getElementById("featured-news");
 const newsList=document.getElementById("news-list");
-let newsItems=[];
+const drawer=document.getElementById("section-drawer");
+const menuOpen=document.getElementById("menu-open");
+const menuClose=document.getElementById("menu-close");
+const backdrop=document.getElementById("drawer-backdrop");
+const categoryButtons=[...document.querySelectorAll(".category-button")];
+let newsItems=[],selectedCategory="";
 
+function toggleDrawer(open){
+ document.body.classList.toggle("drawer-open",open);
+ drawer.setAttribute("aria-hidden",String(!open));
+ backdrop.setAttribute("aria-hidden",String(!open));
+ menuOpen.setAttribute("aria-expanded",String(open));
+}
+menuOpen.addEventListener("click",()=>toggleDrawer(true));
+menuClose.addEventListener("click",()=>toggleDrawer(false));
+backdrop.addEventListener("click",()=>toggleDrawer(false));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")toggleDrawer(false);});
+
+function formatTime(date){
+ if(!date)return "";
+ const d=new Date(date);if(Number.isNaN(d.getTime()))return "";
+ return new Intl.DateTimeFormat("ar",{hour:"2-digit",minute:"2-digit",day:"numeric",month:"short"}).format(d);
+}
 function createNewsCard(item,featured=false){
  const link=document.createElement("a");
  link.className=featured?"featured-link":"news-item";
@@ -77,33 +130,36 @@ function createNewsCard(item,featured=false){
   copy.append(tag,title);link.append(shade,copy);
  }else{
   const copy=document.createElement("div");copy.className="news-item-copy";
+  const meta=document.createElement("div");meta.className="news-item-meta";
   const tag=document.createElement("span");tag.className="news-tag";tag.textContent=item.category||"أخبار التقنية";
+  const time=document.createElement("time");time.className="news-time";time.textContent=formatTime(item.publishedAt);time.dateTime=item.publishedAt||"";
+  meta.append(tag,time);
   const title=document.createElement("h2");title.className="news-item-title";title.textContent=item.title;
-  copy.append(tag,title);link.append(copy);
+  copy.append(meta,title);link.append(copy);
  }
  return link;
 }
-
 function renderNews(){
  const query=newsSearch.value.trim().toLocaleLowerCase("ar");
- const filtered=newsItems.filter(item=>!query||String(item.title||"").toLocaleLowerCase("ar").includes(query));
- featuredContainer.replaceChildren();
- newsList.replaceChildren();
+ const filtered=newsItems.filter(item=>(!query||String(item.title||"").toLocaleLowerCase("ar").includes(query))&&(!selectedCategory||item.category===selectedCategory));
+ featuredContainer.replaceChildren();newsList.replaceChildren();
  if(!filtered.length){
-  const empty=document.createElement("div");empty.className="empty-state";empty.textContent="لا توجد أخبار تطابق بحثك.";
+  const empty=document.createElement("div");empty.className="empty-state";empty.textContent="لا توجد أخبار تطابق اختيارك.";
   newsList.append(empty);return;
  }
  featuredContainer.append(createNewsCard(filtered[0],true));
  filtered.slice(1).forEach(item=>newsList.append(createNewsCard(item)));
 }
-
+categoryButtons.forEach(button=>button.addEventListener("click",()=>{
+ selectedCategory=button.dataset.category||"";
+ categoryButtons.forEach(b=>b.classList.toggle("active",b===button));
+ toggleDrawer(false);renderNews();
+}));
 newsSearch.addEventListener("input",renderNews);
 fetch("/news.json").then(response=>{if(!response.ok)throw new Error("news.json");return response.json();}).then(records=>{
  newsItems=records.filter(item=>item.published===true).sort((a,b)=>new Date(b.publishedAt||0)-new Date(a.publishedAt||0)).map(item=>({
-  title:item.title||"خبر تقني",
-  image:item.imageUrl||"",
-  category:item.category||"أخبار التقنية",
-  url:"news-article.html?id="+encodeURIComponent(item.id),
+  title:item.title||"خبر تقني",image:item.imageUrl||"",category:item.category||"أخبار التقنية",publishedAt:item.publishedAt||"",
+  url:"news-article.html?id="+encodeURIComponent(item.id)
  }));
  renderNews();
 }).catch(()=>{
