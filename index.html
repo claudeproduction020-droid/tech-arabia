@@ -336,7 +336,7 @@ categoryButtons.forEach(button=>button.addEventListener("click",()=>{
 }));
 newsSearch.addEventListener("input",renderNews);
 fetch("/news.json").then(response=>{if(!response.ok)throw new Error("news.json");return response.json();}).then(records=>{
- newsItems=records.filter(item=>item.published===true).sort((a,b)=>(b.id==="draft-4f74d0be62886077"?1:0)-(a.id==="draft-4f74d0be62886077"?1:0)||(a.id==="draft-20261206-minimax-m4"?1:0)-(b.id==="draft-20261206-minimax-m4"?1:0)||editorialRank(b)-editorialRank(a)||new Date(b.publishedAt||0)-new Date(a.publishedAt||0)).map(item=>({
+ newsItems=records.filter(item=>item.published===true).sort((a,b)=>{const dateA=Date.parse(a.publishedAt||"");const dateB=Date.parse(b.publishedAt||"");return (Number.isFinite(dateB)?dateB:0)-(Number.isFinite(dateA)?dateA:0);}).map(item=>({
   title:item.title||"خبر تقني",summary:item.summary||"",content:item.content||"",sourceName:item.sourceName||"",image:item.imageUrl||"",category:editorialCategory(item),publishedAt:item.publishedAt||"",
   url:"news-article.html?id="+encodeURIComponent(item.id)
  }));
