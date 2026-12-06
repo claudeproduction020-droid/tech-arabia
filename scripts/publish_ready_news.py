@@ -19,6 +19,88 @@ TECH = re.compile(
     re.I,
 )
 
+# Free editorial illustration library (Unsplash). These are illustrative images,
+# not photographs of the specific event described by an article.
+IMAGE_LIBRARY = [
+    {
+        "keys": ("openai", "chatgpt", "gpt-", "gpt ", "sora", "dall-e", "codex"),
+        "url": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85",
+        "label": "الذكاء الاصطناعي وتطبيقاته"
+    },
+    {
+        "keys": ("google", "gemini", "deepmind", "youtube"),
+        "url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85",
+        "label": "خدمات Google والتقنيات الرقمية"
+    },
+    {
+        "keys": ("microsoft", "copilot", "windows", "azure"),
+        "url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=85",
+        "label": "البرمجيات والحوسبة"
+    },
+    {
+        "keys": ("nvidia", "gpu", "graphics card", "semiconductor", "chip", "processor", "معالج", "رقائق"),
+        "url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85",
+        "label": "الشرائح الإلكترونية ومعالجات الحاسوب"
+    },
+    {
+        "keys": ("apple", "iphone", "ipad", "macbook", "samsung", "galaxy", "smartphone", "هاتف"),
+        "url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85",
+        "label": "الأجهزة الإلكترونية والهواتف الذكية"
+    },
+    {
+        "keys": ("meta", "instagram", "facebook", "whatsapp", "social media", "شبكات اجتماعية"),
+        "url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=85",
+        "label": "المنصات والخدمات الرقمية"
+    },
+    {
+        "keys": ("amazon", "aws", "cloud", "cloudflare", "سحابة", "حوسبة سحابية"),
+        "url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85",
+        "label": "الحوسبة السحابية ومراكز البيانات"
+    },
+    {
+        "keys": ("cybersecurity", "cyber security", "encryption", "privacy", "security", "تشفير", "أمن سيبراني", "حماية البيانات"),
+        "url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85",
+        "label": "الأمن السيبراني وحماية البيانات"
+    },
+    {
+        "keys": ("robot", "robotics", "روبوت", "روبوتات"),
+        "url": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1200&q=85",
+        "label": "الروبوتات والتقنيات المتقدمة"
+    },
+]
+DEFAULT_IMAGE = {
+    "url": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85",
+    "label": "التقنيات الرقمية والذكاء الاصطناعي"
+}
+
+
+def ensure_illustrative_image(item):
+    """Fill missing image metadata using the company/topic image library."""
+    existing_url = str(item.get("imageUrl") or "").strip()
+    existing_alt = str(item.get("imageAlt") or "").strip()
+    if existing_url.startswith("https://") and existing_alt:
+        return "existing"
+
+    search_text = " ".join(str(item.get(key) or "") for key in (
+        "arabicTitle", "title", "arabicSummary", "summary", "content",
+        "sourceName", "category"
+    )).casefold()
+
+    selected = DEFAULT_IMAGE
+    for rule in IMAGE_LIBRARY:
+        if any(key in search_text for key in rule["keys"]):
+            selected = rule
+            break
+
+    if not existing_url.startswith("https://"):
+        item["imageUrl"] = selected["url"]
+    if not existing_alt:
+        item["imageAlt"] = "صورة توضيحية عن " + selected["label"] + "، وليست صورة للحدث نفسه"
+    if not str(item.get("imageCredit") or "").strip():
+        item["imageCredit"] = "Unsplash — صورة توضيحية"
+    return "assigned"
+
+
 def parse_date(value):
     try:
         dt = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
@@ -83,6 +165,10 @@ def main():
         category = str(item.get("category") or "").strip()
         published_at = parse_date(item.get("publishedAt"))
         text_scope = " ".join([title, summary, category, content])
+
+        image_status = ensure_illustrative_image(item)
+        if image_status == "assigned":
+            print("Assigned an illustrative Unsplash image:", item.get("id", "unknown"), "|", item.get("imageAlt", ""))
 
         arabic_chars = sum("\u0600" <= ch <= "\u06ff" for ch in title)
         valid = (
