@@ -77,11 +77,11 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #a5a0
   <button class="category-button active" data-category="" type="button">كل الأخبار</button>
   <button class="category-button" data-category="الذكاء الاصطناعي" type="button">الذكاء الاصطناعي</button>
   <button class="category-button" data-category="الإعلام وصناعة المحتوى" type="button">الإعلام وصناعة المحتوى</button>
-  <button class="category-button" data-category="الاقتصاد" type="button">الاقتصاد</button>
-  <button class="category-button" data-category="الصناعات" type="button">الصناعات</button>
-  <button class="category-button" data-category="التعليم والبحث العلمي" type="button">التعليم والبحث العلمي</button>
-  <button class="category-button" data-category="الطب" type="button">الطب</button>
-  <button class="category-button" data-category="القانون" type="button">القانون</button>
+  <button class="category-button" data-category="الاقتصاد والاستثمار التقني" type="button">الاقتصاد والاستثمار التقني</button>
+  <button class="category-button" data-category="الأجهزة والصناعات التقنية" type="button">الأجهزة والصناعات التقنية</button>
+  <button class="category-button" data-category="التعليم والبحث العلمي" type="button">التعليم والبحث العلمي</button><button class="category-button" data-category="الأمن السيبراني" type="button">الأمن السيبراني</button>
+  <button class="category-button" data-category="الطب والصحة التقنية" type="button">الطب والصحة التقنية</button>
+  <button class="category-button" data-category="القانون والتنظيم التقني" type="button">القانون والتنظيم التقني</button>
  </nav>
 </aside>
 <section class="featured" id="featured-news" aria-label="أبرز خبر"></section>
@@ -97,6 +97,28 @@ const backdrop=document.getElementById("drawer-backdrop");
 const categoryButtons=[...document.querySelectorAll(".category-button")];
 let newsItems=[],selectedCategory="";
 
+function editorialCategory(item){
+ const text=[item.title,item.summary,item.content,item.sourceName].join(" ").toLocaleLowerCase("ar");
+ if(/\b(video|image|creator|content|youtube|tiktok|media|creative)\b|فيديو|صورة|صناعة المحتوى|المبدع|الإعلام/.test(text))return "الإعلام وصناعة المحتوى";
+ if(/\b(stock|market|funding|investment|revenue|business|startup|acquisition)\b|اقتصاد|استثمار|تمويل|أسهم|شركة ناشئة|صفقة/.test(text))return "الاقتصاد والاستثمار التقني";
+ if(/\b(chip|gpu|processor|smartphone|robot|device|hardware|semiconductor)\b|رقائق|معالج|هاتف|أجهزة|روبوت|صناعة/.test(text))return "الأجهزة والصناعات التقنية";
+ if(/\b(health|medical|medicine|clinical|hospital|drug discovery)\b|طب|صحة|طبي|دواء|مستشفى/.test(text))return "الطب والصحة التقنية";
+ if(/\b(education|school|university|research|scientific|science|quantum|space)\b|تعليم|جامعة|بحث علمي|علوم|كمّي|فضاء/.test(text))return "التعليم والبحث العلمي";
+ if(/\b(cybersecurity|security|privacy|hacking|vulnerability|malware|phishing)\b|أمن سيبراني|أمن|خصوصية|اختراق|ثغرة|برمجية خبيثة/.test(text))return "الأمن السيبراني";
+ if(/\b(law|regulation|policy|legislation|copyright|antitrust)\b|قانون|تنظيم|تشريع|حقوق|سياسة/.test(text))return "القانون والتنظيم التقني";
+ if(/\b(ai|artificial intelligence|model|agent|llm|gpt|gemini|claude|copilot|deepmind)\b|ذكاء اصطناعي|الذكاء الاصطناعي|نموذج|وكلاء ذكيون/.test(text))return "الذكاء الاصطناعي";
+ return item.category||"أخبار التقنية";
+}
+function editorialRank(item){
+ const text=[item.title,item.summary,item.content,item.sourceName].join(" ").toLocaleLowerCase("ar");
+ const source=String(item.sourceName||"").toLowerCase();
+ const major=/openai|google|microsoft|nvidia|apple|meta|anthropic|amazon|aws|samsung|intel|qualcomm/.test(source);
+ const companyAnnouncement=/\b(launch|announc|release|unveil|introduc|reveal|update|new model|breakthrough)\b|إطلاق|أعلنت|يكشف|تعلن|تطرح|ابتكار|تقدم/.test(text);
+ const aiInnovation=/\b(ai|artificial intelligence|model|agent|reasoning|multimodal|generative|llm|gpt|gemini|claude)\b|ذكاء اصطناعي|الذكاء الاصطناعي|نموذج|وكلاء|توليدي|استدلال/.test(text);
+ const days=Math.max(0,(Date.now()-new Date(item.publishedAt||0).getTime())/86400000);
+ const freshness=Number.isFinite(days)?Math.max(0,18-days*0.6):0;
+ return freshness+(major&&companyAnnouncement?15:0)+(aiInnovation?9:0);
+}
 function toggleDrawer(open){
  document.body.classList.toggle("drawer-open",open);
  drawer.setAttribute("aria-hidden",String(!open));
@@ -127,13 +149,13 @@ function createNewsCard(item,featured=false){
  if(featured){
   const shade=document.createElement("div");shade.className="featured-shade";
   const copy=document.createElement("div");copy.className="featured-copy";
-  const tag=document.createElement("span");tag.className="news-tag";tag.textContent=item.category||"أخبار التقنية";
+  const tag=document.createElement("span");tag.className="news-tag";tag.textContent=editorialCategory(item);
   const title=document.createElement("h1");title.className="featured-title";title.textContent=item.title;
   copy.append(tag,title);link.append(shade,copy);
  }else{
   const copy=document.createElement("div");copy.className="news-item-copy";
   const meta=document.createElement("div");meta.className="news-item-meta";
-  const tag=document.createElement("span");tag.className="news-tag";tag.textContent=item.category||"أخبار التقنية";
+  const tag=document.createElement("span");tag.className="news-tag";tag.textContent=editorialCategory(item);
   const time=document.createElement("time");time.className="news-time";time.textContent=formatTime(item.publishedAt);time.dateTime=item.publishedAt||"";
   meta.append(tag,time);
   const title=document.createElement("h2");title.className="news-item-title";title.textContent=item.title;
@@ -143,7 +165,7 @@ function createNewsCard(item,featured=false){
 }
 function renderNews(){
  const query=newsSearch.value.trim().toLocaleLowerCase("ar");
- const filtered=newsItems.filter(item=>(!query||String(item.title||"").toLocaleLowerCase("ar").includes(query))&&(!selectedCategory||item.category===selectedCategory));
+ const filtered=newsItems.filter(item=>(!query||String(item.title||"").toLocaleLowerCase("ar").includes(query))&&(!selectedCategory||editorialCategory(item)===selectedCategory));
  featuredContainer.replaceChildren();newsList.replaceChildren();
  if(!filtered.length){
   const empty=document.createElement("div");empty.className="empty-state";empty.textContent="لا توجد أخبار تطابق اختيارك.";
@@ -159,8 +181,8 @@ categoryButtons.forEach(button=>button.addEventListener("click",()=>{
 }));
 newsSearch.addEventListener("input",renderNews);
 fetch("/news.json").then(response=>{if(!response.ok)throw new Error("news.json");return response.json();}).then(records=>{
- newsItems=records.filter(item=>item.published===true).sort((a,b)=>new Date(b.publishedAt||0)-new Date(a.publishedAt||0)).map(item=>({
-  title:item.title||"خبر تقني",image:item.imageUrl||"",category:item.category||"أخبار التقنية",publishedAt:item.publishedAt||"",
+ newsItems=records.filter(item=>item.published===true).sort((a,b)=>editorialRank(b)-editorialRank(a)||new Date(b.publishedAt||0)-new Date(a.publishedAt||0)).map(item=>({
+  title:item.title||"خبر تقني",image:item.imageUrl||"",category:editorialCategory(item),publishedAt:item.publishedAt||"",
   url:"news-article.html?id="+encodeURIComponent(item.id)
  }));
  renderNews();
