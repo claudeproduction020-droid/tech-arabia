@@ -16,7 +16,7 @@
 header{background:#fff;border-bottom:1px solid var(--line)}.head{padding:18px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font-size:25px;font-weight:900;color:var(--dark)}.brand span{color:var(--blue)}.back{color:var(--blue);font-weight:700}
 main{padding:30px 0 55px}.intro{background:linear-gradient(125deg,#111c35,#1d4ed8);color:#fff;padding:28px;border-radius:18px;margin-bottom:24px}.intro h1{margin:0 0 8px;font-size:clamp(26px,5vw,38px)}.intro p{margin:0;color:#dbeafe}
 .tools{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.tools input,.tools select{font:inherit;border:1px solid var(--line);border-radius:10px;padding:11px 13px;background:#fff}.tools input{flex:1;min-width:190px}
-.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}.item-image{background:linear-gradient(135deg,#202a36,#477daf);display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:11px;margin-bottom:13px;background:#edf2f7}.meta{font-size:13px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}.category{color:var(--blue);font-weight:800}.item h2{font-size:20px;line-height:1.5;margin:9px 0}.item p{color:#536176;margin:0 0 12px}.source{font-size:13px;color:var(--muted)}.read{display:inline-block;color:var(--blue);font-weight:800;margin-top:10px}.empty{background:#fff;border:1px dashed #b8c7dc;border-radius:14px;padding:24px;text-align:center;color:#536176;grid-column:1/-1}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}.item-image{background:linear-gradient(135deg,#202a36,#477daf);display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:11px;margin-bottom:13px;background:#edf2f7}.meta{font-size:13px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}.category{color:var(--blue);font-weight:800}.item h2{direction:rtl;text-align:right;font-size:20px;line-height:1.5;margin:9px 0}.item p{direction:rtl;text-align:right;color:#536176;margin:0 0 12px}.source{font-size:13px;color:var(--muted)}.read{display:inline-block;color:var(--blue);font-weight:800;margin-top:10px}.empty{background:#fff;border:1px dashed #b8c7dc;border-radius:14px;padding:24px;text-align:center;color:#536176;grid-column:1/-1}
 footer{background:var(--dark);color:#dbeafe;padding:22px 0;font-size:13px}
 @media(max-width:650px){.list{grid-template-columns:1fr}.head{align-items:flex-start;flex-direction:column}}
 
@@ -155,6 +155,23 @@ box-shadow:0 8px 24px #0005,inset 0 1px 0 #ffffff08!important;
 <footer><div class="wrap">تكنولوجيا — نذكر المصدر والتاريخ مع كل خبر منشور.</div></footer>
 <script>
 let allNews=[];
+function setEditorialText(element,value){
+ const text=String(value??"");
+ const pattern=/[A-Za-z][A-Za-z0-9._+#/-]*/g;
+ let last=0,match;
+ element.replaceChildren();
+ while((match=pattern.exec(text))){
+  if(match.index>last)element.append(document.createTextNode(text.slice(last,match.index)));
+  const isolate=document.createElement("bdi");
+  isolate.dir="ltr";
+  isolate.textContent=match[0];
+  element.append(isolate);
+  last=pattern.lastIndex;
+ }
+ if(last<text.length)element.append(document.createTextNode(text.slice(last)));
+ element.dir="rtl";
+ element.style.textAlign="right";
+}
 const box=document.getElementById('news');
 const searchInput=document.getElementById('archive-search');
 const categoryFilter=document.getElementById('category-filter');
@@ -228,8 +245,8 @@ function render(){
  const cat=document.createElement('span');cat.className='category news-category-badge';cat.textContent=editorialCategory(n);
  const date=document.createElement('time');date.dateTime=n.publishedAt;date.textContent=dateLabel(n.publishedAt);
  meta.style.display='flex';meta.style.alignItems='center';meta.style.justifyContent='space-between';meta.style.gap='8px';cat.style.order='2';date.style.order='1';date.style.marginInlineStart='auto';meta.append(cat,date);
- const h=document.createElement('h2');h.textContent=n.title;
- const p=document.createElement('p');p.textContent=n.summary||'';
+ const h=document.createElement('h2');setEditorialText(h,n.title);
+ const p=document.createElement('p');setEditorialText(p,n.summary||'');
  const source=document.createElement('div');source.className='source';source.textContent='المصدر: '+(n.sourceName||'غير محدد');
  const a=document.createElement('a');a.className='read';a.href='news-article.html?id='+encodeURIComponent(n.id);a.textContent='اقرأ الخبر ←';
  card.append(h,p,source,meta,a);box.append(card);
