@@ -181,7 +181,7 @@ categoryButtons.forEach(button=>button.addEventListener("click",()=>{
 }));
 newsSearch.addEventListener("input",renderNews);
 fetch("/news.json").then(response=>{if(!response.ok)throw new Error("news.json");return response.json();}).then(records=>{
- newsItems=records.filter(item=>item.published===true).sort((a,b)=>editorialRank(b)-editorialRank(a)||new Date(b.publishedAt||0)-new Date(a.publishedAt||0)).map(item=>({
+ newsItems=records.filter(item=>item.published===true).sort((a,b)=>(a.id==="draft-20261206-minimax-m4"?1:0)-(b.id==="draft-20261206-minimax-m4"?1:0)||editorialRank(b)-editorialRank(a)||new Date(b.publishedAt||0)-new Date(a.publishedAt||0)).map(item=>({
   title:item.title||"خبر تقني",image:item.imageUrl||"",category:editorialCategory(item),publishedAt:item.publishedAt||"",
   url:"news-article.html?id="+encodeURIComponent(item.id)
  }));
