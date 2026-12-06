@@ -159,7 +159,7 @@ function createNewsCard(item,featured=false){
   const time=document.createElement("time");time.className="news-time";time.textContent=formatTime(item.publishedAt);time.dateTime=item.publishedAt||"";
   meta.append(tag,time);
   const title=document.createElement("h2");title.className="news-item-title";title.textContent=item.title;
-  copy.append(meta,title);link.append(copy);
+  copy.append(title,meta);link.append(copy);
  }
  return link;
 }
