@@ -178,13 +178,13 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")toggleDrawer(false);
 
 function normalizeSearchText(value){
  return String(value??"").toLocaleLowerCase("ar").normalize("NFKD")
-  .replace(/[\\u064B-\\u065F\\u0670\\u0640]/g,"")
+  .replace(/[\u064B-\u065F\u0670\u0640]/g,"")
   .replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي")
-  .replace(/[\\u200f\\u200e]/g,"")
-  .replace(/[^\\p{L}\\p{N}]+/gu," ").trim();
+  .replace(/[\u200f\u200e]/g,"")
+  .replace(/[^\p{L}\p{N}]+/gu," ").trim();
 }
 function matchesSearch(query,values){
- const terms=normalizeSearchText(query).split(/\\s+/).filter(Boolean);
+ const terms=normalizeSearchText(query).split(/\s+/).filter(Boolean);
  if(!terms.length)return true;
  const haystack=normalizeSearchText(values.filter(v=>v!==null&&v!==undefined).join(" "));
  return terms.every(term=>haystack.includes(term));
