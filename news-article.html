@@ -107,6 +107,16 @@ box-shadow:0 8px 24px #0005,inset 0 1px 0 #ffffff08!important;
 <main class="wrap"><a class="back" href="news.html">← العودة إلى الأخبار</a><article class="story" id="story"><p>جارٍ تحميل الخبر…</p></article></main>
 <footer><div class="wrap">تكنولوجيا — نوضح مصدر الخبر وتاريخ نشره.</div></footer>
 <script>
+function automaticTechImage(item){
+ const text=[item.title,item.summary,item.category].join(" ").toLocaleLowerCase("ar");
+ const choices=[
+  [/ai|artificial intelligence|model|gpt|gemini|claude|robot|ذكاء اصطناعي|نموذج|روبوت/,"https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85"],
+  [/chip|gpu|processor|device|hardware|computer|phone|رقائق|معالج|أجهزة|حاسوب|هاتف/,"https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85"],
+  [/space|satellite|science|quantum|research|فضاء|علوم|بحث|كمّي/,"https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85"],
+  [/security|cyber|network|internet|data|cloud|أمن|سيبراني|شبكة|إنترنت|بيانات|سحابة/,"https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85"]
+ ];
+ return (choices.find(([pattern])=>pattern.test(text))||choices[0])[1];
+}
 (async()=>{
  const box=document.getElementById('story');
  const id=new URLSearchParams(location.search).get('id');
@@ -126,7 +136,7 @@ box-shadow:0 8px 24px #0005,inset 0 1px 0 #ffffff08!important;
   const date=document.createElement('div');date.className='meta article-date';
   const d=new Date(n.publishedAt);date.textContent=Number.isNaN(d.getTime())?'تاريخ غير متاح':new Intl.DateTimeFormat('ar',{dateStyle:'full',timeZone:'UTC'}).format(d);
   const summary=document.createElement('p');summary.className='summary';summary.textContent=n.summary||'';
-  let figure=null;if(n.imageUrl&&/^https:\/\//.test(n.imageUrl)){figure=document.createElement('figure');figure.className='hero-figure';const img=document.createElement('img');img.className='hero-image';img.src=n.imageUrl;img.alt=n.imageAlt||n.title||'صورة الخبر';img.loading='eager';img.decoding='async';img.onerror=()=>{img.onerror=null;const techFallbacks=['https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85'];img.src=techFallbacks[Math.floor(Math.random()*techFallbacks.length)];};figure.append(img);if(n.imageCredit){const caption=document.createElement('figcaption');caption.className='hero-caption';caption.textContent='الصورة: '+n.imageCredit;figure.append(caption);}}
+  let figure=document.createElement('figure');figure.className='hero-figure';const img=document.createElement('img');img.className='hero-image';img.src=n.imageUrl&&/^https:\/\//.test(n.imageUrl)?n.imageUrl:automaticTechImage(n);img.alt=n.imageAlt||n.title||'صورة تقنية للخبر';img.loading='eager';img.decoding='async';img.onerror=()=>{img.onerror=null;img.src=automaticTechImage(n);};figure.append(img);if(n.imageCredit){const caption=document.createElement('figcaption');caption.className='hero-caption';caption.textContent='الصورة: '+n.imageCredit;figure.append(caption);}
   const summaryText=String(n.summary||'').trim();
   let contentText=typeof n.content==='string'?n.content.trim():'';
   const normalizeForCompare=value=>String(value||'').replace(/[\u064B-\u065F\u0670ـ]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').replace(/\s+/g,' ').trim();
