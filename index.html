@@ -330,10 +330,9 @@ function renderNews(){
   const published=Date.parse(item.publishedAt||"");
   return Number.isFinite(published)&&published<=now&&now-published<24*60*60*1000;
  });
- const leadPool=freshNews.length?freshNews:filteredNews;
- const featuredItem=leadPool.length
-  ?[...leadPool].sort((a,b)=>editorialRank(b)-editorialRank(a)||(Date.parse(b.publishedAt||"")||0)-(Date.parse(a.publishedAt||"")||0))[0]
-  :filtered[0];
+ const featuredItem=freshNews.length
+  ?[...freshNews].sort((a,b)=>editorialRank(b)-editorialRank(a)||(Date.parse(b.publishedAt||"")||0)-(Date.parse(a.publishedAt||"")||0))[0]
+  :[...filteredNews].sort((a,b)=>(Date.parse(b.publishedAt||"")||0)-(Date.parse(a.publishedAt||"")||0))[0]||filtered[0];
  const remaining=filtered.filter(item=>item!==featuredItem);
  let previousImage="";
  const imageFor=item=>{
