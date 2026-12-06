@@ -132,14 +132,12 @@ box-shadow:0 8px 24px #0005,inset 0 1px 0 #ffffff08!important;
 <body>
 <header><div class="wrap head"><a class="brand" href="index.html">تكنولوجيا</a><a class="back" href="index.html">العودة إلى الرئيسية ←</a></div></header>
 <main class="wrap">
-<p id="result-count" class="meta" aria-live="polite">تظهر الأخبار المطابقة أثناء الكتابة أو تغيير القسم.</p>
 <section class="list" id="news" aria-live="polite"><p class="empty">جارٍ تحميل الأخبار…</p></section>
 </main>
 <footer><div class="wrap">تكنولوجيا — نذكر المصدر والتاريخ مع كل خبر منشور.</div></footer>
 <script>
 let allNews=[];
 const box=document.getElementById('news');
-const resultCount=document.getElementById('result-count');
 function editorialCategory(item){
  const text=[item.title,item.summary,item.content,item.sourceName].join(" ").toLocaleLowerCase("ar");
  if(/\b(video|image|creator|content|youtube|tiktok|media|creative)\b|فيديو|صورة|صناعة المحتوى|المبدع|الإعلام/.test(text))return "الإعلام وصناعة المحتوى";
@@ -168,7 +166,6 @@ function matchesSearch(query,values){const terms=normalizeSearchText(query).spli
 function render(){
  const items=allNews.filter(n=>n.published===true);
  box.replaceChildren();
- resultCount.textContent=items.length===1?'خبر واحد مطابق':items.length+' أخبار مطابقة';
  if(!items.length){const p=document.createElement('p');p.className='empty';p.textContent=allNews.length?'لا توجد أخبار تطابق بحثك.':'لا توجد أخبار موثقة منشورة بعد. نضيف الخبر هنا بعد التحقق من مصدره وتاريخ نشره.';box.append(p);return;}
  items.sort((a,b)=>editorialRank(b)-editorialRank(a)||new Date(b.publishedAt)-new Date(a.publishedAt));
  for(const n of items){const card=document.createElement('article');card.className='item';
