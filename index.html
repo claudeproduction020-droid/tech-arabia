@@ -80,6 +80,11 @@ body.drawer-open .drawer{transform:translateX(0)}
 .empty-state{padding:20px 14px;text-align:center;color:var(--muted);font-size:14px}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #a5a0ff;outline-offset:3px}
 @media(min-width:700px){.featured{height:360px}.featured-title{font-size:22px}.news-list{max-width:900px;margin-inline:auto}.news-item-image{width:140px;min-width:140px;height:94px}.news-item-title{font-size:16px}}
+.crawlable-news{margin:18px 12px 30px;padding:16px;border:1px solid #26364e;border-right:3px solid #398bff;border-radius:12px;background:#111c2d;color:#e7edf7}
+.crawlable-news h2{margin:0 0 10px;font-size:17px}
+.crawlable-news ul{margin:0;padding:0 20px 12px 0;display:grid;gap:8px}
+.crawlable-news a{color:#8dbdff;text-decoration:underline;text-underline-offset:3px;font-size:14px;line-height:1.7}
+@media(min-width:700px){.crawlable-news{max-width:900px;margin:18px auto 30px}}
 </style>
 </head>
 <body>
@@ -111,6 +116,22 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #a5a0
 </aside>
 <section class="featured" id="featured-news" aria-label="أبرز خبر"></section>
 <main class="news-list" id="news-list" aria-label="بقية الأخبار"></main>
+<section class="crawlable-news" aria-label="روابط مباشرة لأحدث الأخبار">
+ <h2>أحدث الأخبار</h2>
+ <ul>
+  <li><a href="/news-article.html?id=draft-4f74d0be62886077">OpenAI وAnthropic تكشفان عن نقاط ضعف في بعض تقنيات تشفير الإنترنت</a></li>
+  <li><a href="/news-article.html?id=draft-5b5935909a686805">يوتيوب تستبعد المقاطع المصنوعة بالذكاء الاصطناعي كلياً من عائدات الاشتراكات</a></li>
+  <li><a href="/news-article.html?id=draft-d713d88d2fef15b8">جنسن هوانغ يتكرر نفيه للذاكرة والمعرفة في شهادة كونغرس مغلقة</a></li>
+  <li><a href="/news-article.html?id=draft-75e5dd0c4a7c72c1">Google تتيح تحديث تعليمات وأدوات Gemini API أثناء المحادثة</a></li>
+  <li><a href="/news-article.html?id=draft-39c310c23ba3fb01">إنفيديا توجه انتقادات لإدارتها العليا في إفصاح جديد لهيئة الأوراق المالية والبورصات</a></li>
+  <li><a href="/news-article.html?id=draft-20261205-ibm-cofrnets">IBM تفتح مصدر CoFrNets لتجربة بنية جديدة للشبكات العصبية</a></li>
+  <li><a href="/news-article.html?id=draft-20261205-aws-agent-identity">AWS تمنح وكلاء الذكاء الاصطناعي هويات رقمية مستقلة لتقييد صلاحياتهم</a></li>
+  <li><a href="/news-article.html?id=draft-20261205-crowdstrike-openshell">CrowdStrike تضيف زر إيقاف للوكلاء الذكيين داخل بيئة OpenShell</a></li>
+  <li><a href="/news-article.html?id=draft-20261205-medgemma2">Google Research تطلق MedGemma 2 لدعم تطبيقات الذكاء الاصطناعي الطبي</a></li>
+  <li><a href="/news-article.html?id=draft-20261205-europe-ai-server">SiPearl وAxelera AI تكشفان خادمًا أوروبيًا مخصصًا للذكاء الاصطناعي</a></li>
+ </ul>
+ <a href="/news.html">عرض جميع الأخبار التقنية</a>
+</section>
 <script>
 const newsSearch=document.getElementById("news-search");
 const featuredContainer=document.getElementById("featured-news");
