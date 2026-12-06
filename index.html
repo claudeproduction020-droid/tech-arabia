@@ -46,6 +46,21 @@ body.drawer-open .drawer{transform:translateX(0)}
 .featured-title{margin:0;color:#fff;font-size:18px;font-weight:500;line-height:1.6}
 .news-list{width:100%;margin:0;padding:10px 12px 24px;display:flex;flex-direction:column;gap:10px}
 .news-item{min-height:104px;display:flex;align-items:stretch;gap:12px;padding:9px;border:1px solid #24334a;border-radius:12px;background:#111c2d;color:inherit;text-decoration:none;overflow:hidden}
+/* Category-specific frames keep each story visually tied to its section */
+.news-item,.featured-link{border:1px solid var(--category-accent,#398bff);border-right:4px solid var(--category-accent,#398bff);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--category-accent,#398bff) 13%,transparent)}
+.news-item{transition:border-color .18s,box-shadow .18s}
+.news-item:hover,.featured-link:hover{border-color:#65a9ff;box-shadow:inset 0 0 0 1px #65a9ff55,0 0 14px #398bff22}
+.category-ai{--category-accent:#2dd4bf}
+.category-devices{--category-accent:#f2b65d}
+.category-media{--category-accent:#ec72b7}
+.category-economy{--category-accent:#9b7bff}
+.category-education{--category-accent:#60a5fa}
+.category-security{--category-accent:#398bff}
+.category-health{--category-accent:#34d399}
+.category-law{--category-accent:#f59e0b}
+.category-default{--category-accent:#7895b8}
+.news-item .news-tag,.featured-copy .news-tag{background:color-mix(in srgb,var(--category-accent,#398bff) 24%,#101a2b);color:#fff;border:1px solid color-mix(in srgb,var(--category-accent,#398bff) 65%,transparent)}
+
 .news-item-image{width:112px;min-width:112px;height:86px;align-self:center;object-fit:cover;border-radius:8px;background:#17263b}
 .news-item-copy{min-width:0;display:flex;flex:1;flex-direction:column;justify-content:center;align-items:flex-start;gap:4px}
 .news-item-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:nowrap;width:100%;margin-top:auto;padding-top:6px;border-top:1px solid #26364e;direction:rtl}
@@ -135,9 +150,23 @@ function formatTime(date){
  const d=new Date(date);if(Number.isNaN(d.getTime()))return "";
  return new Intl.DateTimeFormat("ar",{dateStyle:"medium"}).format(d);
 }
+function categoryFrameClass(item){
+ const category=editorialCategory(item);
+ const classes={
+  "الذكاء الاصطناعي":"category-ai",
+  "الأجهزة والصناعات التقنية":"category-devices",
+  "الإعلام وصناعة المحتوى":"category-media",
+  "الاقتصاد والاستثمار التقني":"category-economy",
+  "التعليم والبحث العلمي":"category-education",
+  "الأمن السيبراني":"category-security",
+  "الطب والصحة التقنية":"category-health",
+  "القانون والتنظيم التقني":"category-law"
+ };
+ return classes[category]||"category-default";
+}
 function createNewsCard(item,featured=false){
  const link=document.createElement("a");
- link.className=featured?"featured-link":"news-item";
+ link.className=(featured?"featured-link":"news-item")+" "+categoryFrameClass(item);
  link.href=item.url;
  const image=document.createElement("img");
  image.className=featured?"featured-image":"news-item-image";
