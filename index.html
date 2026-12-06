@@ -101,7 +101,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #a5a0
  <div class="drawer-head"><h2 class="drawer-title">الأقسام والبحث</h2><button class="drawer-close" id="menu-close" type="button" aria-label="إغلاق القائمة">×</button></div>
  <label class="search-field" aria-label="البحث في الأخبار والمقالات التقنية">
   <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
-  <input id="news-search" type="search" placeholder="ابحث في الأخبار والمقالات التقنية..." autocomplete="off">
+  <input id="news-search" type="search" placeholder="ابحث في الأخبار والأدلة التقنية..." autocomplete="off">
  </label>
  <nav class="category-list" aria-label="أقسام الأخبار">
   <button class="category-button category-default active" data-category="" type="button">كل الأخبار</button>
@@ -141,7 +141,7 @@ const menuOpen=document.getElementById("menu-open");
 const menuClose=document.getElementById("menu-close");
 const backdrop=document.getElementById("drawer-backdrop");
 const categoryButtons=[...document.querySelectorAll(".category-button")];
-let newsItems=[],selectedCategory="";
+let newsItems=[],articleItems=[],selectedCategory="";
 
 function editorialCategory(item){
  const text=[item.title,item.summary,item.content,item.sourceName].join(" ").toLocaleLowerCase("ar");
@@ -176,6 +176,19 @@ menuClose.addEventListener("click",()=>toggleDrawer(false));
 backdrop.addEventListener("click",()=>toggleDrawer(false));
 document.addEventListener("keydown",e=>{if(e.key==="Escape")toggleDrawer(false);});
 
+function normalizeSearchText(value){
+ return String(value??"").toLocaleLowerCase("ar").normalize("NFKD")
+  .replace(/[\\u064B-\\u065F\\u0670\\u0640]/g,"")
+  .replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي")
+  .replace(/[\\u200f\\u200e]/g,"")
+  .replace(/[^\\p{L}\\p{N}]+/gu," ").trim();
+}
+function matchesSearch(query,values){
+ const terms=normalizeSearchText(query).split(/\\s+/).filter(Boolean);
+ if(!terms.length)return true;
+ const haystack=normalizeSearchText(values.filter(v=>v!==null&&v!==undefined).join(" "));
+ return terms.every(term=>haystack.includes(term));
+}
 function formatTime(date){
  if(!date)return "";
  const d=new Date(date);if(Number.isNaN(d.getTime()))return "";
@@ -242,7 +255,7 @@ function createNewsCard(item,featured=false){
   const copy=document.createElement("div");copy.className="news-item-copy";
   const meta=document.createElement("div");meta.className="news-item-meta";
   const tag=document.createElement("span");tag.className="news-tag";tag.textContent=editorialCategory(item);
-  const time=document.createElement("time");time.className="news-time";time.textContent=formatTime(item.publishedAt);time.dateTime=item.publishedAt||"";
+  const time=document.createElement("time");time.className="news-time";time.textContent=item.kind==="article"?"دليل":formatTime(item.publishedAt);time.dateTime=item.publishedAt||"";
   meta.append(tag,time);
   const title=document.createElement("h2");title.className="news-item-title";title.textContent=item.title;
   copy.append(title,meta);link.append(copy);
@@ -250,8 +263,10 @@ function createNewsCard(item,featured=false){
  return link;
 }
 function renderNews(){
- const query=newsSearch.value.trim().toLocaleLowerCase("ar");
- const filtered=newsItems.filter(item=>(!query||String(item.title||"").toLocaleLowerCase("ar").includes(query))&&(!selectedCategory||editorialCategory(item)===selectedCategory));
+ const query=normalizeSearchText(newsSearch.value);
+ const filteredNews=newsItems.filter(item=>matchesSearch(query,[item.title,item.summary,item.content,item.sourceName,item.category])&&(!selectedCategory||editorialCategory(item)===selectedCategory));
+ const filteredArticles=query?articleItems.filter(item=>matchesSearch(query,[item.title,item.excerpt,item.content,item.category])&&(!selectedCategory||editorialCategory(item)===selectedCategory)):[];
+ const filtered=[...filteredNews,...filteredArticles];
  featuredContainer.replaceChildren();newsList.replaceChildren();
  if(!filtered.length){
   const empty=document.createElement("div");empty.className="empty-state";empty.textContent="لا توجد أخبار تطابق اختيارك.";
@@ -268,10 +283,13 @@ categoryButtons.forEach(button=>button.addEventListener("click",()=>{
 newsSearch.addEventListener("input",renderNews);
 fetch("/news.json").then(response=>{if(!response.ok)throw new Error("news.json");return response.json();}).then(records=>{
  newsItems=records.filter(item=>item.published===true).sort((a,b)=>(b.id==="draft-4f74d0be62886077"?1:0)-(a.id==="draft-4f74d0be62886077"?1:0)||(a.id==="draft-20261206-minimax-m4"?1:0)-(b.id==="draft-20261206-minimax-m4"?1:0)||editorialRank(b)-editorialRank(a)||new Date(b.publishedAt||0)-new Date(a.publishedAt||0)).map(item=>({
-  title:item.title||"خبر تقني",image:item.imageUrl||"",category:editorialCategory(item),publishedAt:item.publishedAt||"",
+  title:item.title||"خبر تقني",summary:item.summary||"",content:item.content||"",sourceName:item.sourceName||"",image:item.imageUrl||"",category:editorialCategory(item),publishedAt:item.publishedAt||"",
   url:"news-article.html?id="+encodeURIComponent(item.id)
  }));
- renderNews();
+ return fetch("/articles.json").then(response=>{if(!response.ok)throw new Error("articles.json");return response.json();}).then(records=>{
+  articleItems=(Array.isArray(records)?records:[]).map(item=>({...item,kind:"article",url:"article.html?id="+encodeURIComponent(item.id)}));
+  renderNews();
+ });
 }).catch(()=>{
  featuredContainer.replaceChildren();
  const empty=document.createElement("div");empty.className="empty-state";empty.textContent="تعذر تحميل الأخبار حالياً.";
