@@ -11,14 +11,14 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>الخبر | تكنولوجيا</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.9}.wrap{width:min(820px,92%);margin:auto}header{background:#fff;border-bottom:1px solid #e4eaf2;padding:18px 0}.brand{font-weight:900;font-size:25px;color:#101827;text-decoration:none}.brand span{color:#2563eb}main{padding:30px 0}.back{color:#2563eb;text-decoration:none;font-weight:700}.story{background:#fff;border:1px solid #e4eaf2;border-radius:18px;padding:clamp(20px,5vw,42px);margin-top:20px}.meta{color:#687386;font-size:13px}.category{color:#2563eb;font-weight:800}.story h1{font-size:clamp(27px,5vw,40px);line-height:1.4;margin:12px 0}.summary{font-size:19px;color:#536176;border-bottom:1px solid #e4eaf2;padding-bottom:20px}.hero-figure{margin:22px 0}.hero-image{display:block;width:100%;max-height:480px;object-fit:cover;border-radius:15px;background:linear-gradient(135deg,#202a36,#477daf)}.hero-caption{font-size:12px;color:#64748b;margin-top:7px}.content{font-size:18px;white-space:pre-line}.sourcebox{background:#eef4ff;border-radius:12px;padding:15px;margin-top:24px;font-size:14px}.sourcebox a{color:#1d4ed8;font-weight:800;overflow-wrap:anywhere}footer{padding:24px 0;background:#101827;color:#dbeafe;font-size:13px;margin-top:30px}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.9}.wrap{width:min(820px,92%);margin:auto}header{background:#fff;border-bottom:1px solid #e4eaf2;padding:18px 0}.brand{font-weight:900;font-size:25px;color:#101827;text-decoration:none}.brand span{color:#2563eb}main{padding:30px 0}.back{color:#2563eb;text-decoration:none;font-weight:700}.story{background:#fff;border:1px solid #e4eaf2;border-radius:18px;padding:clamp(20px,5vw,42px);margin-top:20px}.meta{color:#687386;font-size:13px}.category{color:#2563eb;font-weight:800}.story h1{direction:rtl;text-align:right;font-size:clamp(27px,5vw,40px);line-height:1.4;margin:12px 0}.summary{font-size:19px;color:#536176;border-bottom:1px solid #e4eaf2;padding-bottom:20px}.hero-figure{margin:22px 0}.hero-image{display:block;width:100%;max-height:480px;object-fit:cover;border-radius:15px;background:linear-gradient(135deg,#202a36,#477daf)}.hero-caption{font-size:12px;color:#64748b;margin-top:7px}.content{font-size:18px;white-space:pre-line}.sourcebox{background:#eef4ff;border-radius:12px;padding:15px;margin-top:24px;font-size:14px}.sourcebox a{color:#1d4ed8;font-weight:800;overflow-wrap:anywhere}footer{padding:24px 0;background:#101827;color:#dbeafe;font-size:13px;margin-top:30px}
 
 /* Premium news story layout */
 .wrap{width:min(900px,94%)}main{padding:34px 0 56px}.back{display:inline-flex;padding:7px 12px;border-radius:9px;background:#eaf1ff}
 .story{box-shadow:0 12px 38px rgba(20,35,60,.055);border-radius:22px;padding:clamp(24px,6vw,58px);margin-top:18px}
 .category{display:inline-block;background:#eff5ff;padding:4px 11px;border-radius:999px}.story h1{letter-spacing:-.6px;max-width:24ch}
-.meta{display:block;margin:12px 0 22px}.article-date{font-size:13px;color:#a8b3c2!important;border-top:1px solid #2a3544;padding-top:12px;margin-top:18px}.summary{font-size:clamp(18px,2.5vw,21px);line-height:1.9;color:#40516b}
-.content{max-width:68ch;margin:26px auto 0;font-size:clamp(17px,2.2vw,19px);line-height:2.05;color:#25344a;overflow-wrap:anywhere}
+.meta{display:block;margin:12px 0 22px}.article-date{font-size:13px;color:#a8b3c2!important;border-top:1px solid #2a3544;padding-top:12px;margin-top:18px}.summary{direction:rtl;text-align:right;font-size:clamp(18px,2.5vw,21px);line-height:1.9;color:#40516b}
+.content{direction:rtl;text-align:right;max-width:68ch;margin:26px auto 0;font-size:clamp(17px,2.2vw,19px);line-height:2.05;color:#25344a;overflow-wrap:anywhere}
 .sourcebox{margin-top:34px;border-right:4px solid #2563eb;padding:18px 20px;line-height:1.8}
 .sourcebox a{display:inline-block;margin-top:8px;background:#dbeafe;padding:6px 12px;border-radius:8px}
 @media(max-width:650px){main{padding:24px 0}.story{border-radius:16px}.content{line-height:1.95}}
@@ -135,6 +135,23 @@ function automaticTechImage(item){
 }
 (async()=>{
  const box=document.getElementById('story');
+ function setEditorialText(element,value){
+ const text=String(value??"");
+ const pattern=/[A-Za-z][A-Za-z0-9._+#/-]*/g;
+ let last=0,match;
+ element.replaceChildren();
+ while((match=pattern.exec(text))){
+  if(match.index>last)element.append(document.createTextNode(text.slice(last,match.index)));
+  const isolate=document.createElement("bdi");
+  isolate.dir="ltr";
+  isolate.textContent=match[0];
+  element.append(isolate);
+  last=pattern.lastIndex;
+ }
+ if(last<text.length)element.append(document.createTextNode(text.slice(last)));
+ element.dir="rtl";
+ element.style.textAlign="right";
+}
  const id=new URLSearchParams(location.search).get('id');
  if(!id){box.textContent='لم يتم تحديد الخبر.';return;}
  try{
@@ -148,10 +165,10 @@ function automaticTechImage(item){
   const prop=(name,content)=>{let el=document.querySelector('meta[property=\"'+name+'\"]');if(!el){el=document.createElement('meta');el.setAttribute('property',name);document.head.append(el);}el.content=content;};
   const description=String(n.summary||n.title).replace(/\s+/g,' ').trim().slice(0,300);const shareImage=n.imageUrl&&/^https:\/\//.test(n.imageUrl)?n.imageUrl:'https://tech-arabia-3gd.pages.dev/assets/hero-ai.jpg';meta('description',description);meta('robots','index,follow,max-image-preview:large');meta('twitter:card','summary_large_image');meta('twitter:image',shareImage);meta('twitter:image:alt',n.imageAlt||n.title);meta('twitter:title',n.title+' | تكنولوجيا');meta('twitter:description',description);prop('og:type','article');prop('og:locale','ar_AR');prop('og:title',n.title+' | تكنولوجيا');prop('og:description',description);prop('og:url','https://tech-arabia-3gd.pages.dev/news-article.html?id='+encodeURIComponent(n.id));prop('og:image',shareImage);prop('og:image:alt',n.imageAlt||n.title);
   const category=document.createElement('div');category.className='category';category.textContent=n.category||'تقنية';
-  const title=document.createElement('h1');title.textContent=n.title;
+  const title=document.createElement('h1');setEditorialText(title,n.title);
   const date=document.createElement('div');date.className='meta article-date';
   const d=new Date(n.publishedAt);date.textContent=Number.isNaN(d.getTime())?'تاريخ غير متاح':new Intl.DateTimeFormat('ar',{dateStyle:'full',timeZone:'UTC'}).format(d);
-  const summary=document.createElement('p');summary.className='summary';summary.textContent=n.summary||'';
+  const summary=document.createElement('p');summary.className='summary';setEditorialText(summary,n.summary||'');
   let figure=document.createElement('figure');figure.className='hero-figure';const img=document.createElement('img');img.className='hero-image';img.src=n.imageUrl&&/^https:\/\//.test(n.imageUrl)?n.imageUrl:automaticTechImage(n);img.alt=n.imageAlt||n.title||'صورة تقنية للخبر';img.loading='eager';img.decoding='async';img.onerror=()=>{img.onerror=null;img.src=automaticTechImage(n);};figure.append(img);if(n.imageCredit){const caption=document.createElement('figcaption');caption.className='hero-caption';caption.textContent='الصورة: '+n.imageCredit;figure.append(caption);}
   const schemaImage=n.imageUrl&&/^https:\/\//.test(n.imageUrl)?n.imageUrl:'https://tech-arabia-3gd.pages.dev/assets/hero-ai.jpg';
   const articleSchema={'@context':'https://schema.org','@type':'NewsArticle','headline':n.title,'description':description,'image':[schemaImage],'datePublished':n.publishedAt||n.date||undefined,'dateModified':n.updatedAt||n.publishedAt||n.date||undefined,'inLanguage':'ar','articleSection':n.category||'تقنية','publisher':{'@type':'Organization','name':'تكنولوجيا','url':'https://tech-arabia-3gd.pages.dev/'},'author':{'@type':'Organization','name':'تكنولوجيا'},'mainEntityOfPage':{'@type':'WebPage','@id':'https://tech-arabia-3gd.pages.dev/news-article.html?id='+encodeURIComponent(n.id)}};
@@ -164,7 +181,7 @@ function automaticTechImage(item){
   if(summaryText&&contentParagraphs.length&&normalizeForCompare(contentParagraphs[0])===normalizeForCompare(summaryText))contentParagraphs.shift();
   contentText=contentParagraphs.join('\n\n').trim();
   const content=contentText?document.createElement('div'):null;
-  if(content){content.className='content';content.textContent=contentText;}
+  if(content){content.className='content';setEditorialText(content,contentText);}
   const source=document.createElement('div');source.className='sourcebox';const label=document.createElement('strong');label.textContent='المصدر الأصلي: '+(n.sourceName||'غير محدد');source.append(label);
   if(n.sourceUrl){source.append(document.createElement('br'));const link=document.createElement('a');link.href=n.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';link.textContent='فتح المصدر الأصلي';source.append(link);}
   box.replaceChildren(category,title);if(figure)box.append(figure);box.append(summary);
