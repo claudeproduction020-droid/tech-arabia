@@ -187,7 +187,7 @@ function render(){
  const p=document.createElement('p');p.textContent=n.summary||'';
  const source=document.createElement('div');source.className='source';source.textContent='المصدر: '+(n.sourceName||'غير محدد');
  const a=document.createElement('a');a.className='read';a.href='news-article.html?id='+encodeURIComponent(n.id);a.textContent='اقرأ الخبر ←';
- card.append(meta,h,p,source,a);box.append(card);
+ card.append(h,p,source,meta,a);box.append(card);
  }
 }
 fetch('news.json').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
