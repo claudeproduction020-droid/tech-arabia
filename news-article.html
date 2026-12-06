@@ -148,9 +148,9 @@ box-shadow:0 8px 24px #0005,inset 0 1px 0 #ffffff08!important;
   if(content){content.className='content';content.textContent=contentText;}
   const source=document.createElement('div');source.className='sourcebox';const label=document.createElement('strong');label.textContent='المصدر الأصلي: '+(n.sourceName||'غير محدد');source.append(label);
   if(n.sourceUrl){source.append(document.createElement('br'));const link=document.createElement('a');link.href=n.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';link.textContent='فتح المصدر الأصلي';source.append(link);}
-  box.replaceChildren(category,title);if(figure)box.append(figure);box.append(summary,date);
+  box.replaceChildren(category,title);if(figure)box.append(figure);box.append(summary);
   if(content)box.append(content);
-  box.append(source);
+  box.append(source,date);
  }catch(e){box.textContent='تعذر تحميل الخبر. يرجى المحاولة لاحقاً.';}
 })();
 
