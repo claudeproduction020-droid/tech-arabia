@@ -313,12 +313,28 @@ function renderNews(){
  const query=normalizeSearchText(newsSearch.value);
  const filteredNews=newsItems.filter(item=>matchesSearch(query,[item.title,item.summary,item.content,item.sourceName,item.category])&&(!selectedCategory||editorialCategory(item)===selectedCategory));
  const filteredArticles=query?articleItems.filter(item=>matchesSearch(query,[item.title,item.excerpt,item.content,item.category])&&(!selectedCategory||editorialCategory(item)===selectedCategory)):[];
- const filtered=[...filteredNews,...filteredArticles];
+ const filtered=[...filteredNews,...filteredArticles].sort((a,b)=>{
+  const dateA=Date.parse(a.publishedAt||"");
+  const dateB=Date.parse(b.publishedAt||"");
+  return (Number.isFinite(dateB)?dateB:0)-(Number.isFinite(dateA)?dateA:0);
+ });
  featuredContainer.replaceChildren();newsList.replaceChildren();
  if(!filtered.length){
   const empty=document.createElement("div");empty.className="empty-state";empty.textContent="لا توجد أخبار تطابق اختيارك.";
   newsList.append(empty);return;
  }
+ // The lead story must be published within the last 24 hours whenever such news exists.
+ // A higher editorial score can replace the current chronological leader immediately.
+ const now=Date.now();
+ const freshNews=filteredNews.filter(item=>{
+  const published=Date.parse(item.publishedAt||"");
+  return Number.isFinite(published)&&published<=now&&now-published<24*60*60*1000;
+ });
+ const leadPool=freshNews.length?freshNews:filteredNews;
+ const featuredItem=leadPool.length
+  ?[...leadPool].sort((a,b)=>editorialRank(b)-editorialRank(a)||(Date.parse(b.publishedAt||"")||0)-(Date.parse(a.publishedAt||"")||0))[0]
+  :filtered[0];
+ const remaining=filtered.filter(item=>item!==featuredItem);
  let previousImage="";
  const imageFor=item=>{
   const preferred=item.image||automaticTechImage(item,previousImage);
@@ -326,8 +342,8 @@ function renderNews(){
   previousImage=chosen;
   return chosen;
  };
- featuredContainer.append(createNewsCard(filtered[0],true,imageFor(filtered[0])));
- filtered.slice(1).forEach(item=>newsList.append(createNewsCard(item,false,imageFor(item))));
+ featuredContainer.append(createNewsCard(featuredItem,true,imageFor(featuredItem)));
+ remaining.forEach(item=>newsList.append(createNewsCard(item,false,imageFor(item))));
 }
 categoryButtons.forEach(button=>button.addEventListener("click",()=>{
  selectedCategory=button.dataset.category||"";
