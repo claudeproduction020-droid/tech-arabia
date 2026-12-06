@@ -61,6 +61,42 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-2d5f451276cd678e</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-ead0e370247757cf</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-37a15557d782a080</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-4f74d0be62886077</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-b1e95c059f8c69ce</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-3579eb256111758c</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-5b5935909a686805</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -68,12 +104,6 @@
   </url>
   <url>
     <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-d713d88d2fef15b8</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-4f74d0be62886077</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -223,6 +253,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-20261206-minimax-m4</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-20261204-sipearl-axelera-ai-server</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
@@ -321,12 +357,6 @@
   <url>
     <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=archive-sora-2024</loc>
     <lastmod>2024-02-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://tech-arabia-3gd.pages.dev/news-article.html?id=draft-20261206-minimax-m4</loc>
-    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
