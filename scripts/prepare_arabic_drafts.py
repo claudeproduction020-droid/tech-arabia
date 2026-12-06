@@ -85,7 +85,7 @@ def extract_article_data(url):
     try:
         with urllib.request.urlopen(req, timeout=18) as response:
             if "html" not in response.headers.get("Content-Type", "").lower():
-                return ""
+                return "", "", ""
             raw = response.read(1_500_000)
             charset = response.headers.get_content_charset() or "utf-8"
         html = raw.decode(charset, errors="replace")
