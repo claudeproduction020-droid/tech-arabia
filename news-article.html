@@ -134,8 +134,8 @@ box-shadow:0 8px 24px #0005,inset 0 1px 0 #ffffff08!important;
   const description=String(n.summary||n.title).replace(/\s+/g,' ').trim().slice(0,300);const shareImage=n.imageUrl&&/^https:\/\//.test(n.imageUrl)?n.imageUrl:'https://tech-arabia-3gd.pages.dev/assets/hero-ai.jpg';meta('description',description);meta('robots','index,follow,max-image-preview:large');meta('twitter:card','summary_large_image');meta('twitter:image',shareImage);meta('twitter:image:alt',n.imageAlt||n.title);meta('twitter:title',n.title+' | تكنولوجيا');meta('twitter:description',description);prop('og:type','article');prop('og:locale','ar_AR');prop('og:title',n.title+' | تكنولوجيا');prop('og:description',description);prop('og:url','https://tech-arabia-3gd.pages.dev/news-article.html?id='+encodeURIComponent(n.id));prop('og:image',shareImage);prop('og:image:alt',n.imageAlt||n.title);
   const category=document.createElement('div');category.className='category';category.textContent=n.category||'تقنية';
   const title=document.createElement('h1');title.textContent=n.title;
-  const time=document.createElement('time');time.className='meta article-date';time.dateTime=n.publishedAt;
-  const d=new Date(n.publishedAt);time.textContent=Number.isNaN(d.getTime())?'تاريخ غير متاح':new Intl.DateTimeFormat('ar',{dateStyle:'full',timeZone:'UTC'}).format(d);
+  const date=document.createElement('div');date.className='meta article-date';
+  const d=new Date(n.publishedAt);date.textContent=Number.isNaN(d.getTime())?'تاريخ غير متاح':new Intl.DateTimeFormat('ar',{dateStyle:'full',timeZone:'UTC'}).format(d);
   const summary=document.createElement('p');summary.className='summary';summary.textContent=n.summary||'';
   let figure=null;if(n.imageUrl&&/^https:\/\//.test(n.imageUrl)){figure=document.createElement('figure');figure.className='hero-figure';const img=document.createElement('img');img.className='hero-image';img.src=n.imageUrl;img.alt=n.imageAlt||n.title||'صورة الخبر';img.loading='eager';img.decoding='async';img.onerror=()=>{img.onerror=null;const techFallbacks=['https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85'];img.src=techFallbacks[Math.floor(Math.random()*techFallbacks.length)];};figure.append(img);if(n.imageCredit){const caption=document.createElement('figcaption');caption.className='hero-caption';caption.textContent='الصورة: '+n.imageCredit;figure.append(caption);}}
   const summaryText=String(n.summary||'').trim();
@@ -148,7 +148,7 @@ box-shadow:0 8px 24px #0005,inset 0 1px 0 #ffffff08!important;
   if(content){content.className='content';content.textContent=contentText;}
   const source=document.createElement('div');source.className='sourcebox';const label=document.createElement('strong');label.textContent='المصدر الأصلي: '+(n.sourceName||'غير محدد');source.append(label);
   if(n.sourceUrl){source.append(document.createElement('br'));const link=document.createElement('a');link.href=n.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';link.textContent='فتح المصدر الأصلي';source.append(link);}
-  box.replaceChildren(category,title);if(figure)box.append(figure);box.append(summary);
+  box.replaceChildren(category,title);if(figure)box.append(figure);box.append(summary,date);
   if(content)box.append(content);
   box.append(source);
  }catch(e){box.textContent='تعذر تحميل الخبر. يرجى المحاولة لاحقاً.';}
