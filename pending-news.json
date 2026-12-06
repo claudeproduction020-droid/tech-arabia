@@ -361,28 +361,6 @@
     "updatedAt": "2026-12-05T02:12:29.239Z"
   },
   {
-    "id": "draft-bf8ca1f193d0a6c2",
-    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-    "category": "أجهزة وتقنيات",
-    "publishedAt": "2026-12-03T23:53:06Z",
-    "sourceName": "NVIDIA",
-    "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-    "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
-    "content": "قال جيلاد شاينر، نائب الرئيس الأول للشبكات في شركة إنفيديا، خلال جلسة في مؤتمر GTC بواشنطن، إنه يرى مكونات مصنع الذكاء الفائق كحدة حوسبة واحدة وحاسوب واحد. وأوضح أن الشبكة هي النسيج الرابط الذي يحول مجموعة الخوادم إلى حاسوب فائق، مشيراً إلى أن إنفيديا طورت خمس شبكات لأداء أدوار محددة تشمل التوسيع وزيادة النطاق والربط بين مراكز بيانات متباعدة، بالإضافة إلى توفير طبقة تخزين جديدة وتأمين حركة المرور.\n\nتطرق شاينر إلى جانب التطور في طوبولوجيا الشبكات وتقليل استهلاك الطاقة عبر تقنية البصريات المدمجة معاً التي تضع المحرك البصري في نفس حزمة شريحة التبديل. وناقش مع فياشرا جروارك، نائب رئيس الحوسبة السحابية وشبكات الذكاء الاصطناعي في شركة لامبدا، تجربة تشغيل هذه التقنية في أحد مراكز البيانات التي تضم أكثر من عشرة آلاف وحدة معالجة رسومية من طراز إنفيديا بلاكويل ألترا.\n\nأظهرت النتائج مقارنة بين التقنيات القابلة للوصول والمدمجة، حيث انخفض زمن الاستجابة بنسبة عشرة بالمئة، وانخفضت حرارة الوحدات البصرية بمقدار خمس عشرة درجة مئوية مقارنة بالوحدات القابلة للوصل، بينما استقرت معدلات الإنتاجية والأخطاء. وأكد جروارك أن هذه التحسينات توفر مكاسب حقيقية في الموثوقية وتساعد في التغلب على عائقي الطاقة والموثوقية.",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-04T00:46:39.708188Z",
-    "aiAttempts": 1,
-    "arabicTitle": "مسؤول في إنفيديا يرى شبكات الخوادم كحاسوب واحد",
-    "arabicSummary": "أشار جيلاد شاينر من شركة إنفيديا في جلسة بفعالية GTC واشنطن إلى أن مكونات مصانع الذكاء الخارق تشكل معاً وحدة حوسبة واحدة. وذكر أن الشبكات تربط رفوف الخوادم لتعمل كحاسوب متكامل.",
-    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
-    "aiStatus": "needs_editor_review",
-    "aiModel": "gemini-3.5-flash-lite",
-    "sourceFetchAttempts": 1,
-    "editorialFlags": [],
-    "reviewFlaggedAt": "2026-12-05T19:58:59.810414Z"
-  },
-  {
     "id": "draft-3a9595ec72d2a84a",
     "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
     "category": "أجهزة وتقنيات",
@@ -709,30 +687,6 @@
     "sourceFetchAttempts": 1,
     "editorialFlags": [],
     "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
-  },
-  {
-    "id": "draft-3a538bff38163b68",
-    "title": "3 Gemini holiday trends — and prompts to try",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-03T14:00:00Z",
-    "sourceName": "Google AI",
-    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-    "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
-    "content": "أظهرت بيانات مجمعة ومجهولة الهوية لتطبيق جيميني في الولايات المتحدة الأمريكية خلال الفترة من 31 أكتوبر إلى 29 نوفمبر 2026، اعتماد المستخدمين على التطبيق لإدارة مهام العطلات بطرق مختلفة. وشملت أبرز الموضوعات استخدام التطبيق للمساعدة في تسوق الهدايا، وتخطيط الرحلات، والبحث عن بدائل سريعة للمكونات أثناء الطهي لتوفير الوقت وتقليل التوتر.\n\nفيما يخص تسوق الهدايا، أظهرت البيانات أن الاستفسارات المتعلقة بالأمهات والشخصيات التي تمثلهن تفوق تلك الخاصة بالآباط والشخصيات التي تمثلهم بنسبة تقارب ثلاثة إلى اثنين. وتركزت ميزانيات الهدايا لتشمل 50 دولاراً للأمهات والآباء والأقارب والأطفال والمراهقين، و20 دولاراً للمعلمين والجيران ومقدمي الخدمات، إلى جانب تبادلات الهدايا الجماعية مثل سكرت سانتا.\n\nبالنسبة للسفر، اعتمد المسافرون على التطبيق لتخطيط خطوط السير وإيجاد محطات الطرق وتنظيم الرحلات الموسمية، والتي شملت المغامرات الدولية، والرحلات البحرية، والمنتجعات الشاطئية الشاملة، ورحلات الطرق.\n\nأما في جانب الطهي، فقد ركزت بيانات بدائل المكونات على أسبوع عيد الشكر من 22 إلى 27 نوفمبر 2026، حيث ارتفعت أسئلة البدائل في يوم عيد الشكر لتصل إلى نحو أربعة أضعاف مستواها اليومي المعتاد، وبلغت ذروتها بين الساعة 11 صباحاً وظهر بالتوقيت الشرقي. وشملت الأطباق التي أثارت أكبر قدر من الأسئلة الديك الرومي، والمخبوزات، والفطائر، والأطباق الجانبية، والمرق، والأعشاب والتوابل.",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z",
-    "aiAttempts": 1,
-    "arabicTitle": "اتجاهات عطلات جيميني والأوامر المقترحة",
-    "arabicSummary": "نشرت جوجل آي إيه معلومات حول ثلاثة اتجاهات لعطلات جيميني مع أوامر مقترحة للتجربة. يتضمن المحتوى إشارات إلى هدايا العطلات، تصوير المكونات، ومناظر المدن من الطائرات.",
-    "editorialNote": "",
-    "aiStatus": "needs_editor_review",
-    "aiModel": "gemini-3.5-flash-lite",
-    "sourceFetchAttempts": 1,
-    "editorialFlags": [
-      "بيانات RSS قد تكون ترويجية أو وصف صورة"
-    ],
-    "reviewFlaggedAt": "2026-12-05T19:51:38.422239Z"
   },
   {
     "id": "draft-20261205-medgemma2",
