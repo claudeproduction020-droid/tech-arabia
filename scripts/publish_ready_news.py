@@ -22,6 +22,28 @@ TECH = re.compile(
 # Free editorial illustration library (Unsplash). These are illustrative images,
 # not photographs of the specific event described by an article.
 IMAGE_LIBRARY = [
+    # Match specific subject areas before company names so an OpenAI security
+    # story receives a cybersecurity illustration rather than a generic AI image.
+    {
+        "keys": ("cybersecurity", "cyber security", "encryption", "privacy", "security", "تشفير", "أمن سيبراني", "حماية البيانات"),
+        "url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85",
+        "label": "الأمن السيبراني وحماية البيانات"
+    },
+    {
+        "keys": ("robot", "robotics", "روبوت", "روبوتات"),
+        "url": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1200&q=85",
+        "label": "الروبوتات والتقنيات المتقدمة"
+    },
+    {
+        "keys": ("gpu", "graphics card", "semiconductor", "chip", "processor", "معالج", "رقائق"),
+        "url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85",
+        "label": "الشرائح الإلكترونية ومعالجات الحاسوب"
+    },
+    {
+        "keys": ("amazon", "aws", "cloud", "cloudflare", "سحابة", "حوسبة سحابية"),
+        "url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85",
+        "label": "الحوسبة السحابية ومراكز البيانات"
+    },
     {
         "keys": ("openai", "chatgpt", "gpt-", "gpt ", "sora", "dall-e", "codex"),
         "url": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85",
@@ -38,9 +60,9 @@ IMAGE_LIBRARY = [
         "label": "البرمجيات والحوسبة"
     },
     {
-        "keys": ("nvidia", "gpu", "graphics card", "semiconductor", "chip", "processor", "معالج", "رقائق"),
+        "keys": ("nvidia",),
         "url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85",
-        "label": "الشرائح الإلكترونية ومعالجات الحاسوب"
+        "label": "تقنيات NVIDIA والشرائح الإلكترونية"
     },
     {
         "keys": ("apple", "iphone", "ipad", "macbook", "samsung", "galaxy", "smartphone", "هاتف"),
@@ -51,21 +73,6 @@ IMAGE_LIBRARY = [
         "keys": ("meta", "instagram", "facebook", "whatsapp", "social media", "شبكات اجتماعية"),
         "url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=85",
         "label": "المنصات والخدمات الرقمية"
-    },
-    {
-        "keys": ("amazon", "aws", "cloud", "cloudflare", "سحابة", "حوسبة سحابية"),
-        "url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85",
-        "label": "الحوسبة السحابية ومراكز البيانات"
-    },
-    {
-        "keys": ("cybersecurity", "cyber security", "encryption", "privacy", "security", "تشفير", "أمن سيبراني", "حماية البيانات"),
-        "url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85",
-        "label": "الأمن السيبراني وحماية البيانات"
-    },
-    {
-        "keys": ("robot", "robotics", "روبوت", "روبوتات"),
-        "url": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1200&q=85",
-        "label": "الروبوتات والتقنيات المتقدمة"
     },
 ]
 DEFAULT_IMAGE = {
@@ -94,7 +101,8 @@ def ensure_illustrative_image(item):
 
     if not existing_url.startswith("https://"):
         item["imageUrl"] = selected["url"]
-    if not existing_alt:
+        item["imageAlt"] = "صورة توضيحية عن " + selected["label"] + "، وليست صورة للحدث نفسه"
+    elif not existing_alt:
         item["imageAlt"] = "صورة توضيحية عن " + selected["label"] + "، وليست صورة للحدث نفسه"
     if not str(item.get("imageCredit") or "").strip():
         item["imageCredit"] = "Unsplash — صورة توضيحية"
