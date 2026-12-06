@@ -1495,7 +1495,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:48.050475Z"
+    "collectedAt": "2026-12-03T20:28:48.050475Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-c82f17a5d60ec650",
@@ -1505,10 +1508,18 @@
     "sourceName": "NVIDIA",
     "sourceUrl": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
     "summary": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has […]",
-    "content": "",
+    "content": "أظهرت أبحاث شركة إنفيديا أن نهجاً جديداً من نوعه لتصحيح الأخطاء الكمومية باستخدام أنظمة Groq 3 LPX يحقق دقة أعلى تصل إلى خمسة أضعاف وأداءً أسرع بنحو أربعة عشر مضاعفاً عند تشغيل خوارزميات فك التشفير الحرجة اللازمة لبناء حواسيب فائقة الكمومية. وقد صُمم نظام LPX في الأصل للاستدلال، إلا أنه حقق انفراجة في فك التشفير للحوسبة الكمومية. يذكر أن إجراء فك التشفير الذي يجعل تصحيح الأخطاء الكمومية ممكناً بدقة عالية وبتأخير منخفض يمثل عقبة رئيسية للصناعة، حيث يُتوقع أن تحتاج الحواسيب الكمومية المقاومة للأخطاء إلى ما بين عشرات الآلاف إلى ملايين البتات الكمومية الفيزيائية المليئة بالتشويش.\n\nيساهم استخدام نظام Groq 3 LPX لفك التشفير في تقليل عدد البتات الكمومية الفيزيائية اللازمة لتشغيل التطبيقات الكمومية المؤثرة بنسبة تزيد عن 20%، مما يسرع التقدم نحو هدف الجسيمات الكمومية للحكومة الأمريكية المتمثل في بناء حواسيب كمومية ذات صلة علمية بحلول عام 2028. كما تتيح مرونة البرمجة للباحثين تبني التطورات السريعة في تصحيح الأخطاء الكمومية دون الحاجة لتخصيص إضافي للأجهزة، مما يقلل التكاليف ويزيد الإنتاجية. وبفضل سرعته، يتلاءم النظام تماماً مع الحوسبة الكمومية، ويستخدم بنية رفوف NVIDIA MGX لدمجه بسلاسة مع حلول الحوسبة المعجلة الأخرى.\n\nفي سياق متصل، أعلنت شركة Infleqtion أن مركز أبحاث الحوسبة المعجلة التابع لإنفيديا سيستضيف حاسوباً كمومياً ذرة متعادلة من إنفيديا، حيث سيتصل نظام Sqale بنظام GB200 NVL72 التابع للمركز عبر تقنية NVQLink ليستخدم الباحثون منصة CUDA-Q. ومن جهة أخرى، أعلنت IonQ سابقاً هذا العام عن إحضار نظام Superion 256 إلى مركز أبحاث الحوسبة المعجلة، بينما نشرت Atom Computing وشركات أخرى تطورات وابتكارات تقنية متنوعة ضمن فعاليات GTC D.C.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:48.050475Z"
+    "collectedAt": "2026-12-03T20:28:48.050475Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "إنفيديا تعزز الريادة الأمريكية في الحوسبة الكمومية بابتكار Groq 3 LPX",
+    "arabicSummary": "أظهرت أبحاث إنفيديا أن استخدام أنظمة Groq 3 LPX يحقق دقة أعلى بخمس مرات وأداء أسرع بنحو 14 مرة في تشغيل خوارزميات فك تشفير تصحيح الأخطاء الكمومية. يقلل هذا النظام من البتات الكمومية الفيزيائية اللازمة لتشغيل التطبيقات بأكثر من 20%.",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "editorialFlags": [],
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-06T03:44:32.881071Z"
   },
   {
     "id": "draft-1fe865b94b32dec3",
@@ -1518,10 +1529,18 @@
     "sourceName": "NVIDIA",
     "sourceUrl": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
     "summary": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]",
-    "content": "",
+    "content": "كشفت إنفيديا خلال فعاليات مؤتمر GTC في واشنطن العاصمة عن حزمة من القدرات الجديدة لأنظمة الذكاء الاصطناعي المحلية، والتي تتيح للشركات والمستخدمين تشغيل النماذج المفتوحة بشكل آمن واقتصادي على الأجهزة المحلية. وتتضمن التحديثات الجديدة أداة OpenShell التي تمكن الوكلاء من تشغيل وضع العزل الافتراضي \"سانِدبوكس\" تحت ضوابط أمنية صارمة، وهي متوفرة لتطبيقات مثل Portable Computer من بيرپلكسكس وArc من سيرفيس ناو.\n\nعلى صعيد الأجهزة، باتت تجمعات أنظمة DGX Spark تدعم الربط حتى ثمانية أنظمة باستخدام تطبيق NVIDIA Sync، مما يسمح بتشغيل نماذج ضخمة مثل Muse Spark Open محلياً دون الحاجة لخدمات السحابة. كما أعلنت إنفيديا عن توفير إصدارات تجريبية لدعم توزيعات لينكس، وتشمل أوبونتو ونظام التشغيل Omarchy المخصص للوكلاء على حواسيب RTX Spark المحمولة.\n\nوفيما يتعلق بالنماذج المفتوحة، قدمت الشركة عائلات نماذج جديدة تشمل Nemotron 4 Super وNemotron 3.5 Decision، إلى جانب دعم نماذج خارجية مثل Inkling 2 Mini من Thinking Machines وMuse Spark Open من ميتا. وتتيح هذه النماذج للوكلاء أداء مهام برمجية ومعرفية مع الحفاظ على خصوصية البيانات وأمان التشغيل على الأجهزة المحلية.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:58.118979Z"
+    "collectedAt": "2026-12-03T20:28:58.118979Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "أنظمة الذكاء الاصطناعي المحلية من إنفيديا تتيح وصولاً آمناً ونماذج مفتوحة المصدر",
+    "arabicSummary": "أعلنت إنفيديا عن قدرات جديدة لأنظمة الذكاء الاصطناعي المحلية تهدف إلى منح المستخدمين تحكماً أكبر بالنماذج والنقاط الأمنية. وتتضمن التحديثات الكشف عن أداة OpenShell للأمان، وتوسيع نطاق تجميع أنظمة DGX Spark، ودعم نظام لينكس على حواسيب RTX Spark.",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "editorialFlags": [],
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-06T03:44:32.881071Z"
   },
   {
     "id": "draft-4fa80021a48c6614",
@@ -1531,10 +1550,20 @@
     "sourceName": "Google AI",
     "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
     "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-    "content": "",
+    "content": "يشارك فارون موهان، قائد فريق جوجل أنتيجرافيتي، رؤيته حول كيفية استخدام المنصة وتنسيق فريق من النماذج الرائدة داخل مهمة واحدة، مستعرضاً مستقبل تطوير البرمجيات. يقدم موهان وفريقه ميزات جديدة في جوجل أنتيجرافيتي تشمل أوركستراتور و/سوارم وويموت إيجنتس، والتي تتيح للمستخدمين إدارة مهام برمجية معقدة ومتعددة الخطوات عبر مستودعات مختلفة من خلال تنسيق نماذج جيميني 4 للتخطيط والتنفيذ والاختبار.\n\nتتضمن المنصة نماذج جيميني 4 نيون وهايدروجين وكربون التي تعمل معاً عبر تطبيق سطح المكتب واختصارات واجهة سطر الأوامر وبيئات التطوير المتكاملة. يوضح موهان أن أدوات الذكاء الاصطناعي البرمجية قد تطورت من أدوات الإكمال التلقائي البسيطة إلى وكلاء مستقلين يتولون مهام أطول وأكثر تعقيداً عبر مستودعات كاملة، مما يتيح للمهندسين التفكير على مستوى المهمة بدلاً من التركيز على السطور الفردية.\n\nتتيح أداة أوركستراتور التبديل الديناميكي بين نماذج كربون وهايدروجين ضمن مهمة واحدة بناءً على تعقيد العمل، بينما تنسق أداة /سوارم فريقاً من الوكلاء المتوازيين في مساحات عمل معزولة لإنجاز المهام الكبيرة كعمليات الهجرة عبر ملفات متعددة. كما يؤكد موهان على أهمية تصميم البرمجيات والمستودعات بحيث تكون قابلة لاختبار ومراجعة عمل الوكلاء بكفاءة لضمان تقليل الأخطاء قبل المراجعة البشرية.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "كيف تعيد الوكلاء صياغة هندسة البرمجيات",
+    "arabicSummary": "يستعرض فارون موهان، قائد مشروع جوجل أنتيجرافيتي، كيف يستخدم فريقه النماذج الرائدة وأدوات الذكاء الاصطناعي لإدارة المهام البرمجية المعقدة. تتناول المقالة ميزات المنصة الجديدة في تنسيق النماذج وتطوير بيئات العمل البرمجية.",
+    "editorialNote": "",
+    "editorialFlags": [
+      "بيانات RSS قد تكون ترويجية أو وصف صورة"
+    ],
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-06T03:44:32.881071Z"
   },
   {
     "id": "draft-a5b261eb143af56b",
@@ -1544,10 +1573,18 @@
     "sourceName": "Google AI",
     "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
     "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-    "content": "",
+    "content": "أعلنت شركة جوجل عن طرح إعداد جديد يمنح المستخدمين تحكمًا أكثر دقة في بياناتهم الشخصية. يتيح هذا التحديث للمستخدمين إمكانية إبقاء سجل خدمات البحث مفعلًا، مع توفير خيار لرفض استخدام النشاط المستقبلي في خدمات البحث، والتي تشمل بحث جوجل وخرائط جوجل وخدمات التسوق، في تدريب نماذج الذكاء الاصطناعي التوليدي. وأوضحت الشركة أن هذا الإعداد الجديد سيتم إصداره على مستوى العالم خلال الأشهر القادمة.\n\nولمراجعة هذه الإعدادات وإدارتها، يمكن للمستخدمين زيارة صفحة سجل خدمات البحث الخاصة بهم. ويأتي هذا الإعلان ضمن مجموعة من التحديثات والأخبار المتعلقة بالذكاء الاصطناعي التي أعلنت عنها الشركة في نوفمبر 2026، والتي شملت أيضًا تقديم تعليمات أثناء المحادثات في واجهة برمجة تطبيقات جيميني، وثلاثة توجهات خاصة بعطلات جيميني مع توفير توجيهات لتجربتها، فضلًا عن إدخال تقنيات جيميني 4 لايف وجيميني 4 لايف ترانسليت.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:06.138622Z"
+    "collectedAt": "2026-12-03T20:28:06.138622Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "جوجل تطلق إعداداً جديداً للتحكم في تدريب النماذج عبر سجل خدمات البحث",
+    "arabicSummary": "أعلنت جوجل عن إعداد جديد يتيح للمستخدمين الاحتفاظ بسجل خدمات البحث مع إلغاء الاشتراك في استخدام نشاطهم المستقبلي لتدريب نماذج الذكاء الاصطناعي التوليدي. سيتم طرح هذا الإعداد عالمياً خلال الأشهر القادمة.",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "editorialFlags": [],
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-06T03:44:32.881071Z"
   },
   {
     "id": "draft-c342853d324ffd16",
