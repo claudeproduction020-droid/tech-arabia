@@ -126,6 +126,7 @@ box-shadow:0 8px 24px #0005,inset 0 1px 0 #ffffff08!important;
 .story,.article{border:1px solid #398bff55!important;border-radius:22px;box-shadow:0 12px 38px #0007,inset 0 1px 0 #ffffff08!important}
 @media(max-width:700px){main.wrap>section,#latest-news,#latest,#ai,#devices,#guides,#about{padding:14px;border-radius:16px;margin:20px 0 24px}}
 
+ .news-category-badge{font-size:10px!important;font-weight:700;padding:1px 7px;border-radius:999px;background:#14253a;color:#75b2ff;border:1px solid #398bff55;white-space:nowrap;line-height:1.65}
 </style>
 </head>
 <body>
@@ -179,9 +180,9 @@ function render(){
  for(const n of items){const card=document.createElement('article');card.className='item';
  if(n.imageUrl&&/^https:\/\//.test(n.imageUrl)){const img=document.createElement('img');img.className='item-image';img.src=n.imageUrl;img.alt=n.imageAlt||n.title||'صورة الخبر';img.loading='lazy';img.decoding='async';img.onerror=()=>{img.onerror=null;const techFallbacks=['https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85'];img.src=techFallbacks[Math.floor(Math.random()*techFallbacks.length)];};card.append(img);}
  const meta=document.createElement('div');meta.className='meta';
- const cat=document.createElement('span');cat.className='category';cat.textContent=n.category||'تقنية';
+ const cat=document.createElement('span');cat.className='category news-category-badge';cat.textContent=editorialCategory(n);
  const date=document.createElement('time');date.dateTime=n.publishedAt;date.textContent=dateLabel(n.publishedAt);
- meta.append(cat,date);
+ meta.style.display='flex';meta.style.alignItems='center';meta.style.justifyContent='space-between';meta.style.gap='8px';cat.style.order='2';date.style.order='1';date.style.marginInlineStart='auto';meta.append(cat,date);
  const h=document.createElement('h2');h.textContent=n.title;
  const p=document.createElement('p');p.textContent=n.summary||'';
  const source=document.createElement('div');source.className='source';source.textContent='المصدر: '+(n.sourceName||'غير محدد');
