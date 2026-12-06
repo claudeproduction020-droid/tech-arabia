@@ -8,6 +8,7 @@ import urllib.error
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parents[1]
 QUEUE = ROOT / "pending-news.json"
@@ -28,9 +29,23 @@ class ArticleParser(HTMLParser):
         self.depth = 0
         self.buffer = []
         self.blocks = []
+        self.image_candidates = []
+        self.image_alt = ""
 
     def handle_starttag(self, tag, attrs):
         tag = tag.lower()
+        attrs = dict(attrs)
+        if tag == "meta":
+            key = (attrs.get("property") or attrs.get("name") or "").lower()
+            value = attrs.get("content", "").strip()
+            if key in ("og:image", "og:image:secure_url", "twitter:image", "twitter:image:src") and value:
+                self.image_candidates.append(value)
+            if key in ("og:image:alt", "twitter:image:alt") and value and not self.image_alt:
+                self.image_alt = value
+        elif tag == "link" and "image_src" in (attrs.get("rel") or "").lower().split():
+            value = (attrs.get("href") or "").strip()
+            if value:
+                self.image_candidates.append(value)
         if tag in self.SKIP:
             self.skip += 1
             return
@@ -60,9 +75,9 @@ class ArticleParser(HTMLParser):
             self.buffer.append(data.strip())
 
 
-def extract_article_text(url):
+def extract_article_data(url):
     if not url.startswith("https://"):
-        return ""
+        return "", "", ""
     req = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0 (compatible; TechArabiaEditorialBot/1.0)",
         "Accept": "text/html,application/xhtml+xml"
@@ -75,19 +90,25 @@ def extract_article_text(url):
             charset = response.headers.get_content_charset() or "utf-8"
         html = raw.decode(charset, errors="replace")
     except (urllib.error.URLError, TimeoutError, OSError, UnicodeError):
-        return ""
+        return "", "", ""
     parser = ArticleParser()
     try:
         parser.feed(html)
     except Exception:
-        return ""
+        return "", "", ""
     seen, blocks = set(), []
     for block in parser.blocks:
         key = block.casefold()
         if key not in seen:
             seen.add(key)
             blocks.append(block)
-    return "\n\n".join(blocks)[:14000]
+    image_url = ""
+    for candidate in parser.image_candidates:
+        candidate = urljoin(url, candidate)
+        if candidate.startswith("https://"):
+            image_url = candidate
+            break
+    return "\n\n".join(blocks)[:14000], image_url, parser.image_alt
 
 
 def generate(api_key, item, source_text):
@@ -217,7 +238,18 @@ def main():
     completed = 0
     for item in candidates:
         item["sourceFetchAttempts"] = int(item.get("sourceFetchAttempts", 0)) + 1
-        source_text = extract_article_text(item["sourceUrl"])
+        source_text, article_image_url, article_image_alt = extract_article_data(item["sourceUrl"])
+        # Prefer the image embedded in the original article page; if unavailable,
+        # retain an image advertised by the source's RSS/Atom entry.
+        source_image = article_image_url or str(item.get("sourceImageUrl") or "").strip()
+        if source_image.startswith("https://"):
+            item["imageUrl"] = source_image
+            item["imageAlt"] = (
+                article_image_alt or item.get("arabicTitle") or item.get("title") or
+                "الصورة الأصلية المنشورة مع الخبر"
+            )
+            item["imageCredit"] = item.get("sourceName", "المصدر الأصلي")
+            print("Found an image from the original article/feed:", item.get("id", "unknown"))
         if len(source_text) < MIN_SOURCE_CHARS:
             item["aiStatus"] = "needs_source_content"
             item["editorialNote"] = (
