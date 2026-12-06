@@ -24,6 +24,12 @@ jobs:
         with:
           ref: news-drafts
 
+      - name: Checkout production branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: production
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -74,10 +80,21 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_TECH_ARABIA_2026 }}
         run: python scripts/prepare_arabic_drafts.py
 
-      - name: Keep all collected articles as unpublished review drafts
+      - name: Automatically publish only drafts that pass every quality gate
+        run: python scripts/publish_ready_news.py
+
+      - name: Save approved articles to production
+        working-directory: production
         run: |
-          echo "Automatic production publishing is disabled."
-          echo "Articles remain in pending-news.json until explicitly approved and published through publish-news.yml."
+          if git diff --quiet -- news.json sitemap.xml; then
+            echo "No automatically approved articles to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.json sitemap.xml
+          git commit -m "Automatically publish quality-approved technology news"
+          git push origin main
 
       - name: Save updated review queue
         run: |
