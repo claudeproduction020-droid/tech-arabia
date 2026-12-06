@@ -143,17 +143,39 @@ const box=document.getElementById('news');
 const search=document.getElementById('search');
 const category=document.getElementById('category');
 const resultCount=document.getElementById('result-count');
+function editorialCategory(item){
+ const text=[item.title,item.summary,item.content,item.sourceName].join(" ").toLocaleLowerCase("ar");
+ if(/\b(video|image|creator|content|youtube|tiktok|media|creative)\b|فيديو|صورة|صناعة المحتوى|المبدع|الإعلام/.test(text))return "الإعلام وصناعة المحتوى";
+ if(/\b(stock|market|funding|investment|revenue|business|startup|acquisition)\b|اقتصاد|استثمار|تمويل|أسهم|شركة ناشئة|صفقة/.test(text))return "الاقتصاد والاستثمار التقني";
+ if(/\b(chip|gpu|processor|smartphone|robot|device|hardware|semiconductor)\b|رقائق|معالج|هاتف|أجهزة|روبوت|صناعة/.test(text))return "الأجهزة والصناعات التقنية";
+ if(/\b(health|medical|medicine|clinical|hospital|drug discovery)\b|طب|صحة|طبي|دواء|مستشفى/.test(text))return "الطب والصحة التقنية";
+ if(/\b(education|school|university|research|scientific|science|quantum|space)\b|تعليم|جامعة|بحث علمي|علوم|كمّي|فضاء/.test(text))return "التعليم والبحث العلمي";
+ if(/\b(cybersecurity|security|privacy|hacking|vulnerability|malware|phishing)\b|أمن سيبراني|أمن|خصوصية|اختراق|ثغرة|برمجية خبيثة/.test(text))return "الأمن السيبراني";
+ if(/\b(law|regulation|policy|legislation|copyright|antitrust)\b|قانون|تنظيم|تشريع|حقوق|سياسة/.test(text))return "القانون والتنظيم التقني";
+ if(/\b(ai|artificial intelligence|model|agent|llm|gpt|gemini|claude|copilot|deepmind)\b|ذكاء اصطناعي|الذكاء الاصطناعي|نموذج|وكلاء ذكيون/.test(text))return "الذكاء الاصطناعي";
+ return item.category||"أخبار التقنية";
+}
+function editorialRank(item){
+ const text=[item.title,item.summary,item.content,item.sourceName].join(" ").toLocaleLowerCase("ar");
+ const source=String(item.sourceName||"").toLowerCase();
+ const major=/openai|google|microsoft|nvidia|apple|meta|anthropic|amazon|aws|samsung|intel|qualcomm/.test(source);
+ const companyAnnouncement=/\b(launch|announc|release|unveil|introduc|reveal|update|new model|breakthrough)\b|إطلاق|أعلنت|يكشف|تعلن|تطرح|ابتكار|تقدم/.test(text);
+ const aiInnovation=/\b(ai|artificial intelligence|model|agent|reasoning|multimodal|generative|llm|gpt|gemini|claude)\b|ذكاء اصطناعي|الذكاء الاصطناعي|نموذج|وكلاء|توليدي|استدلال/.test(text);
+ const days=Math.max(0,(Date.now()-new Date(item.publishedAt||0).getTime())/86400000);
+ const freshness=Number.isFinite(days)?Math.max(0,18-days*0.6):0;
+ return freshness+(major&&companyAnnouncement?15:0)+(aiInnovation?9:0);
+}
 function dateLabel(value){const d=new Date(value);return Number.isNaN(d.getTime())?'تاريخ غير متاح':new Intl.DateTimeFormat('ar',{dateStyle:'medium'}).format(d);}
 function normalizeSearchText(value){return String(value??'').toLocaleLowerCase('ar').normalize('NFKD').replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/[\u200f\u200e]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();}
 function matchesSearch(query,values){const terms=normalizeSearchText(query).split(/\s+/).filter(Boolean);if(!terms.length)return true;const haystack=normalizeSearchText(values.filter(v=>v!==null&&v!==undefined).join(' '));return terms.every(term=>haystack.includes(term));}
 function render(){
  const q=search.value;
  const c=category.value;
- const items=allNews.filter(n=>n.published===true&&(!c||n.category===c)&&matchesSearch(q,[n.title,n.summary,n.content,n.category,n.sourceName,n.sourceUrl,n.id]));
+ const items=allNews.filter(n=>n.published===true&&(!c||editorialCategory(n)===c)&&matchesSearch(q,[n.title,n.summary,n.content,n.category,n.sourceName,n.sourceUrl,n.id]));
  box.replaceChildren();
  resultCount.textContent=items.length===1?'خبر واحد مطابق':items.length+' أخبار مطابقة';
  if(!items.length){const p=document.createElement('p');p.className='empty';p.textContent=allNews.length?'لا توجد أخبار تطابق بحثك.':'لا توجد أخبار موثقة منشورة بعد. نضيف الخبر هنا بعد التحقق من مصدره وتاريخ نشره.';box.append(p);return;}
- items.sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt));
+ items.sort((a,b)=>editorialRank(b)-editorialRank(a)||new Date(b.publishedAt)-new Date(a.publishedAt));
  for(const n of items){const card=document.createElement('article');card.className='item';
  if(n.imageUrl&&/^https:\/\//.test(n.imageUrl)){const img=document.createElement('img');img.className='item-image';img.src=n.imageUrl;img.alt=n.imageAlt||n.title||'صورة الخبر';img.loading='lazy';img.decoding='async';img.onerror=()=>{img.onerror=null;const techFallbacks=['https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85','https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85'];img.src=techFallbacks[Math.floor(Math.random()*techFallbacks.length)];};card.append(img);}
  const meta=document.createElement('div');meta.className='meta';
@@ -169,7 +191,7 @@ function render(){
 }
 fetch('news.json').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
  allNews=Array.isArray(data)?data:[];
- [...new Set(allNews.filter(n=>n.published===true).map(n=>n.category).filter(Boolean))].forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;category.append(o);});
+ [...new Set(allNews.filter(n=>n.published===true).map(n=>editorialCategory(n)).filter(Boolean))].forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;category.append(o);});
  render();
 }).catch(()=>{box.innerHTML='<p class="empty">تعذر تحميل الأخبار الآن. يرجى المحاولة لاحقاً.</p>';});
 search.addEventListener('input',render);category.addEventListener('change',render);
