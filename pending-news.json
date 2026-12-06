@@ -1,25 +1,5 @@
 [
   {
-    "id": "draft-20261206-gemini4-live-arabic",
-    "title": "Google تطلق Gemini 4 Live لتسريع المحادثات الصوتية والترجمة الفورية",
-    "arabicTitle": "Google تطلق Gemini 4 Live لتسريع المحادثات الصوتية والترجمة الفورية",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-02T00:00:00Z",
-    "sourceName": "Google Blog",
-    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-    "summary": "كشفت Google عن Gemini 4 Live للمحادثات الصوتية الأسرع، وGemini 4 Live Translate لترجمة الكلام مباشرة عبر أكثر من 70 لغة، مع تحسينات في زمن الاستجابة وجودة الترجمة.",
-    "arabicSummary": "كشفت Google عن Gemini 4 Live للمحادثات الصوتية الأسرع، وGemini 4 Live Translate لترجمة الكلام مباشرة عبر أكثر من 70 لغة، مع تحسينات في زمن الاستجابة وجودة الترجمة.",
-    "content": "أعلنت Google في 2 ديسمبر عن نموذجي Gemini 4 Live وGemini 4 Live Translate، في خطوة تستهدف جعل التفاعل الصوتي مع الذكاء الاصطناعي أكثر سرعة وطبيعية، وتحسين ترجمة الكلام أثناء المحادثات دون انتظار طويل.\\n\\nبحسب الشركة، يقلل Gemini 4 Live زمن بدء الرد الصوتي بأكثر من ثلاثة أضعاف مقارنة بالجيل السابق Gemini 3.8 Live، ليصل إلى نحو 0.39 ثانية. كما يتيح مستوى تفكير أعلى للطلبات متعددة الخطوات، بحيث يستطيع النموذج متابعة تنفيذ المهام المعقدة مع إبقاء التفاعل الصوتي أكثر سلاسة.\\n\\nأما Gemini 4 Live Translate، فيخفض زمن بدء الترجمة الفورية إلى ما يقارب النصف، ويدعم الترجمة عبر أكثر من 70 لغة، مع تحسين الدقة وطبيعية التعبير وتقليل صدى الصوت عند التشغيل عبر السماعات والأجهزة القابلة للارتداء.\\n\\nوتقول Google إن النماذج الجديدة بدأت بالوصول إلى تطبيق Gemini وميزات Search Live وGoogle Translate وGoogle Meet، كما توفر للمطورين عبر Google AI Studio وGemini Live API. وتضم أدوات المطورين أكثر من 2000 صوت جاهز، فيما تتوفر بعض الميزات المتقدمة تدريجيًا أو ضمن معاينات للمطورين.\\n\\nوتشير الشركة إلى أن الصوت الناتج عن النموذجين يحمل علامة SynthID غير مسموعة للمساعدة في التعرف على المحتوى الصوتي المولّد بالذكاء الاصطناعي. وتبقى ميزات التوفر مرتبطة بالتطبيق والمنطقة ونوع الحساب.",
-    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "imageAlt": "لوحة إلكترونية ومعالج دقيق يرمزان إلى تقنيات الذكاء الاصطناعي والصوت المباشر",
-    "reviewStatus": "accepted",
-    "published": false,
-    "collectedAt": "2026-12-06T15:00:00Z",
-    "editorialNote": "مسودة عربية مستندة إلى إعلان Google الرسمي بتاريخ 2 ديسمبر 2026. الصورة مجانية من Unsplash؛ تحقق من رابط الصورة أثناء dry-run.",
-    "editorialFlags": [],
-    "aiStatus": "editorially_reviewed"
-  },
-  {
     "id": "draft-30dcb36e482c6904",
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "category": "الذكاء الاصطناعي",
@@ -1145,6 +1125,26 @@
     "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
   },
   {
+    "id": "draft-20261206-gemini4-live-arabic",
+    "title": "Google تطلق Gemini 4 Live لتسريع المحادثات الصوتية والترجمة الفورية",
+    "arabicTitle": "Google تطلق Gemini 4 Live لتسريع المحادثات الصوتية والترجمة الفورية",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "sourceName": "Google Blog",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "summary": "كشفت Google عن Gemini 4 Live للمحادثات الصوتية الأسرع، وGemini 4 Live Translate لترجمة الكلام مباشرة عبر أكثر من 70 لغة، مع تحسينات في زمن الاستجابة وجودة الترجمة.",
+    "arabicSummary": "كشفت Google عن Gemini 4 Live للمحادثات الصوتية الأسرع، وGemini 4 Live Translate لترجمة الكلام مباشرة عبر أكثر من 70 لغة، مع تحسينات في زمن الاستجابة وجودة الترجمة.",
+    "content": "أعلنت Google في 2 ديسمبر عن نموذجي Gemini 4 Live وGemini 4 Live Translate، في خطوة تستهدف جعل التفاعل الصوتي مع الذكاء الاصطناعي أكثر سرعة وطبيعية، وتحسين ترجمة الكلام أثناء المحادثات دون انتظار طويل.\\n\\nبحسب الشركة، يقلل Gemini 4 Live زمن بدء الرد الصوتي بأكثر من ثلاثة أضعاف مقارنة بالجيل السابق Gemini 3.8 Live، ليصل إلى نحو 0.39 ثانية. كما يتيح مستوى تفكير أعلى للطلبات متعددة الخطوات، بحيث يستطيع النموذج متابعة تنفيذ المهام المعقدة مع إبقاء التفاعل الصوتي أكثر سلاسة.\\n\\nأما Gemini 4 Live Translate، فيخفض زمن بدء الترجمة الفورية إلى ما يقارب النصف، ويدعم الترجمة عبر أكثر من 70 لغة، مع تحسين الدقة وطبيعية التعبير وتقليل صدى الصوت عند التشغيل عبر السماعات والأجهزة القابلة للارتداء.\\n\\nوتقول Google إن النماذج الجديدة بدأت بالوصول إلى تطبيق Gemini وميزات Search Live وGoogle Translate وGoogle Meet، كما توفر للمطورين عبر Google AI Studio وGemini Live API. وتضم أدوات المطورين أكثر من 2000 صوت جاهز، فيما تتوفر بعض الميزات المتقدمة تدريجيًا أو ضمن معاينات للمطورين.\\n\\nوتشير الشركة إلى أن الصوت الناتج عن النموذجين يحمل علامة SynthID غير مسموعة للمساعدة في التعرف على المحتوى الصوتي المولّد بالذكاء الاصطناعي. وتبقى ميزات التوفر مرتبطة بالتطبيق والمنطقة ونوع الحساب.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "لوحة إلكترونية ومعالج دقيق يرمزان إلى تقنيات الذكاء الاصطناعي والصوت المباشر",
+    "reviewStatus": "accepted",
+    "published": false,
+    "collectedAt": "2026-12-06T15:00:00Z",
+    "editorialNote": "مسودة عربية مستندة إلى إعلان Google الرسمي بتاريخ 2 ديسمبر 2026. الصورة مجانية من Unsplash؛ تحقق من رابط الصورة أثناء dry-run.",
+    "editorialFlags": [],
+    "aiStatus": "editorially_reviewed"
+  },
+  {
     "id": "draft-a6f2c84b91d73e50",
     "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
     "category": "الذكاء الاصطناعي",
@@ -1282,18 +1282,19 @@
     "sourceName": "NVIDIA",
     "sourceUrl": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
     "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
-    "content": "",
+    "content": "أعلن إيان باك، نائب الرئيس للحوسبة فائقة الأداء وفائقة النطاق في شركة إنفيديا، يوم الثلاثاء في مؤتمر GTC بمدينة واشنطن، أن الشركة ستطلق نظام كايبر جالاكسي، وهو نظام فيرا روبين NVL72 بالكامل أعيد تصميمه مع شركة سبيس إكس للحوسبة المدارية، ليتم إطلاقه في المدار العام المقبل. وأوضح باك أن المراكز البيانات المدارية تتميز بطاقة شمسية غير محدودة وقدرة على معالجة بيانات الأقمار الصناعية، حيث قامت إنفيديا وسبيس إكس بتعديل المكونات لتناسب إطلاقها داخل صاروخ.\n\nوفي السياق الصناعي، أشار باك إلى أن الاستثمار الأمريكي في البنية التحتية بلغ 600 مليار دولار هذا العام، مؤكداً أن شركة فوكسكون ستكون الأولى في تصنيع حاويات DSX POD في حرمها الجامعي بهيوستن تكساس. كما قدم حاسوب فيرا RTX PRO Server ومكتبة Groq 3 LPX لأمان الوكلاء في الوقت الفعلي، إلى جانب شراكة مع سيريبراس للاستدلال المفكك ومنصة الحوسبة الفضائية ومكتبة cuPlasma لأبحاث الاندماج.\n\nواختتم باك بالإشارة إلى أن منصة إنفيديا حققت نمواً وتوسعاً سريعاً، حيث تجاوزت تحميلات نظام CUDA 900 مليون تحميل و11 مليون مطور خلال عشرين عاماً. كما تدعم إنفيديا مشاريع مهمة التابعة لوزارة الطاقة الأمريكية، ومنها مكتبة cuPlasma التي تختصر محاكاة بلازما الاندماج من أيام إلى ثوانٍ باستخدام فيرا روبين.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
     "aiAttempts": 1,
     "arabicTitle": "نفيديا تعلن عن خطط للحوسبة الفضائية بنظام Vera Rubin",
     "arabicSummary": "أعلن إيان باك من شركة نفيديا خلال مؤتمر GTC في واشنطن أن الشركة تخطط لإطلاق نظام الحوسبة Vera Rubin إلى المدار بالتعاون مع سبيس إكس في عام 2027. وذكر المصدر أن النظام الجديد أعيد تصميمه ليناسب الحوسبة المدارية.",
-    "editorialNote": "يجب التحقق من النص الأصلي للمقال لضمان دقة تفاصيل التعاون مع سبيس إكس ومواعيد الإطلاق نظراً لاختصار البيانات الواردة في موجز RSS.",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "editorialFlags": [],
     "aiStatus": "needs_editor_review",
     "aiModel": "gemini-3.5-flash-lite",
-    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
+    "reviewFlaggedAt": "2026-12-06T03:39:57.506731Z",
+    "sourceFetchAttempts": 1
   },
   {
     "id": "draft-38c35aacca94d0ae",
@@ -1303,7 +1304,7 @@
     "sourceName": "NVIDIA",
     "sourceUrl": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
     "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
-    "content": "",
+    "content": "أصبح بإمكان عملاء خدمات أمازون السحابية (AWS) الاستفادة من خوادم Amazon EC2 P7 UltraServers والخلايا المزودة بمنصة NVIDIA Vera Rubin، بما في ذلك أنظمة Vera Rubin NVL72. وتوفر هذه البنية التحتية الجديدة قدرات حوسبة متسارعة تدعم مهام التدريب والاستدلال والذكاء الاصطناعي الوكيلي.\n\nتقدم خوادم Amazon EC2 P7-VeraRubin UltraServers طاقة حوسبة تعادل 2.3 ضعف الجيل السابق P6e-GB300، بينما توفر خلايا P7-Rubin أداءً يبلغ 2.6 ضعف مقارنة بخلايا P6-B300 السابقة. وتساهم هذه الأنظمة في تقليل أوقات التدريب وتقديم استدلال منخفض التأخير للمماثلة والنماذج المعقدة.\n\nتعمل الشركتان كذلك على تعزيز التكامل البرمجبي ودعم معالجة البيانات، حيث أضافت خدمة Amazon SageMaker HyperPod Inference الدعم لنظام NVIDIA Dynamo لتسهيل نشر ونشر النماذج الكبيرة في بيئة مُدارة. إلى جانب ذلك، تتضمن التعاونيات دمج نماذج مفتوحة ونظام حوسبة قائم على وحدة المعالجة المركزية لزيادة كفاءة الأنظمة الوكيلية وتطوير الروبوتات.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:06.138622Z",
@@ -1311,10 +1312,11 @@
     "aiStatus": "needs_editor_review",
     "arabicTitle": "NVIDIA وAWS تطلقان منصة Vera Rubin على Amazon EC2",
     "arabicSummary": "أعلنت NVIDIA وAWS عن توفر خوادم Amazon EC2 P7 UltraServers وأنظمة مدعومة بمنصة NVIDIA Vera Rubin بشكل عام. تهدف هذه الخطوة لتوسيع نطاق الوصول إلى الحوسبة المتسارعة لتدريب النماذج والاستدلال والذكاء الاصطناعي.",
-    "editorialNote": "الرجاء التحقق من المقال الأصلي للتأكد من تفاصيل التوافر والخدمات، حيث أن الوصف المستورد مقتضب.",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "editorialFlags": [],
     "aiModel": "gemini-3.5-flash-lite",
-    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
+    "reviewFlaggedAt": "2026-12-06T03:39:57.506731Z",
+    "sourceFetchAttempts": 1
   },
   {
     "id": "draft-8865f1872d6a4d13",
@@ -1331,11 +1333,12 @@
     "aiAttempts": 1,
     "arabicTitle": "غوجل ديپمايند تعلن عن أدوات جديدة لمعالجة البيانات العلمية",
     "arabicSummary": "أعلنت غوجل ديپمايند عن تخصيصات جديدة في الأدب العلمي لتحويل الأوراق البحثية إلى مجموعات بيانات ومخطوطات موثقة. تهدف هذه الأدوات إلى تحسين دقة تنظيم البيانات العلمية والتحقق من الاستشهادات.",
-    "editorialNote": "الوصف الوارد في بيانات آر إس إس قصير جداً ويقتصر على جملة واحدة، لذا يجب مراجعة النص الأصلي للمقال لمزيد من التفاصيل حول آلية عمل الأدوات الجديدة.",
+    "editorialNote": "تعذر استخراج نص كافٍ من رابط المصدر؛ لم يُنشأ متن لتجنب اختلاق معلومات.",
     "editorialFlags": [],
-    "aiStatus": "needs_editor_review",
+    "aiStatus": "needs_source_content",
     "aiModel": "gemini-3.5-flash-lite",
-    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
+    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z",
+    "sourceFetchAttempts": 1
   },
   {
     "id": "draft-0578a492dd719d53",
@@ -1362,18 +1365,19 @@
     "sourceName": "NVIDIA",
     "sourceUrl": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
     "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
-    "content": "",
+    "content": "أعلنت شركة إنفيديا عن محفظة Aerial Sense الجديدة والمفتوحة المصدر، والتي تعمل على استخراج المعلومات من إشارات الجيل الخامس، وفي المستقبل إشارات الجيل السادس، من أجل رصد وتتبع وتحديد مواقع الكائنات دون الحاجة لوجود أجهزة رادار مخصصة. وتتضمن المحفظة برمجيات وأدوات للمطورين ومجموعات بيانات وتطبيقات عينة تساعد في بناء وتقييم خدمات الاستشعار باستخدام تقنيات الذكاء الاصطناعي، مثل تقنية Neural MTI التي تساعد في رصد وتتبع الأهداف المتحركة بدقة تقديرية تفوق الطرق غير المعجزة بنحو 1.4 مرة.\n\nتجري شركات ومنظمات أخرى اختبارات وتطبيقات عملية مرتبطة بهذه التقنيات؛ حيث تختبر شركة Booz Allen بنية تحتية مشتركة لشبكات النفاذ الراديوي المدعومة بالذكاء الاصطناعي عبر 10 مواقع ميدانية حكومية، وتطور شركة DeepSig تطبيقات لامركزية مفتوحة لمبادرة OCUDU لجلب الاستشعار الفوري إلى شبكات الراديو، بينما تطور Unikie تطبيقاً لرصد التشويش على شبكات النفاذ الراديوي المدعومة بالذكاء الاصطناعي من إنفيديا ونوكيا. وتسهم شركة WNC بأجهزة راديو للاستشعار على مستوى الهوائيات، بينما تقدم VIAVI حلولاً لاختبار التصاميم المبنية على Aerial Sense من الجهاز إلى التوأم الرقمي.\n\nفي تطبيق عملي آخر بملعب AEG Dignity Health Sports Park، تساعد الذكاء الاصطناعي في إدارة مواقف السيارات عبر تجربة تشمل خدمات من T-Mobile ونوكيا وفيديو، مع استخدام أنظمة حوسبة من دهل ومعالجات رسومية من إنفيديا. كما نشرت شركة Serve Robotics روبوتات متصلة لتجارب جماهيرية تفاعلية تعتمد على نماذج إنفيديا للذكاء الاصطناعي، وتختبر شركة Highway 9 Networks شبكات الجيل الخامس الخاصة والذكاء الاصطناعي على الحافة في منشأة تصنيع سيارات أمريكية. وتخطط جامعة نورتسترن وإنفيديا لبناء منصة الحوسبة الفائقة Colosseum 2.0 المخصصة لشبكات الجيل السادس الذكية باستخدام برمجيات وأنظمة إنفيديا.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-03T20:28:48.050475Z",
     "aiAttempts": 1,
     "arabicTitle": "إنفيديا تطور شبكات الاتصال اللاسلكية لتصبح منصات للذكاء الاصطناعي الفيزيائي",
     "arabicSummary": "أعلنت إنفيديا عن مجموعة «Nvidia Aerial Sense» مفتوحة المصدر لاستخراج المعلومات من إشارات شبكات الجيل الخامس والجيل السادس المستقبلية لاكتشاف وتتبع وتحديد مواقع الأشياء دون الحاجة إلى أجهزة رادار مخصصة. ووفقاً للبيانات الواردة، تتضمن هذه المجموعة برمجيات وأدوات للمطورين ومجموعات بيانات.",
-    "editorialNote": "الوصف المستلم قصير ويقتصر على التفاصيل العامة لإعلان إنفيديا، لذا يُنصح بالرجوع إلى المقال الأصلي للحصول على مزيد من التفاصيل التقنية والتحقق منها قبل النشر النهائي.",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
     "editorialFlags": [],
     "aiStatus": "needs_editor_review",
     "aiModel": "gemini-3.5-flash-lite",
-    "reviewFlaggedAt": "2026-12-05T21:58:06.281864Z"
+    "reviewFlaggedAt": "2026-12-06T03:39:57.506731Z",
+    "sourceFetchAttempts": 1
   },
   {
     "id": "draft-b84e219ff43e3a58",
@@ -1383,10 +1387,18 @@
     "sourceName": "NVIDIA",
     "sourceUrl": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
     "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
-    "content": "",
+    "content": "أعلنت شركة إنفيديا عن مجموعة أدوات مفتوحة جديدة تحمل اسم NVIDIA GeoNeMo، والتي تم تصميمها لمساعدة المطورين في بناء نماذج أساسية ووكلاء لتسريع تحليل بيانات الأقمار الصناعية عبر البيئات الأرضية والمدارية. وتتضمن المجموعة مهارات وأدوات للوكلاء، ومكتبات مسرعة مثل cuGeo وcuRF للمعالجة الجيوبشرافية والرادار، إلى جانب تصميم مرعي وأدوات لتعديل النماذج بما يتناسب مع مهام الذكاء الاصطناعي الجيوبشرافي التخصصية.\n\nتستكشف شركات وجهات متعددة خيارات نشر وتقييم هذه الأدوات؛ حيث تدرس أمازون وخدمات السحابية (AWS) خيارات النشر، بينما تعمل إزري (Esri) على الهندسة المشتركة لأنظمة الجيوبشراف والذكاء الاصطناعي الجيوبشرافي المسرعة مع إنفيديا. كما تختبر جهات مثل سيليوم (Cesium) وليزوس (Leidos) ومايتر (MITRE) وNCSA وبلانيت لابز (Planet Labs PBC) سير عمل بيانات الأقمار الصناعية المسرعة بوحدات معالجة الرسوميات باستخدام الوكلاء المبنية بواسطة GeoNeMo.\n\nتتضمن الجهود البحثية والأكاديمية استكشاف باحثين من مختبر علوم البيانات الجيوبشرافية في جامعة ويسكونسن-ماديسون، ومركز أبحاث الحرائق متعدد التخصصات في جامعة سان خوسيه الحكومية، وجامعة فلوريدا، لكيفية دعم GeoNeMo لتنبؤ حرائق الغابات ومحاكاتها وتقييم مخاطر الكوارث والاستجابة لها. إلى جانب ذلك، تستخدم شركات مثل لوفت أوربيتال (Loft Orbital) وأيثيرو (Aethero) منصة إنفيديا جيتسون (Jetson) للحوسبة الطرفية في الفضاء.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-03T20:28:48.050475Z"
+    "collectedAt": "2026-12-03T20:28:48.050475Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "إطلاق مجموعة أدوات NVIDIA GeoNeMo لتسريع تحليل بيانات الأقمار الصناعية",
+    "arabicSummary": "أطلقت شركة إنفيديا مجموعة أدوات مفتوحة جديدة تُدعى NVIDIA GeoNeMo لمساعدة المطورين في بناء نماذج أساسية ووكلاء لتسريع تحليل بيانات الأقمار الصناعية. وتستكشف عدة شركات وجهات بحثية استخدام هذه الأدوات لدعم رصد البيئة والاستجابة للكوارث.",
+    "editorialNote": "لم يجتز الخبر شروط النشر التلقائي؛ يحتاج إلى مراجعة تحريرية.",
+    "editorialFlags": [],
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-06T03:39:57.506731Z"
   },
   {
     "id": "draft-fe60ee37811638a2",
