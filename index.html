@@ -133,7 +133,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")toggleDrawer(false);
 function formatTime(date){
  if(!date)return "";
  const d=new Date(date);if(Number.isNaN(d.getTime()))return "";
- return new Intl.DateTimeFormat("ar",{hour:"2-digit",minute:"2-digit",day:"numeric",month:"short"}).format(d);
+ return new Intl.DateTimeFormat("ar",{dateStyle:"medium"}).format(d);
 }
 function createNewsCard(item,featured=false){
  const link=document.createElement("a");
