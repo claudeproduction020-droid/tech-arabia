@@ -55,7 +55,7 @@ body.drawer-open .drawer{transform:translateX(0)}
 .news-tag{display:inline-block;margin:0 0 7px;padding:2px 9px;border-radius:999px;background:rgba(18,52,92,.9);color:#cfe1ff;font-size:11px;font-weight:600;line-height:1.8}
 .featured-title{margin:0;color:#fff;font-size:18px;font-weight:500;line-height:1.6}
 .news-list{width:100%;margin:0;padding:10px 12px 24px;display:flex;flex-direction:column;gap:10px}
-.news-item{min-height:184px;display:flex;align-items:stretch;gap:14px;padding:13px;border:1px solid #24334a;border-radius:14px;background:#111c2d;color:inherit;text-decoration:none;overflow:hidden}
+.news-item{min-height:184px;display:flex;direction:ltr;align-items:stretch;gap:14px;padding:13px;border:1px solid #24334a;border-radius:14px;background:#111c2d;color:inherit;text-decoration:none;overflow:hidden}
 /* Category-specific frames keep each story visually tied to its section */
 .news-item,.featured-link{border:1px solid var(--category-accent,#398bff);border-right:4px solid var(--category-accent,#398bff);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--category-accent,#398bff) 13%,transparent)}
 .news-item{transition:border-color .18s,box-shadow .18s}
@@ -210,13 +210,23 @@ function categoryFrameClass(item){
  };
  return classes[category]||"category-default";
 }
-function automaticTechImage(item){
+function automaticTechImage(item,avoid=""){
  const text=[item.title,item.summary,item.category].join(" ").toLocaleLowerCase("ar");
  const pools=[
   [/ai|artificial intelligence|model|gpt|gemini|claude|robot|ذكاء اصطناعي|نموذج|روبوت/,[
    "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85",
    "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=85",
-   "https://images.unsplash.com/photo-1535378620166-273708d0e0b6?auto=format&fit=crop&w=1200&q=85"]],
+   "https://images.unsplash.com/photo-1535378620166-273708d0e0b6?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1535378620166-273708d0e0b6?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=85"]],
   [/chip|gpu|processor|device|hardware|computer|phone|رقائق|معالج|أجهزة|حاسوب|هاتف/,[
    "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85",
    "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85",
@@ -224,28 +234,43 @@ function automaticTechImage(item){
   [/space|satellite|science|quantum|research|فضاء|علوم|بحث|كمّي/,[
    "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85",
    "https://images.unsplash.com/photo-1446941611757-91d2c3bd3d45?auto=format&fit=crop&w=1200&q=85",
-   "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=85"]],
+   "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=85"]],
   [/security|cyber|network|internet|data|cloud|أمن|سيبراني|شبكة|إنترنت|بيانات|سحابة/,[
    "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85",
    "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=85",
-   "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=85"]]
+   "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85",
+   "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=85"]]
  ];
  const matched=pools.find(([pattern])=>pattern.test(text))||pools[0];
  const pool=matched[1];
  const key=String(item.id||item.title||item.summary||"tech-news");
  let hash=0;for(let i=0;i<key.length;i++)hash=(hash*31+key.charCodeAt(i))>>>0;
- return pool[hash%pool.length];
+ const start=hash%pool.length;
+ for(let offset=0;offset<pool.length;offset++){
+  const candidate=pool[(start+offset)%pool.length];
+  if(candidate!==avoid)return candidate;
+ }
+ return pool[start];
 }
-function createNewsCard(item,featured=false){
+function createNewsCard(item,featured=false,imageOverride=""){
  const link=document.createElement("a");
  link.className=(featured?"featured-link":"news-item")+" "+categoryFrameClass(item);
  link.href=item.url;
  const image=document.createElement("img");
  image.className=featured?"featured-image":"news-item-image";
- image.src=item.image||automaticTechImage(item);
+ image.src=imageOverride||item.image||automaticTechImage(item);
  image.alt=item.title||"";
  image.loading=featured?"eager":"lazy";
- image.onerror=()=>{image.onerror=null;image.src=automaticTechImage(item);};
+ image.onerror=()=>{image.onerror=null;image.src=automaticTechImage(item,image.src);};
  link.append(image);
  if(featured){
   const shade=document.createElement("div");shade.className="featured-shade";
@@ -276,8 +301,15 @@ function renderNews(){
   const empty=document.createElement("div");empty.className="empty-state";empty.textContent="لا توجد أخبار تطابق اختيارك.";
   newsList.append(empty);return;
  }
- featuredContainer.append(createNewsCard(filtered[0],true));
- filtered.slice(1).forEach(item=>newsList.append(createNewsCard(item)));
+ let previousImage="";
+ const imageFor=item=>{
+  const preferred=item.image||automaticTechImage(item,previousImage);
+  const chosen=preferred===previousImage?automaticTechImage(item,previousImage):preferred;
+  previousImage=chosen;
+  return chosen;
+ };
+ featuredContainer.append(createNewsCard(filtered[0],true,imageFor(filtered[0])));
+ filtered.slice(1).forEach(item=>newsList.append(createNewsCard(item,false,imageFor(item))));
 }
 categoryButtons.forEach(button=>button.addEventListener("click",()=>{
  selectedCategory=button.dataset.category||"";
