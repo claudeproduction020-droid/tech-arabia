@@ -36,7 +36,17 @@ body.drawer-open .drawer{transform:translateX(0)}
 .search-field input::placeholder{color:#c8c3ed;opacity:1}
 .category-list{display:flex;flex-direction:column;gap:7px}
 .category-button{width:100%;padding:12px 13px;text-align:right;border:1px solid #26364e;border-radius:10px;background:#142136;color:#e7edf7;font:500 15px "Cairo",Tahoma,sans-serif;cursor:pointer}
-.category-button:hover,.category-button.active{border-color:#6578a8;background:#1c2d48;color:#fff}
+.category-button{--category-accent:#7895b8;border-right:4px solid var(--category-accent);border-color:color-mix(in srgb,var(--category-accent) 48%,#26364e);background:color-mix(in srgb,var(--category-accent) 9%,#142136);transition:border-color .18s,background .18s,box-shadow .18s}
+.category-button:hover,.category-button.active{border-color:var(--category-accent);background:color-mix(in srgb,var(--category-accent) 19%,#142136);color:#fff;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--category-accent) 25%,transparent),0 0 12px color-mix(in srgb,var(--category-accent) 13%,transparent)}
+.category-button.category-ai{--category-accent:#2dd4bf}
+.category-button.category-devices{--category-accent:#f2b65d}
+.category-button.category-media{--category-accent:#ec72b7}
+.category-button.category-economy{--category-accent:#9b7bff}
+.category-button.category-education{--category-accent:#60a5fa}
+.category-button.category-security{--category-accent:#398bff}
+.category-button.category-health{--category-accent:#34d399}
+.category-button.category-law{--category-accent:#f59e0b}
+.category-button.category-default{--category-accent:#7895b8}
 .featured{position:relative;width:100%;height:300px;margin:0;overflow:hidden;background:#111c2e}
 .featured-link{position:absolute;inset:0;display:block;color:inherit;text-decoration:none}
 .featured-image{display:block;width:100%;height:100%;object-fit:cover}
@@ -89,14 +99,14 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #a5a0
   <input id="news-search" type="search" placeholder="ابحث في الأخبار والمقالات التقنية..." autocomplete="off">
  </label>
  <nav class="category-list" aria-label="أقسام الأخبار">
-  <button class="category-button active" data-category="" type="button">كل الأخبار</button>
-  <button class="category-button" data-category="الذكاء الاصطناعي" type="button">الذكاء الاصطناعي</button>
-  <button class="category-button" data-category="الإعلام وصناعة المحتوى" type="button">الإعلام وصناعة المحتوى</button>
-  <button class="category-button" data-category="الاقتصاد والاستثمار التقني" type="button">الاقتصاد والاستثمار التقني</button>
-  <button class="category-button" data-category="الأجهزة والصناعات التقنية" type="button">الأجهزة والصناعات التقنية</button>
-  <button class="category-button" data-category="التعليم والبحث العلمي" type="button">التعليم والبحث العلمي</button><button class="category-button" data-category="الأمن السيبراني" type="button">الأمن السيبراني</button>
-  <button class="category-button" data-category="الطب والصحة التقنية" type="button">الطب والصحة التقنية</button>
-  <button class="category-button" data-category="القانون والتنظيم التقني" type="button">القانون والتنظيم التقني</button>
+  <button class="category-button category-default active" data-category="" type="button">كل الأخبار</button>
+  <button class="category-button category-ai" data-category="الذكاء الاصطناعي" type="button">الذكاء الاصطناعي</button>
+  <button class="category-button category-media" data-category="الإعلام وصناعة المحتوى" type="button">الإعلام وصناعة المحتوى</button>
+  <button class="category-button category-economy" data-category="الاقتصاد والاستثمار التقني" type="button">الاقتصاد والاستثمار التقني</button>
+  <button class="category-button category-devices" data-category="الأجهزة والصناعات التقنية" type="button">الأجهزة والصناعات التقنية</button>
+  <button class="category-button category-education" data-category="التعليم والبحث العلمي" type="button">التعليم والبحث العلمي</button><button class="category-button category-security" data-category="الأمن السيبراني" type="button">الأمن السيبراني</button>
+  <button class="category-button category-health" data-category="الطب والصحة التقنية" type="button">الطب والصحة التقنية</button>
+  <button class="category-button category-law" data-category="القانون والتنظيم التقني" type="button">القانون والتنظيم التقني</button>
  </nav>
 </aside>
 <section class="featured" id="featured-news" aria-label="أبرز خبر"></section>
