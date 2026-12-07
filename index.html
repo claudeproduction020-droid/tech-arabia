@@ -288,7 +288,11 @@ function createNewsCard(item,featured=false,imageOverride=""){
  image.src=imageOverride||item.image||automaticTechImage(item);
  image.alt=item.title||"";
  image.loading=featured?"eager":"lazy";
- image.onerror=()=>{image.onerror=null;image.src=automaticTechImage(item,image.src);};
+ let imageFallbackStage=0;
+ image.onerror=()=>{
+  if(imageFallbackStage===0){imageFallbackStage=1;image.src=automaticTechImage(item,image.src);return;}
+  image.onerror=null;image.src="/assets/hero-ai.jpg";
+ };
  link.append(image);
  if(featured){
   const shade=document.createElement("div");shade.className="featured-shade";
