@@ -7,7 +7,8 @@ on:
       - "news.json"
       - "sitemap.xml"
       - "scripts/generate_seo_pages.py"
-      - ".github/workflows/validate-seo-pages.yml"\n      - ".github/workflows/sync-seo-pages.yml"
+      - ".github/workflows/validate-seo-pages.yml"
+      - ".github/workflows/sync-seo-pages.yml"
   workflow_dispatch:
 
 permissions:
@@ -30,10 +31,8 @@ jobs:
           python - <<'PY'
           import html
           import json
-          import re
           import xml.etree.ElementTree as ET
           from pathlib import Path
-          from html.parser import HTMLParser
 
           base = "https://tech-arabia-3gd.pages.dev"
           items = json.loads(Path("news.json").read_text(encoding="utf-8"))
