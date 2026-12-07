@@ -82,30 +82,42 @@ DEFAULT_IMAGE = {
 
 
 def ensure_illustrative_image(item):
-    """Fill missing image metadata using the company/topic image library."""
+    """Keep only explicitly licensed source images or Unsplash library images."""
     existing_url = str(item.get("imageUrl") or "").strip()
     existing_alt = str(item.get("imageAlt") or "").strip()
-    if existing_url.startswith("https://") and existing_alt:
-        return "existing"
+    rights_ok = (
+        item.get("imageRightsStatus") == "verified_reuse"
+        and existing_url.startswith("https://")
+        and bool(str(item.get("imageLicense") or "").strip())
+        and bool(str(item.get("imageSourceUrl") or "").startswith("https://"))
+    )
+    unsplash_ok = (
+        existing_url.startswith("https://images.unsplash.com/")
+        and existing_alt
+        and str(item.get("imageCredit") or "").startswith("Unsplash")
+    )
+    if rights_ok:
+        return "licensed_source"
+    if unsplash_ok:
+        item["imageRightsStatus"] = "unsplash_library"
+        return "existing_unsplash"
 
     search_text = " ".join(str(item.get(key) or "") for key in (
         "arabicTitle", "title", "arabicSummary", "summary", "content",
         "sourceName", "category"
     )).casefold()
-
     selected = DEFAULT_IMAGE
     for rule in IMAGE_LIBRARY:
         if any(key in search_text for key in rule["keys"]):
             selected = rule
             break
 
-    if not existing_url.startswith("https://"):
-        item["imageUrl"] = selected["url"]
-        item["imageAlt"] = "صورة توضيحية عن " + selected["label"] + "، وليست صورة للحدث نفسه"
-    elif not existing_alt:
-        item["imageAlt"] = "صورة توضيحية عن " + selected["label"] + "، وليست صورة للحدث نفسه"
-    if not str(item.get("imageCredit") or "").strip():
-        item["imageCredit"] = "Unsplash — صورة توضيحية"
+    item["imageUrl"] = selected["url"]
+    item["imageAlt"] = "صورة توضيحية عن " + selected["label"] + "، وليست صورة للحدث نفسه"
+    item["imageCredit"] = "Unsplash — صورة توضيحية"
+    item["imageRightsStatus"] = "unsplash_library"
+    item.pop("imageLicense", None)
+    item.pop("imageSourceUrl", None)
     return "assigned"
 
 
@@ -177,6 +189,8 @@ def main():
         image_status = ensure_illustrative_image(item)
         if image_status == "assigned":
             print("Assigned an illustrative Unsplash image:", item.get("id", "unknown"), "|", item.get("imageAlt", ""))
+        elif image_status == "licensed_source":
+            print("Using source image with explicit reusable license:", item.get("id", "unknown"), "|", item.get("imageLicense", ""))
 
         arabic_chars = sum("\u0600" <= ch <= "\u06ff" for ch in title)
         valid = (
@@ -219,6 +233,9 @@ def main():
             "imageUrl": item.get("imageUrl", ""),
             "imageAlt": item.get("imageAlt") or title,
             "imageCredit": item.get("imageCredit", ""),
+            "imageRightsStatus": item.get("imageRightsStatus", "unsplash_library"),
+            "imageLicense": item.get("imageLicense", ""),
+            "imageSourceUrl": item.get("imageSourceUrl", ""),
             "published": True,
             "reviewStatus": "published",
         }
