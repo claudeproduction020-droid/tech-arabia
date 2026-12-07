@@ -28,6 +28,7 @@ jobs:
       - name: Validate generated page count, XML, URLs, and SEO metadata
         run: |
           python - <<'PY'
+          import html
           import json
           import re
           import xml.etree.ElementTree as ET
