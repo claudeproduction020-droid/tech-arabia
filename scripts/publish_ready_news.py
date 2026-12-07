@@ -119,6 +119,8 @@ def ensure_illustrative_image(item):
         and str(item.get("imageCredit") or "").startswith("Unsplash")
     )
     if rights_ok:
+        if not existing_alt:
+            item["imageAlt"] = str(item.get("arabicTitle") or item.get("title") or "صورة توضيحية للخبر")
         return "licensed_source"
 
     search_text = " ".join(str(item.get(key) or "") for key in (
@@ -227,6 +229,18 @@ def main():
         text_scope = " ".join([title, summary, category, content])
 
         image_status = ensure_illustrative_image(item)
+        # Image availability must never block publication: enforce a known
+        # HTTPS editorial fallback before evaluating the article's quality.
+        if not str(item.get("imageUrl") or "").startswith("https://"):
+            item["imageUrl"] = DEFAULT_IMAGE["url"]
+            item["imageAlt"] = "صورة توضيحية عن " + DEFAULT_IMAGE["label"] + "، وليست صورة للحدث نفسه"
+            item["imageCredit"] = "Unsplash — صورة توضيحية احتياطية"
+            item["imageRightsStatus"] = "unsplash_library"
+            item.pop("imageLicense", None)
+            item.pop("imageSourceUrl", None)
+            image_status = "assigned"
+        if not str(item.get("imageAlt") or "").strip():
+            item["imageAlt"] = str(item.get("arabicTitle") or item.get("title") or "صورة تقنية توضيحية")
         if image_status == "assigned":
             print("Assigned an illustrative Unsplash image:", item.get("id", "unknown"), "|", item.get("imageAlt", ""))
         elif image_status == "licensed_source":
@@ -248,9 +262,8 @@ def main():
             and 300 <= len(content) <= 7000
             and len(content.split("\n\n")) >= 2
             and bool(TECH.search(text_scope))
-            and bool(str(item.get("imageUrl") or "").strip())
-            and str(item.get("imageUrl") or "").startswith("https://")
-            and bool(str(item.get("imageAlt") or "").strip())
+            # Image URL/metadata are deliberately not editorial rejection criteria.
+            # ensure_illustrative_image() always supplies a fallback image above.
             and not str(item.get("editorialNote") or "").strip()
         )
         if not valid:
