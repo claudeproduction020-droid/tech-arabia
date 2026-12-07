@@ -7,7 +7,7 @@ on:
       - "news.json"
       - "sitemap.xml"
       - "scripts/generate_seo_pages.py"
-      - ".github/workflows/validate-seo-pages.yml"
+      - ".github/workflows/validate-seo-pages.yml"\n      - ".github/workflows/sync-seo-pages.yml"
   workflow_dispatch:
 
 permissions:
