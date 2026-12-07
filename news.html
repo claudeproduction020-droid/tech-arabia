@@ -248,7 +248,7 @@ function render(){
  const h=document.createElement('h2');setEditorialText(h,n.title);
  const p=document.createElement('p');setEditorialText(p,n.summary||'');
  const source=document.createElement('div');source.className='source';setEditorialText(source,'المصدر: '+(n.sourceName||'غير محدد'));
- const a=document.createElement('a');a.className='read';a.href='news-article.html?id='+encodeURIComponent(n.id);a.textContent='اقرأ الخبر ←';
+ const a=document.createElement('a');a.className='read';a.href='/news-pages/'+encodeURIComponent(n.id)+'/';a.textContent='اقرأ الخبر ←';
  card.append(h,p,source,meta,a);box.append(card);
  }
 }

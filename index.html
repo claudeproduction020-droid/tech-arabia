@@ -357,7 +357,7 @@ newsSearch.addEventListener("input",renderNews);
 fetch("/news.json").then(response=>{if(!response.ok)throw new Error("news.json");return response.json();}).then(records=>{
  newsItems=records.filter(item=>item.published===true).sort((a,b)=>{const dateA=Date.parse(a.publishedAt||"");const dateB=Date.parse(b.publishedAt||"");return (Number.isFinite(dateB)?dateB:0)-(Number.isFinite(dateA)?dateA:0);}).map(item=>({
   title:item.title||"خبر تقني",summary:item.summary||"",content:item.content||"",sourceName:item.sourceName||"",image:item.imageUrl||"",category:editorialCategory(item),publishedAt:item.publishedAt||"",
-  url:"news-article.html?id="+encodeURIComponent(item.id)
+  url:"/news-pages/"+encodeURIComponent(item.id)+"/"
  }));
  return fetch("/articles.json").then(response=>{if(!response.ok)throw new Error("articles.json");return response.json();}).then(records=>{
   articleItems=(Array.isArray(records)?records:[]).map(item=>({...item,kind:"article",url:"article.html?id="+encodeURIComponent(item.id)}));

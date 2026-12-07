@@ -1,0 +1,42 @@
+name: Generate and sync static SEO article pages
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "news-pages/**"
+      - "sitemap.xml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-static-seo-pages
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout production
+        uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate static pages and canonical sitemap
+        run: python scripts/generate_seo_pages.py
+      - name: Commit generated article pages when changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news-pages/ sitemap.xml
+          if git diff --cached --quiet; then
+            echo "Static SEO pages and sitemap are already synchronized."
+            exit 0
+          fi
+          git commit -m "Generate static SEO article pages"
+          git push origin main
