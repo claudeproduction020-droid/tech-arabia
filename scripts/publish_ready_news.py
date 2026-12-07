@@ -75,6 +75,20 @@ IMAGE_LIBRARY = [
         "label": "المنصات والخدمات الرقمية"
     },
 ]
+# Brand-identification marks from the Simple Icons CDN. These are used only
+# as small editorial identifiers when a matching company is clearly named;
+# Unsplash remains the fallback for all other stories.
+COMPANY_LOGOS = [
+    {"keys": ("openai", "chatgpt", "gpt-", "sora", "dall-e", "codex"), "url": "https://cdn.simpleicons.org/openai?viewbox=auto", "label": "شعار OpenAI"},
+    {"keys": ("google", "gemini", "deepmind", "youtube"), "url": "https://cdn.simpleicons.org/google?viewbox=auto", "label": "شعار Google"},
+    {"keys": ("microsoft", "copilot", "windows", "azure"), "url": "https://cdn.simpleicons.org/microsoft?viewbox=auto", "label": "شعار Microsoft"},
+    {"keys": ("nvidia",), "url": "https://cdn.simpleicons.org/nvidia?viewbox=auto", "label": "شعار NVIDIA"},
+    {"keys": ("apple", "iphone", "ipad", "macbook"), "url": "https://cdn.simpleicons.org/apple?viewbox=auto", "label": "شعار Apple"},
+    {"keys": ("samsung", "galaxy"), "url": "https://cdn.simpleicons.org/samsung?viewbox=auto", "label": "شعار Samsung"},
+    {"keys": ("meta", "instagram", "facebook", "whatsapp"), "url": "https://cdn.simpleicons.org/meta?viewbox=auto", "label": "شعار Meta"},
+    {"keys": ("amazon", "aws"), "url": "https://cdn.simpleicons.org/amazonaws?viewbox=auto", "label": "شعار Amazon Web Services"},
+]
+
 DEFAULT_IMAGE = {
     "url": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85",
     "label": "التقنيات الرقمية والذكاء الاصطناعي"
@@ -106,6 +120,23 @@ def ensure_illustrative_image(item):
         "arabicTitle", "title", "arabicSummary", "summary", "content",
         "sourceName", "category"
     )).casefold()
+
+    # Priority 2: a recognizable company mark for clearly company-specific news.
+    # Priority 3: the existing topic-matched Unsplash editorial image library.
+    selected_logo = None
+    for rule in COMPANY_LOGOS:
+        if any(key in search_text for key in rule["keys"]):
+            selected_logo = rule
+            break
+    if selected_logo:
+        item["imageUrl"] = selected_logo["url"]
+        item["imageAlt"] = selected_logo["label"] + "، رمز تعريفي للشركة في سياق الخبر"
+        item["imageCredit"] = "Simple Icons CDN"
+        item["imageRightsStatus"] = "brand_identification"
+        item.pop("imageLicense", None)
+        item.pop("imageSourceUrl", None)
+        return "company_logo"
+
     selected = DEFAULT_IMAGE
     for rule in IMAGE_LIBRARY:
         if any(key in search_text for key in rule["keys"]):
@@ -191,6 +222,8 @@ def main():
             print("Assigned an illustrative Unsplash image:", item.get("id", "unknown"), "|", item.get("imageAlt", ""))
         elif image_status == "licensed_source":
             print("Using source image with explicit reusable license:", item.get("id", "unknown"), "|", item.get("imageLicense", ""))
+        elif image_status == "company_logo":
+            print("Assigned company identification mark:", item.get("id", "unknown"), "|", item.get("imageCredit", ""))
 
         arabic_chars = sum("\u0600" <= ch <= "\u06ff" for ch in title)
         valid = (
