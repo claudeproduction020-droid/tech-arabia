@@ -79,7 +79,7 @@ IMAGE_LIBRARY = [
 # as small editorial identifiers when a matching company is clearly named;
 # Unsplash remains the fallback for all other stories.
 COMPANY_LOGOS = [
-    {"keys": ("openai", "chatgpt", "gpt-", "sora", "dall-e", "codex"), "url": "https://cdn.simpleicons.org/openai?viewbox=auto", "label": "شعار OpenAI"},
+    {"keys": ("openai", "chatgpt", "gpt", "sora", "dall-e", "codex"), "url": "https://cdn.simpleicons.org/openai?viewbox=auto", "label": "شعار OpenAI"},
     {"keys": ("google", "gemini", "deepmind", "youtube"), "url": "https://cdn.simpleicons.org/google?viewbox=auto", "label": "شعار Google"},
     {"keys": ("microsoft", "copilot", "windows", "azure"), "url": "https://cdn.simpleicons.org/microsoft?viewbox=auto", "label": "شعار Microsoft"},
     {"keys": ("nvidia",), "url": "https://cdn.simpleicons.org/nvidia?viewbox=auto", "label": "شعار NVIDIA"},
@@ -93,6 +93,14 @@ DEFAULT_IMAGE = {
     "url": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85",
     "label": "التقنيات الرقمية والذكاء الاصطناعي"
 }
+
+
+def matches_brand_term(text, term):
+    """Match Latin brand names as whole tokens; Arabic terms use substring matching."""
+    if re.fullmatch(r"[a-z0-9][a-z0-9 .+\\-]*", term):
+        pattern = r"(?<![a-z0-9])" + re.escape(term).replace(r"\\ ", r"\\s+") + r"(?![a-z0-9])"
+        return re.search(pattern, text, flags=re.I) is not None
+    return term in text
 
 
 def ensure_illustrative_image(item):
@@ -125,7 +133,7 @@ def ensure_illustrative_image(item):
     # Priority 3: the existing topic-matched Unsplash editorial image library.
     selected_logo = None
     for rule in COMPANY_LOGOS:
-        if any(key in search_text for key in rule["keys"]):
+        if any(matches_brand_term(search_text, key) for key in rule["keys"]):
             selected_logo = rule
             break
     if selected_logo:
