@@ -83,16 +83,20 @@ jobs:
       - name: Automatically publish only drafts that pass every quality gate
         run: python scripts/publish_ready_news.py
 
-      - name: Save approved articles to production
+      - name: Generate crawlable static article pages and sitemap
+        working-directory: production
+        run: python scripts/generate_seo_pages.py
+
+      - name: Save approved articles and SEO pages to production
         working-directory: production
         run: |
-          if git diff --quiet -- news.json sitemap.xml; then
-            echo "No automatically approved articles to publish."
+          if git diff --quiet -- news.json sitemap.xml news-pages/; then
+            echo "No news or SEO page changes to publish."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news.json sitemap.xml
+          git add news.json sitemap.xml news-pages/
           git commit -m "Automatically publish quality-approved technology news"
           git push origin main
 
