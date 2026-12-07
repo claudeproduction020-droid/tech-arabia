@@ -1,0 +1,71 @@
+name: Validate SEO article generator
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "news.json"
+      - "sitemap.xml"
+      - "scripts/generate_seo_pages.py"
+      - ".github/workflows/validate-seo-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout pull request branch
+        uses: actions/checkout@v5
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate static article pages
+        run: python scripts/generate_seo_pages.py
+      - name: Validate generated page count, XML, URLs, and SEO metadata
+        run: |
+          python - <<'PY'
+          import json
+          import re
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          from html.parser import HTMLParser
+
+          base = "https://tech-arabia-3gd.pages.dev"
+          items = json.loads(Path("news.json").read_text(encoding="utf-8"))
+          published = [x for x in items if x.get("published") is True]
+          ids = [str(x.get("id", "")).strip() for x in published]
+          assert len(ids) == len(set(ids)), "Duplicate published IDs in news.json"
+          assert all(ids), "Published item missing ID"
+
+          sitemap = ET.parse("sitemap.xml")
+          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          urls = [n.findtext("sm:loc", namespaces=ns) for n in sitemap.findall("sm:url", ns)]
+          assert len(urls) == len(set(urls)), "Duplicate loc values in sitemap"
+          expected = {f"{base}/news-pages/{i}/" for i in ids}
+          actual = set(urls)
+          missing = expected - actual
+          assert not missing, f"Published news missing from sitemap: {len(missing)}"
+          assert not any("/news-article.html?id=" in u for u in urls), "Legacy query article URLs remain"
+          assert all(u.startswith(base + "/") for u in urls), "Unexpected sitemap host"
+
+          pages = list(Path("news-pages").glob("*/index.html"))
+          assert len(pages) == len(published), f"Generated {len(pages)} pages for {len(published)} published news"
+          for item in published:
+              page = Path("news-pages") / str(item["id"]) / "index.html"
+              assert page.is_file(), f"Missing page: {page}"
+              text = page.read_text(encoding="utf-8")
+              title = str(item.get("title") or "خبر تقني")
+              assert f"<title>{title} | تكنولوجيا</title>" in text, f"Missing title: {page}"
+              assert 'name="description"' in text, f"Missing description: {page}"
+              assert 'rel="canonical"' in text, f"Missing canonical: {page}"
+              assert 'property="og:image"' in text, f"Missing OG image: {page}"
+              assert 'application/ld+json' in text and '"@type": "NewsArticle"' in text, f"Missing NewsArticle schema: {page}"
+              assert 'name="robots" content="index,follow' in text, f"Missing index directive: {page}"
+          print(f"PASS: {len(published)} published articles => {len(pages)} static pages")
+          print(f"PASS: sitemap XML parsed; {len(urls)} unique URLs; all news pages included")
+          print("PASS: each generated article has title, description, canonical, OG image, NewsArticle JSON-LD, and index/follow")
+          PY
