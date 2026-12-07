@@ -31,6 +31,7 @@ class ArticleParser(HTMLParser):
         self.blocks = []
         self.image_candidates = []
         self.image_alt = ""
+        self.image_license = ""
 
     def handle_starttag(self, tag, attrs):
         tag = tag.lower()
@@ -42,6 +43,8 @@ class ArticleParser(HTMLParser):
                 self.image_candidates.append(value)
             if key in ("og:image:alt", "twitter:image:alt") and value and not self.image_alt:
                 self.image_alt = value
+            if key in ("og:image:license", "image:license", "media:license") and value and not self.image_license:
+                self.image_license = value
         elif tag == "link" and "image_src" in (attrs.get("rel") or "").lower().split():
             value = (attrs.get("href") or "").strip()
             if value:
@@ -77,7 +80,7 @@ class ArticleParser(HTMLParser):
 
 def extract_article_data(url):
     if not url.startswith("https://"):
-        return "", "", ""
+        return "", "", "", ""
     req = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0 (compatible; TechArabiaEditorialBot/1.0)",
         "Accept": "text/html,application/xhtml+xml"
@@ -85,17 +88,17 @@ def extract_article_data(url):
     try:
         with urllib.request.urlopen(req, timeout=18) as response:
             if "html" not in response.headers.get("Content-Type", "").lower():
-                return "", "", ""
+                return "", "", "", ""
             raw = response.read(1_500_000)
             charset = response.headers.get_content_charset() or "utf-8"
         html = raw.decode(charset, errors="replace")
     except (urllib.error.URLError, TimeoutError, OSError, UnicodeError):
-        return "", "", ""
+        return "", "", "", ""
     parser = ArticleParser()
     try:
         parser.feed(html)
     except Exception:
-        return "", "", ""
+        return "", "", "", ""
     seen, blocks = set(), []
     for block in parser.blocks:
         key = block.casefold()
@@ -108,7 +111,22 @@ def extract_article_data(url):
         if candidate.startswith("https://"):
             image_url = candidate
             break
-    return "\n\n".join(blocks)[:14000], image_url, parser.image_alt
+    return "\n\n".join(blocks)[:14000], image_url, parser.image_alt, parser.image_license
+
+
+def reusable_image_license(value):
+    """Accept only explicit, image-specific permissive licenses; otherwise reject."""
+    license_text = str(value or "").strip().lower()
+    if not license_text:
+        return False
+    normalized = license_text.replace("_", "-").replace(" ", "")
+    allowed = (
+        "creativecommons.org/publicdomain/zero/",
+        "creativecommons.org/licenses/by/",
+        "creativecommons.org/licenses/by-sa/",
+        "creativecommons.org/publicdomain/mark/",
+    )
+    return any(token in normalized for token in allowed)
 
 
 def generate(api_key, item, source_text):
@@ -238,18 +256,26 @@ def main():
     completed = 0
     for item in candidates:
         item["sourceFetchAttempts"] = int(item.get("sourceFetchAttempts", 0)) + 1
-        source_text, article_image_url, article_image_alt = extract_article_data(item["sourceUrl"])
-        # Prefer the image embedded in the original article page; if unavailable,
-        # retain an image advertised by the source's RSS/Atom entry.
-        source_image = article_image_url or str(item.get("sourceImageUrl") or "").strip()
-        if source_image.startswith("https://"):
-            item["imageUrl"] = source_image
+        source_text, article_image_url, article_image_alt, article_image_license = extract_article_data(item["sourceUrl"])
+        # Do not reuse article images unless the page explicitly declares an
+        # image-specific permissive license. RSS image URLs alone are not proof.
+        if article_image_url.startswith("https://") and reusable_image_license(article_image_license):
+            item["imageUrl"] = article_image_url
             item["imageAlt"] = (
                 article_image_alt or item.get("arabicTitle") or item.get("title") or
-                "الصورة الأصلية المنشورة مع الخبر"
+                "صورة منشورة بترخيص يسمح بإعادة الاستخدام"
             )
             item["imageCredit"] = item.get("sourceName", "المصدر الأصلي")
-            print("Found an image from the original article/feed:", item.get("id", "unknown"))
+            item["imageRightsStatus"] = "verified_reuse"
+            item["imageLicense"] = article_image_license
+            item["imageSourceUrl"] = item.get("sourceUrl", "")
+            print("Using explicitly licensed source image:", item.get("id", "unknown"))
+        else:
+            # Remove any legacy/unverified image left in the draft queue.
+            for key in ("imageUrl", "imageAlt", "imageCredit", "imageRightsStatus", "imageLicense", "imageSourceUrl"):
+                item.pop(key, None)
+            if article_image_url:
+                print("Ignoring source image: no explicit reusable image license:", item.get("id", "unknown"))
         if len(source_text) < MIN_SOURCE_CHARS:
             item["aiStatus"] = "needs_source_content"
             item["editorialNote"] = (
