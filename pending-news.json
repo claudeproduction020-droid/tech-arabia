@@ -26,6 +26,49 @@
     "publishedToProductionAt": "2026-12-07T04:31:06.092174Z"
   },
   {
+    "id": "draft-2a85c7e34ed3dd7f",
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-06T21:42:49Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-07T10:33:10.156164Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  },
+  {
+    "id": "draft-5a04c1dedaceb89b",
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-06T20:29:22Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+    "content": "ظهر المدعي العام الأمريكي Todd Blanche في عدة برامج إخبارية يوم الأحد ليصرح بأنه لم يرى أي دليل على ارتكاب شركة NVIDIA لأي جرائم. وقال Blanche في برنامج Meet the Press إنه لا يوجد دليل على انتهاك القوانين الجنائية، مشيراً إلى أنهم يعتبرون الشركة مواطناً صالحاً للشركات.\n\nتأتي هذه التعليقات بعد ظهور Jensen Huang الرئيس التنفيذي لشركة NVIDIA أمام مجلس النواب والشيوخ هذا الأسبوع، حيث تعرض لانتقادات من رؤساء اللجان في مجلس النواب بسبب الإهمال المتعمد لدوره في الأمن القومي، بينما اقترحت السيناتور Elizabeth Warren أن Huang كذب على الكونغرس وينبغي مقاضاته.\n\nذكر Blanche، الذي عمل سابقاً محامياً دفاعياً لحليف Huang المدعو Donald Trump، أنه بناءً على مشاهدة جلسة الاستماع فإنه لا يعتقد أن NVIDIA أو Huang قد خرقا أي قوانين. وأضاف أن وزارة العدل تجري تحقيقات متعددة للإجابة عن كيفية وصول هذه الخوادم إلى الصين، مشيراً إلى أن ذلك يتطلب الكذب على NVIDIA وفقاً لرؤيته. وفيما يتعلق بـ Alice Huang التنفيذية في Megaspeed التي اعترف Jensen Huang بإقامته علاقة معها، قال Blanche في برنامج Face the Nation إنه لا يعلم حتى إن كانت جاسوسة.",
+    "published": true,
+    "reviewStatus": "published",
+    "collectedAt": "2026-12-07T10:33:10.156164Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "المدعي العام الأمريكي يرى عدم وجود أدلة على ارتكاب NVIDIA أي جرائم",
+    "arabicSummary": "أكد المدعي العام الأمريكي Todd Blanche عدم توفر أي أدلة على انتهاك شركة NVIDIA للقوانين الجنائية. وجاءت تصريحاته عقب جلسات استماع لمديرها التنفيذيJensen Huang في الكونغرس.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "published_automatically",
+    "aiModel": "gemini-3.5-flash-lite",
+    "imageUrl": "https://cdn.simpleicons.org/nvidia?viewbox=auto",
+    "imageAlt": "شعار NVIDIA، رمز تعريفي للشركة في سياق الخبر",
+    "imageCredit": "Simple Icons CDN",
+    "imageRightsStatus": "brand_identification",
+    "publishedToProductionAt": "2026-12-07T10:33:31.103236Z"
+  },
+  {
     "id": "draft-2d5f451276cd678e",
     "title": "Apple could build an App Store for AI agents",
     "category": "الذكاء الاصطناعي",
@@ -816,7 +859,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-06T23:18:34.636548Z"
+    "collectedAt": "2026-12-06T23:18:34.636548Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-a7d57ed2c9a2b2c8",
@@ -830,7 +876,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-06T23:18:34.636548Z"
+    "collectedAt": "2026-12-06T23:18:34.636548Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-458d16cbba8b2a9d",
@@ -892,7 +941,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-07T07:50:53.906782Z"
+    "collectedAt": "2026-12-07T07:50:53.906782Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-3a9595ec72d2a84a",
@@ -967,6 +1019,20 @@
     "collectedAt": "2026-12-07T01:29:32.395644Z"
   },
   {
+    "id": "draft-6c88cc0705e85188",
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-03T19:52:11Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-07T10:33:10.156164Z"
+  },
+  {
     "id": "draft-419f1e991c7ed753",
     "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
     "category": "أجهزة وتقنيات",
@@ -1013,6 +1079,34 @@
     "arabicSummary": "أضافت Google إمكانية تغيير تعليمات النظام والأدوات خلال المحادثة عبر Interactions API، مع الحفاظ على ذاكرة التخزين المؤقت للموجّه، لتسهيل تكيّف الوكلاء مع القواعد والصلاحيات المتغيرة.",
     "editorialNote": "تمت مراجعة المسودة مقابل إعلان Google الرسمي المنشور في 3 ديسمبر 2026. أُبقيت حالة الخبر pending ولم يُقبل أو يُنشر. ينبغي الحفاظ على وصف الميزة بأنها معاينة عامة، والتنبيه إلى أن تحديث الأدوات يدعم حاليًا أدوات الدوال فقط ولا يشمل MCP. وافق المستخدم صراحة على النص بتاريخ 5 ديسمبر 2026؛ الاعتماد لا يعني النشر. تم نشر الخبر على الموقع بعد موافقة المستخدم بتاريخ 5 ديسمبر 2026.",
     "editorialFlags": []
+  },
+  {
+    "id": "draft-3536a8cadcdfd28c",
+    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+    "category": "أجهزة وتقنيات",
+    "publishedAt": "2026-12-03T17:43:50Z",
+    "sourceName": "NVIDIA",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+    "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, […]",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-07T10:33:10.156164Z"
+  },
+  {
+    "id": "draft-99b5421dfae28939",
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-03T17:36:34Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-07T10:33:10.156164Z"
   },
   {
     "id": "draft-d6b6a32a1b442e60",
