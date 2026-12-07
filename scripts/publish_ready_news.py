@@ -120,9 +120,6 @@ def ensure_illustrative_image(item):
     )
     if rights_ok:
         return "licensed_source"
-    if unsplash_ok:
-        item["imageRightsStatus"] = "unsplash_library"
-        return "existing_unsplash"
 
     search_text = " ".join(str(item.get(key) or "") for key in (
         "arabicTitle", "title", "arabicSummary", "summary", "content",
@@ -144,6 +141,10 @@ def ensure_illustrative_image(item):
         item.pop("imageLicense", None)
         item.pop("imageSourceUrl", None)
         return "company_logo"
+
+    if unsplash_ok:
+        item["imageRightsStatus"] = "unsplash_library"
+        return "existing_unsplash"
 
     selected = DEFAULT_IMAGE
     for rule in IMAGE_LIBRARY:
