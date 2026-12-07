@@ -717,30 +717,6 @@
     "publishedToProductionAt": "2026-12-07T04:31:06.092174Z"
   },
   {
-    "id": "draft-070c60c7599b03f5",
-    "title": "There are too many yearly app recaps",
-    "category": "أجهزة وتقنيات",
-    "publishedAt": "2026-12-04T19:13:43Z",
-    "sourceName": "The Verge Technology",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-    "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't […]",
-    "content": "تسعى المزيد من التطبيقات اليوم لتحقيق انتشار واسع عبر تقديم ملخصات خاصة بنهاية العام، رغم أن ذلك قد يأتي بنتائج عكسية. ورغم أن الكثيرين يربطون هذه الموضة بمنصة Spotify، إلا أن البداية الفعلية تعود إلى Facebook الذي أطلق ميزة Year in Review في عام 2012، ثم تلتها خطوة Spotify التي أطلقت ميزة Year in Music في عام 2015 قبل أن تعيد تسميتها إلى Wrapped في عام 2016. تحولت ميزة Spotify Wrapped إلى حملة تسويقية كبرى دفعت العديد من منصات بث الموسيقى الأخرى مثل Apple Music وYouTube Music وAmazon Music وSoundCloud لتقديم ملخصات مماثلة.\n\nلم تقتصر هذه الموضة على الموسيقى، بل امتدت لتشمل منصات ألعاب مثل Nintendo وPlayStation وXbox وSteam، إضافة إلى تطبيقات أخرى مثل Duolingo وتطبيق Wikipedia وOpenAI الذي أطلق ميزة تعتمد على الذكاء الاصطناعي لتقديم فن البكسل للمواضيع التي بحث عنها المستخدم. ومع تنافس هذه المنصات لجذب انتباه المستخدمين، لجأت إلى أساليب إبداعية متنوعة لعرض الملخصات السنوية، حيث قدمت منصات مثل Amazon Music وYouTube وApple Music أساليب عرض مبتكرة هذا العام.\n\nفي المقابل، بدأت هذه الموضة تمتد إلى منصات وخدمات قد لا تكون ملائمة لها، مثل تطبيقات الوجبات السريعة مثل Dunkin وChipotle، إضافة إلى LinkedIn وTinder، مما قد يذكر المستخدمين بشكل مزعج بحجم الأموال التي ينفقونها أو تفاصيل تتبع بياناتهم. ومع قيام العديد من التطبيقات بتوفير ملخصات طوال العام مثل لوحة بيانات All Time من Apple Music، تفقد الملخصات السنوية رونقها، لتثبت التجارب أن ليس كل شيء يستحق عرضاً تسليطياً للضوء.",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-06T23:18:34.636548Z",
-    "sourceFetchAttempts": 1,
-    "arabicTitle": "الكثير من ملخصات التطبيقات السنوية",
-    "arabicSummary": "تسعى المزيد من التطبيقات والمنصات لتقديم ملخصات سنوية لنشاط المستخدمين تقليداً لنجاح Spotify Wrapped. ورغم شعبية هذه الخاصية، إلا أن امتدادها لتطبيقات غير مناسبة قد يؤدي إلى نتائج عكسية.",
-    "editorialNote": "",
-    "editorialFlags": [
-      "بيانات RSS قد تكون ترويجية أو وصف صورة"
-    ],
-    "aiStatus": "needs_editor_review",
-    "aiModel": "gemini-3.5-flash-lite",
-    "reviewFlaggedAt": "2026-12-07T04:31:06.092174Z"
-  },
-  {
     "id": "draft-d62c8719f3858e8c",
     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
     "category": "الذكاء الاصطناعي",
