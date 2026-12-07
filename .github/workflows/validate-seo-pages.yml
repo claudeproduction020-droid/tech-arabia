@@ -59,7 +59,7 @@ jobs:
               assert page.is_file(), f"Missing page: {page}"
               text = page.read_text(encoding="utf-8")
               title = str(item.get("title") or "خبر تقني")
-              assert f"<title>{title} | تكنولوجيا</title>" in text, f"Missing title: {page}"
+              assert f"<title>{html.escape(title, quote=True)} | تكنولوجيا</title>" in text, f"Missing title: {page}"
               assert 'name="description"' in text, f"Missing description: {page}"
               assert 'rel="canonical"' in text, f"Missing canonical: {page}"
               assert 'property="og:image"' in text, f"Missing OG image: {page}"
