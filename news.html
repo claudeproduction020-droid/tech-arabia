@@ -240,7 +240,7 @@ function render(){
  }
  items.sort((a,b)=>{const dateA=Date.parse(a.publishedAt||"");const dateB=Date.parse(b.publishedAt||"");return (Number.isFinite(dateB)?dateB:0)-(Number.isFinite(dateA)?dateA:0);});
  for(const n of items){const card=document.createElement('article');card.className='item';
- const img=document.createElement('img');img.className='item-image';img.src=n.imageUrl&&/^https:\/\//.test(n.imageUrl)?n.imageUrl:automaticTechImage(n);img.alt=n.imageAlt||n.title||'صورة تقنية للخبر';img.loading='lazy';img.decoding='async';img.onerror=()=>{img.onerror=null;img.src=automaticTechImage(n);};card.append(img);
+ const img=document.createElement('img');img.className='item-image';img.src=n.imageUrl&&/^https:\/\//.test(n.imageUrl)?n.imageUrl:automaticTechImage(n);img.alt=n.imageAlt||n.title||'صورة تقنية للخبر';img.loading='lazy';img.decoding='async';let imageFallbackStage=0;img.onerror=()=>{if(imageFallbackStage===0){imageFallbackStage=1;img.src=automaticTechImage(n);return;}img.onerror=null;img.src='/assets/hero-ai.jpg';};card.append(img);
  const meta=document.createElement('div');meta.className='meta';
  const cat=document.createElement('span');cat.className='category news-category-badge';cat.textContent=editorialCategory(n);
  const date=document.createElement('time');date.dateTime=n.publishedAt;date.textContent=dateLabel(n.publishedAt);
