@@ -18,6 +18,24 @@
     "reviewStatus": "published"
   },
   {
+    "id": "draft-5a04c1dedaceb89b",
+    "title": "المدعي العام الأمريكي يرى عدم وجود أدلة على ارتكاب NVIDIA أي جرائم",
+    "summary": "أكد المدعي العام الأمريكي Todd Blanche عدم توفر أي أدلة على انتهاك شركة NVIDIA للقوانين الجنائية. وجاءت تصريحاته عقب جلسات استماع لمديرها التنفيذيJensen Huang في الكونغرس.",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-06T20:29:22Z",
+    "sourceName": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "content": "ظهر المدعي العام الأمريكي Todd Blanche في عدة برامج إخبارية يوم الأحد ليصرح بأنه لم يرى أي دليل على ارتكاب شركة NVIDIA لأي جرائم. وقال Blanche في برنامج Meet the Press إنه لا يوجد دليل على انتهاك القوانين الجنائية، مشيراً إلى أنهم يعتبرون الشركة مواطناً صالحاً للشركات.\n\nتأتي هذه التعليقات بعد ظهور Jensen Huang الرئيس التنفيذي لشركة NVIDIA أمام مجلس النواب والشيوخ هذا الأسبوع، حيث تعرض لانتقادات من رؤساء اللجان في مجلس النواب بسبب الإهمال المتعمد لدوره في الأمن القومي، بينما اقترحت السيناتور Elizabeth Warren أن Huang كذب على الكونغرس وينبغي مقاضاته.\n\nذكر Blanche، الذي عمل سابقاً محامياً دفاعياً لحليف Huang المدعو Donald Trump، أنه بناءً على مشاهدة جلسة الاستماع فإنه لا يعتقد أن NVIDIA أو Huang قد خرقا أي قوانين. وأضاف أن وزارة العدل تجري تحقيقات متعددة للإجابة عن كيفية وصول هذه الخوادم إلى الصين، مشيراً إلى أن ذلك يتطلب الكذب على NVIDIA وفقاً لرؤيته. وفيما يتعلق بـ Alice Huang التنفيذية في Megaspeed التي اعترف Jensen Huang بإقامته علاقة معها، قال Blanche في برنامج Face the Nation إنه لا يعلم حتى إن كانت جاسوسة.",
+    "imageUrl": "https://cdn.simpleicons.org/nvidia?viewbox=auto",
+    "imageAlt": "شعار NVIDIA، رمز تعريفي للشركة في سياق الخبر",
+    "imageCredit": "Simple Icons CDN",
+    "imageRightsStatus": "brand_identification",
+    "imageLicense": "",
+    "imageSourceUrl": "",
+    "published": true,
+    "reviewStatus": "published"
+  },
+  {
     "id": "draft-2d5f451276cd678e",
     "title": "Apple قد تنشئ متجر تطبيقات لوكلاء الذكاء الاصطناعي",
     "summary": "تشير تقارير إلى أن Apple تعمل على تحويل Siri إلى chatbot ذكي وتدرس خيارات تشمل إنشاء متجر تطبيقات أو دمج وكلاء الذكاء الاصطناعي مع التطبيقات. يرى البعض أن هذا النهج قد يفتقر إلى الرؤية المستقبلية مقارنة بالاعتماد الكامل على وكلاء الذكاء الاصطناعي.",
