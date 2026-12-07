@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths-ignore:
-      - "news-pages/**"
+      - "news-pages/**"\n      - "sitemap.xml"
   workflow_dispatch:
 
 permissions:
