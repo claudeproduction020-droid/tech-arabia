@@ -79,10 +79,27 @@ jobs:
               raise SystemExit("A valid original HTTPS source is required.")
           image_url = str(draft.get("imageUrl") or "").strip()
           image_alt = str(draft.get("imageAlt") or "").strip()
-          if not image_url.startswith("https://"):
-              raise SystemExit("Publication blocked: every news item must have a valid HTTPS image URL.")
+          # Automatically add a suitable Unsplash editorial cover when the draft
+          # has no image or contains a company logo instead of a news illustration.
+          if not image_url.startswith("https://") or "simpleicons.org" in image_url.lower():
+              topic = " ".join(str(draft.get(k) or "") for k in ("arabicTitle", "title", "arabicSummary", "summary", "content", "category", "sourceName")).lower()
+              image_options = [
+                  (("security", "cyber", "privacy", "أمن", "سيبراني", "خصوصية"), "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85", "الأمن السيبراني وحماية البيانات"),
+                  (("chip", "gpu", "processor", "semiconductor", "nvidia", "رقائق", "معالج"), "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85", "الشرائح الإلكترونية ومعالجات الحاسوب"),
+                  (("cloud", "aws", "amazon", "data center", "سحابة", "مركز بيانات"), "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85", "الحوسبة السحابية ومراكز البيانات"),
+                  (("robot", "robotics", "روبوت"), "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1200&q=85", "الروبوتات والتقنيات المتقدمة"),
+                  (("phone", "iphone", "smartphone", "samsung", "هاتف", "جهاز"), "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85", "الأجهزة الإلكترونية والهواتف الذكية"),
+                  (("ai", "artificial intelligence", "openai", "chatgpt", "gemini", "gpt", "claude", "ذكاء اصطناعي"), "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85", "الذكاء الاصطناعي وتطبيقاته"),
+              ]
+              selected = next((entry for entry in image_options if any(key in topic for key in entry[0])), image_options[-1])
+              image_url = selected[1]
+              image_alt = "صورة توضيحية عن " + selected[2] + "، وليست صورة للحدث نفسه"
+              draft["imageUrl"] = image_url
+              draft["imageAlt"] = image_alt
+              draft["imageCredit"] = "Unsplash — صورة توضيحية"
           if len(image_alt) < 5:
-              raise SystemExit("Publication blocked: every news image must have descriptive alt text.")
+              image_alt = title
+              draft["imageAlt"] = image_alt
           news = json.loads(Path("production/news.json").read_text(encoding="utf-8"))
           if any(n.get("id") == draft["id"] for n in news):
               raise SystemExit("This ID already exists in production news.")
@@ -155,10 +172,27 @@ jobs:
               raise SystemExit("A valid original HTTPS source is required.")
           image_url = str(draft.get("imageUrl") or "").strip()
           image_alt = str(draft.get("imageAlt") or "").strip()
-          if not image_url.startswith("https://"):
-              raise SystemExit("Publication blocked: every news item must have a valid HTTPS image URL.")
+          # Automatically add a suitable Unsplash editorial cover when the draft
+          # has no image or contains a company logo instead of a news illustration.
+          if not image_url.startswith("https://") or "simpleicons.org" in image_url.lower():
+              topic = " ".join(str(draft.get(k) or "") for k in ("arabicTitle", "title", "arabicSummary", "summary", "content", "category", "sourceName")).lower()
+              image_options = [
+                  (("security", "cyber", "privacy", "أمن", "سيبراني", "خصوصية"), "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85", "الأمن السيبراني وحماية البيانات"),
+                  (("chip", "gpu", "processor", "semiconductor", "nvidia", "رقائق", "معالج"), "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85", "الشرائح الإلكترونية ومعالجات الحاسوب"),
+                  (("cloud", "aws", "amazon", "data center", "سحابة", "مركز بيانات"), "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85", "الحوسبة السحابية ومراكز البيانات"),
+                  (("robot", "robotics", "روبوت"), "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1200&q=85", "الروبوتات والتقنيات المتقدمة"),
+                  (("phone", "iphone", "smartphone", "samsung", "هاتف", "جهاز"), "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85", "الأجهزة الإلكترونية والهواتف الذكية"),
+                  (("ai", "artificial intelligence", "openai", "chatgpt", "gemini", "gpt", "claude", "ذكاء اصطناعي"), "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85", "الذكاء الاصطناعي وتطبيقاته"),
+              ]
+              selected = next((entry for entry in image_options if any(key in topic for key in entry[0])), image_options[-1])
+              image_url = selected[1]
+              image_alt = "صورة توضيحية عن " + selected[2] + "، وليست صورة للحدث نفسه"
+              draft["imageUrl"] = image_url
+              draft["imageAlt"] = image_alt
+              draft["imageCredit"] = "Unsplash — صورة توضيحية"
           if len(image_alt) < 5:
-              raise SystemExit("Publication blocked: every news image must have descriptive alt text.")
+              image_alt = title
+              draft["imageAlt"] = image_alt
           path = Path("production/news.json")
           news = json.loads(path.read_text(encoding="utf-8"))
           if any(n.get("id") == draft["id"] for n in news):
