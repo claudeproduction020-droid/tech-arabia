@@ -128,22 +128,10 @@ def ensure_illustrative_image(item):
         "sourceName", "category"
     )).casefold()
 
-    # Priority 2: a recognizable company mark for clearly company-specific news.
-    # Priority 3: the existing topic-matched Unsplash editorial image library.
-    selected_logo = None
-    for rule in COMPANY_LOGOS:
-        if any(matches_brand_term(search_text, key) for key in rule["keys"]):
-            selected_logo = rule
-            break
-    if selected_logo:
-        item["imageUrl"] = selected_logo["url"]
-        item["imageAlt"] = selected_logo["label"] + "، رمز تعريفي للشركة في سياق الخبر"
-        item["imageCredit"] = "Simple Icons CDN"
-        item["imageRightsStatus"] = "brand_identification"
-        item.pop("imageLicense", None)
-        item.pop("imageSourceUrl", None)
-        return "company_logo"
-
+    # Prefer a topic-matched editorial photograph over company logos.
+    # Company marks are poor cover images and often render as tiny/blank previews
+    # when shared on social networks. Use a licensed source photo only when
+    # its reuse rights were explicitly verified; otherwise choose Unsplash.
     if unsplash_ok:
         item["imageRightsStatus"] = "unsplash_library"
         return "existing_unsplash"
