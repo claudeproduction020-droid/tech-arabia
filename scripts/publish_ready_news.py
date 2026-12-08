@@ -236,6 +236,23 @@ def main():
         elif image_status == "company_logo":
             print("Assigned company identification mark:", item.get("id", "unknown"), "|", item.get("imageCredit", ""))
 
+        # Editorial language guard: catch known translation artifacts and malformed
+        # mixed Arabic/English phrasing before automatic publication. This is a
+        # safety net, not a substitute for human-quality proofreading.
+        editorial_checks = [
+            (r"يتكرر نفيه للذاكرة والمعرفة", "عنوان غير واضح: أعد صياغته حول مضمون الشهادة"),
+            (r"للاستتحاق|استتحاق", "خطأ إملائي محتمل؛ راجع الكلمة بحسب السياق"),
+            (r"السغافورية", "راجع الصياغة: السنغافورية"),
+            (r"لـ?CEO|ل\\s*CEO", "استبدل CEO بمسمى عربي مناسب مثل الرئيس التنفيذي"),
+            (r"تخلف رسمياً موقع|تحقق نشطاً|توجه انتقادات لإدارتها العليا", "صياغة عربية غير طبيعية أو عنوان غير مطابق للمضمون؛ راجع المصدر وأعد التحرير"),
+        ]
+        editorial_issues = [
+            message for pattern, message in editorial_checks
+            if re.search(pattern, " ".join([title, summary, content]), flags=re.I)
+        ]
+        if editorial_issues:
+            item["editorialNote"] = "مراجعة تحريرية لازمة: " + "؛ ".join(editorial_issues)
+
         arabic_chars = sum("\u0600" <= ch <= "\u06ff" for ch in title)
         valid = (
             bool(item.get("id")) and str(item.get("id")) not in known_ids
