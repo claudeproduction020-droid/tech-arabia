@@ -193,7 +193,7 @@ def main():
                 "deletedAt": now.isoformat().replace("+00:00", "Z"),
             }
             with REVIEW_LOG.open("a", encoding="utf-8") as log:
-                log.write(json.dumps(record, ensure_ascii=False) + "\\n")
+                log.write(json.dumps(record, ensure_ascii=False) + "\n")
             deleted += 1
             print("DELETED AFTER 20-HOUR DRAFT RETENTION:", item.get("id", "unknown"))
         else:
