@@ -172,29 +172,30 @@ def main():
     published = []
     rejected = 0
     deleted = 0
-    review_cutoff = now - timedelta(hours=20)
+    draft_cutoff = now - timedelta(hours=20)
     retained = []
     for item in queue:
-        if item.get("aiStatus") == "needs_editor_review" and item.get("published") is not True:
-            flagged_at = parse_date(item.get("reviewFlaggedAt"))
-            if flagged_at is None:
-                item["reviewFlaggedAt"] = now.isoformat().replace("+00:00", "Z")
-                retained.append(item)
-            elif flagged_at <= review_cutoff:
-                record = {
-                    "id": item.get("id", "unknown"),
-                    "title": item.get("arabicTitle") or item.get("title") or "",
-                    "sourceName": item.get("sourceName") or "",
-                    "reason": "needs_editor_review تجاوزت مهلة الاحتفاظ البالغة 20 ساعة",
-                    "reviewFlaggedAt": item.get("reviewFlaggedAt"),
-                    "deletedAt": now.isoformat().replace("+00:00", "Z"),
-                }
-                with REVIEW_LOG.open("a", encoding="utf-8") as log:
-                    log.write(json.dumps(record, ensure_ascii=False) + "\n")
-                deleted += 1
-                print("DELETED AFTER 20-HOUR REVIEW WINDOW:", item.get("id", "unknown"))
-            else:
-                retained.append(item)
+        if item.get("published") is True:
+            retained.append(item)
+            continue
+        # Keep every unpublished draft for up to 20 hours from collection.
+        # Missing collection timestamps use reviewFlaggedAt; unknown-age drafts
+        # are retained rather than deleted by guesswork.
+        created_at = parse_date(item.get("collectedAt") or item.get("reviewFlaggedAt"))
+        if created_at is not None and created_at <= draft_cutoff:
+            record = {
+                "id": item.get("id", "unknown"),
+                "title": item.get("arabicTitle") or item.get("title") or "",
+                "sourceName": item.get("sourceName") or "",
+                "reason": "مسودة غير منشورة تجاوزت مهلة الاحتفاظ البالغة 20 ساعة",
+                "collectedAt": item.get("collectedAt"),
+                "reviewFlaggedAt": item.get("reviewFlaggedAt"),
+                "deletedAt": now.isoformat().replace("+00:00", "Z"),
+            }
+            with REVIEW_LOG.open("a", encoding="utf-8") as log:
+                log.write(json.dumps(record, ensure_ascii=False) + "\\n")
+            deleted += 1
+            print("DELETED AFTER 20-HOUR DRAFT RETENTION:", item.get("id", "unknown"))
         else:
             retained.append(item)
     queue = retained
