@@ -172,7 +172,7 @@ def main():
     published = []
     rejected = 0
     deleted = 0
-    review_cutoff = now - timedelta(hours=10)
+    review_cutoff = now - timedelta(hours=20)
     retained = []
     for item in queue:
         if item.get("aiStatus") == "needs_editor_review" and item.get("published") is not True:
@@ -185,14 +185,14 @@ def main():
                     "id": item.get("id", "unknown"),
                     "title": item.get("arabicTitle") or item.get("title") or "",
                     "sourceName": item.get("sourceName") or "",
-                    "reason": "needs_editor_review تجاوزت مهلة المراجعة البالغة 10 ساعات",
+                    "reason": "needs_editor_review تجاوزت مهلة الاحتفاظ البالغة 20 ساعة",
                     "reviewFlaggedAt": item.get("reviewFlaggedAt"),
                     "deletedAt": now.isoformat().replace("+00:00", "Z"),
                 }
                 with REVIEW_LOG.open("a", encoding="utf-8") as log:
                     log.write(json.dumps(record, ensure_ascii=False) + "\n")
                 deleted += 1
-                print("DELETED AFTER 10-HOUR REVIEW WINDOW:", item.get("id", "unknown"))
+                print("DELETED AFTER 20-HOUR REVIEW WINDOW:", item.get("id", "unknown"))
             else:
                 retained.append(item)
         else:
@@ -214,7 +214,29 @@ def main():
         source_name = str(item.get("sourceName") or "").strip()
         category = str(item.get("category") or "").strip()
         published_at = parse_date(item.get("publishedAt"))
+        section = category or "تقنية"
         text_scope = " ".join([title, summary, category, content])
+
+        # Publishing limit: at most one article per section in any rolling
+        # 24-hour window. If a section has no eligible fresh story, other
+        # sections remain free to publish. Deferred drafts stay in the queue.
+        section_recent = False
+        for existing in news:
+            existing_section = str(existing.get("category") or "تقنية").strip().casefold()
+            existing_published_at = parse_date(
+                existing.get("publishedToProductionAt") or existing.get("publishedAt")
+            )
+            if (
+                existing.get("published") is True
+                and existing_section == section.strip().casefold()
+                and existing_published_at is not None
+                and now - timedelta(hours=24) < existing_published_at <= now
+            ):
+                section_recent = True
+                break
+        if section_recent:
+            print("SECTION 24-HOUR LIMIT: keeping draft in queue:", item.get("id", "unknown"), "|", section)
+            continue
 
         image_status = ensure_illustrative_image(item)
         # Image availability must never block publication: enforce a known
@@ -298,6 +320,7 @@ def main():
             "imageSourceUrl": item.get("imageSourceUrl", ""),
             "published": True,
             "reviewStatus": "published",
+            "publishedToProductionAt": now.isoformat().replace("+00:00", "Z"),
         }
         news.append(article)
         known_ids.add(article["id"])
@@ -339,7 +362,7 @@ def main():
         tree.write(SITEMAP, encoding="utf-8", xml_declaration=True)
 
     QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Automatically published: {len(published)}; newly held for editorial review: {rejected}; deleted after 10 hours: {deleted}.")
+    print(f"Automatically published: {len(published)}; newly held for editorial review: {rejected}; deleted after 20 hours: {deleted}.")
     for draft_id in published:
         print("PUBLISHED:", draft_id)
     if not published:
