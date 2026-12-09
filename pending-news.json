@@ -198,7 +198,8 @@
       "متن الخبر يحتاج تقسيمه إلى فقرات"
     ],
     "aiStatus": "needs_editor_review",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-09T01:44:18.325040Z"
   },
   {
     "id": "draft-7b4ba74783456a63",
