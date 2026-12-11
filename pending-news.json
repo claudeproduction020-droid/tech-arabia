@@ -1,5 +1,31 @@
 [
   {
+    "id": "draft-011107cbb7b9664c",
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-11T00:55:42Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+    "content": "أغلقت أسهم شركة NVIDIA تداولات يوم الخميس عند 125.57 دولاراً، منخفضة بنسبة 5.5% لتستقر على بعد 4 سنتات فقط من مستواها قبل عودة Jensen Huang كرئيس تنفيذي في 23 نوفمبر. وقد تلاشت تقريباً موجة الارتفاع التي أضافت ما يقارب تريليون دولار إلى قيمة الشركة عند إعادته لمنصبه.\n\nلا تواجه الشركة وضعاً سيئاً فحسب، بل كشف ملف تم تقديمه يوم الأربعاء عن مخاطر جديدة، تتضمن احتمالية فرض غرامات مرتبطة بقواعد التصدير قد تكون جوهرية. وفي السياق ذاته، واجه شركاء الشركة من فئة \"neocloud\"، وهي الشركات الحديثة التي تؤجر قدرات الحوسبة الخاصة بالذكاء الاصطناعي، مشاكل في جمع الأموال، حيث أعلنت شركة Nscale هذا الأسبوع أنها ستوقف العمل على مركز بيانات رئيسي في ويست فرجينيا بينما تعالج وضعها المالي، في وقت يبدأ فيه الكونغرس تحقيقاته.\n\nكان حدوث هذا التراجع أمراً حتمياً على الأرجح، حيث كان المستثمرون يشعرون بالقلق بالفعل بشأن الذكاء الاصطناعي، وكان من الممكن أن تواجه NVIDIA أسئلة صعبة بغض النظر عن وجوده على رأس القيادة. وكان الرئيس Trump قد دفع الشركة لإعادة Huang إلى السلطة ونسب الفضل لنفسه في احتفال السوق، إلا أن هذا الانتعاش استمر أقل من ثلاثة أسابيع.",
+    "published": true,
+    "reviewStatus": "published",
+    "collectedAt": "2026-12-11T01:56:03.307810Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "أسهم NVIDIA تفقد مكاسبها بالكامل بعد عودة Jensen Huang",
+    "arabicSummary": "فقدت أسهم شركة NVIDIA جميع المكاسب التي حققتها تقريبا منذ عودة Jensen Huang لتولي منصب الرئيس التنفيذي. وتواجه الشركة تحديات جديدة تشمل مخاطر غرامات محتملة وصعوبات مالية يواجهها بعض شركائها.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "published_automatically",
+    "aiModel": "gemini-3.5-flash-lite",
+    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85",
+    "imageAlt": "صورة توضيحية عن الحوسبة السحابية ومراكز البيانات، وليست صورة للحدث نفسه",
+    "imageCredit": "Unsplash — صورة توضيحية",
+    "imageRightsStatus": "unsplash_library",
+    "publishedToProductionAt": "2026-12-11T01:56:31.455864Z"
+  },
+  {
     "id": "draft-ef4518cc6582bef2",
     "title": "The Odyssey 4K Blu-ray is supposed to look that way",
     "category": "أجهزة وتقنيات",
@@ -9,16 +35,21 @@
     "sourceUrl": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
     "summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing most of what Tom Hardy said behind Bane's mask in […]",
     "content": "أثار الإصدار المنزلي بصيغة 4K Blu-ray لفيلم The Odyssey حالة من الإحباط بين عشاق المسرح المنزلي، وذلك نظراً لأن الإصدار لا يستفيد من النطاق الديناميكي العالي ومجموعة الألوان الموسعة مقارنة بالأفلام الأخرى. وعانى المشاهدون من عدم بروز المناطق الساطعة وميل الظلال في المشاهد المظلمة إلى الرمادي، إلى جانب ألوان أقل حيوية، مما جعل الإصدار بالكاد يبدو كأنه يعمل بصيغة HDR.\n\nواختبر خبراء ومراجعو القنوات التقنية خصائص قرص 4K Blu-ray، حيث أشار Vincent Teoh من قناة HDTVTest على YouTube إلى أن الحد الأقصى لسطوع HDR في القرص بأكمله يبلغ 110 نت فقط، بينما ذكره Shane Lee عند 97 نت، مع وقوع الألوان ضمن نطاق Rec.709. ويعني ذلك أن عرض HDR يمتلك نفس الحدود التقنية لصيغة SDR، في حين أن معايير سطوع HDR قد تصل إلى مستويات أعلى بكثير وتستخدم نطاقات ألوان أوسع.\n\nوعند سؤال Kostas Theodosiou، وهو كبير مصممي الألوان الرقمية للفيلم، عن سبب عدم استخدام الإصدار لتلك الأهداف الأعلى للسطوع أو النطاقات الموسعة، أكد أن هذا هو الشكل المفترض للعمل. وأوضح في رسالة عبر Instagram أن القرار إبداعي من المخرج Christopher Nolan ومدير التصوير Hoyte van Hoytema اللذين أشرفا على إتقان العمل بصيغة HDR، مشدداً على أن الأهم هو أن تبدو الصور صحيحة وفقاً لرؤية صناع الأفلام وليست مقاسة بمستويات السطوع.\n\nوعلى الرغم من تباين الآراء حول قرارات إتقان HDR لنسخة 4K Blu-ray الخاصة بفيلم The Odyssey، فقد تأكد أن تلك الخيارات تمت عن قصد لتلائم التجربة المنزلية التي يريدها Christopher Nolan ومدير التصوير Hoyte van Hoytema، لتنقل التأثير العاطفي المستهدف بغض النظر عن التوقعات المرتبطة بالقدرات التقنية الحديثة للشاشات.",
-    "published": false,
-    "reviewStatus": "pending",
+    "published": true,
+    "reviewStatus": "published",
     "collectedAt": "2026-12-10T22:27:49.345221Z",
     "sourceFetchAttempts": 1,
     "arabicTitle": "المظهر الداكن لقرص 4K Blu-ray لفيلم The Odyssey كان خياراً إبداعياً مقصوداً",
     "arabicSummary": "أثار الإصدار المنزلي بصيغة 4K Blu-ray لفيلم The Odyssey حالة من الإحباط بين عشاق المسرح المنزلي بسبب مظهر نطاق الديناميكي العالي HDR المظتم والباهت. وأكد أخصائي الألوان في الفيلم أن هذا المظهر جاء بناءً على قرار إبداعي متعمد من المخرج Christopher Nolan ومدير التصوير Hoyte van Hoytema.",
     "editorialNote": "",
     "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiStatus": "published_automatically",
+    "aiModel": "gemini-3.5-flash-lite",
+    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85",
+    "imageAlt": "صورة توضيحية عن خدمات Google والتقنيات الرقمية، وليست صورة للحدث نفسه",
+    "imageCredit": "Unsplash — صورة توضيحية",
+    "imageRightsStatus": "unsplash_library",
+    "publishedToProductionAt": "2026-12-11T01:56:31.455864Z"
   },
   {
     "id": "draft-9d5126d864ba81b8",
@@ -113,10 +144,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
     "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-    "content": "",
+    "content": "تتعرض ثغرة حرجة في نظام Windows لاستغلال جماعي من قِبل عشرات الخصوم المختلفين الذين يحاولون بنجاح اختراق البنية التحتية السحابية للمؤسسات وسرق بيانات الاعتماد وتثبيت برامج التعدين الخبيثة وغيرها من البرمجيات الضارة. وكانت Microsoft قد قامت بجهود الإصلاح ضمن دورة التحديث الشهري يوم الثلاثاء، حيث تحمل الثغرة رمز CVE-2026-142748 وتعرف باسم NemesIIS، وتؤثر على إطار عمل Microsoft IIS ASP.NET المضمن في جميع إصدارات Windows تقريباً كجزء من .NET Framework. تم اكتشاف الخلل بواسطة Searchlight Security التي استخدمت نماذج Daybreak من OpenAI لمراجعة أمان IIS.\n\nفي غضون ساعات من إطلاق التصحيح يوم الثلاثاء، تعرضت NemesIIS للاستهداف من قِبل قراصنة يستخدمون إطار عمل Artex للهجمات المعززة بالذكاء الاصطناعي لأتمتة سلاسل الهجوم، تلتها موجة ثانية أوسع بعد نشر رموز إثبات المفهوم وقوالب الماسح الضوئي علناً لتتأثر آلاف المؤسسات الضعيفة. وأشار ويل دورمان، كبير محللي نقاط القوة في شركة Tharros، إلى أن كل خادم ويب ASP.NET غير مُصحح يعتبر قابلاً للاستغلال وأن الأنظمة التي لم يتم تصحيحها يجب اعتبارها مخترقة بالفعل.\n\nأوضح الباحثون أن المهاجمين استخدموا الثغرة لتحقيق أهداف متعددة تتضمن سرقة الأسرار السحابية وإعادة تشغيلها للانتقال إلى البيئات السحابية، واستخراج قيم machineKey لزرع أبواب خلفية، وتثبيت إشارات Cobalt Strike وبرامج التعدين وعائلات برامج الفدية مثل Mallox. وبحسب شركة Huntress، تأثرت أكثر من 3000 خادم في 2724 منظمة عميلة بحلول صباح الخميس، مع استخدام المهاجمين تقنيات استمرارية مثل وضع قذائف ويب صغيرة في المجلدات الفرعية وصياغة أدوات متقدمة للبقاء داخل الأنظمة حتى بعد تطبيق التحديثات.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-10T22:27:49.345221Z"
+    "collectedAt": "2026-12-10T22:27:49.345221Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "ثغرة حرجة في Windows تتعرض للاستغلاب الجماعي",
+    "arabicSummary": "تتعرض ثغرة حرجة في نظام Windows تُعرف باسم NemesIIS للاستغلال الجماعي من قِبل عديمي الضمير لاختراق البنية التحتية السحابية للمؤسسات. وقد أصدرت Microsoft تحديثاً لمعالجة الخلل الذي يحمل تصنيف خطورة يبلغ 9.8.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-7d3e87263e4025f6",
@@ -127,10 +165,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
     "summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based on our reporting that the Xtra doesn't just clone […]",
-    "content": "",
+    "content": "تواصل شركة Xtra، التي تبيع عتاداً يحمل علامات تجارية تحاكي منتجات DJI، بيع كاميرا محظورة في الولايات المتحدة. وفي الصيف الماضي، ألغت الشركة طلبات الشراء المسبقة لكاميرا تعديل طراز DJI Pocket 4P بعد بدء تحقيق من قبل لجنة الاتصالات الفيدرالية FCC. ورغم عدم امتلاك Xtra لمعرف FCC المطلوب قانوناً للاستيراد والتسويق والبيع، تبين أنها تقوم بكل ذلك، حيث تمكن الصحفي من شراء كاميرا وشحنها إلى منزله.\n\nتعتمد Xtra في عملياتها على شركة ناشئة تدعى Big Beautiful Bill Co., Limited ومقرها هونغ كونغ ويديرها شخص يُدعى Tiandong Sun، إضافة إلى شركة تحمل اسم Veritas Tech, LLC التي تظهر على العبوة كجهة تصنيع وتزعم أنها شركة أمريكية ناشئة. وقد تبيّن أن عنوان Veritas Tech في كاليفورنيا يعود في الواقع لشركة لوجستيات تدعى Forwardepot. وفيما يخص المرتجعات، تتم معالجتها عبر شركة Geek X Technology في تكساس.\n\nمن جهة أخرى، قامت أمازون بإزالة قوائم عرض كاميرا Xtra Muse 2 Pro بعد تبيان عدم امتثالها لتنظيمات FCC وسياسات المنصة. ولم ترد كل من لجنة الاتصالات الفيدرالية FCC وXtra وDJI على طلبات التعليق بشأن هذه الممارسات.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-10T22:27:49.345221Z"
+    "collectedAt": "2026-12-10T22:27:49.345221Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "شركة Xtra تواصل بيع كاميرات محظورة في الولايات المتحدة رغم تحقيقات FCC",
+    "arabicSummary": "تواصل شركة Xtra بيع كاميرات جديدة في السوق الأمريكية رغم افتقارها لترخيص FCC المطلوب قانوناً. وقد أظهرت تقارير صحفية أن عملية البيع والشحن تتم عبر شركات ناشئة وموزعين معتمدين بطرق غير معتادة.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-2f2294c7a403b140",
@@ -141,10 +186,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
     "summary": "Panos Panay hints at smart glasses and various form factors.",
-    "content": "",
+    "content": "أعلن Panos Panay، نائب الرئيس الأول للأجهزة والخدمات في Amazon، في بودكاست Power On التابع لوكالة Bloomberg، أن الشركة ستتجه بالتأكيد نحو مجال أجهزة الذكاء الاصطناعي المحمولة في العام المقبل. ولم يحدد Panay أنواع الأجهزة التي تستكشفها الشركة، لكنه أشار إلى خطط لتقديم مجموعة كاملة من الأجهزة الجديدة خلال السنوات القليلة القادمة وأشكال مختلفة منها.\n\nوأوضح Panay أن قدرات الوكلاء والاستدلال الأعمق التي يتم جلبها إلى النسخة الأساسية من Alexa في المنزل تحتاج الآن إلى الانتقال إلى الجيب. وأكد أن عملاء الشركة يسألون عن ذلك ويريدونه، بينما ذكرت Bloomberg أن التنفيذي لم يؤكد خططاً لإنتاج هاتف ذكي.\n\nوفي حديثه عن النظارات الذكية التي لم تصدرها Amazon منذ الجيل الثالث من Echo Frames في عام 2023، قال Panay إنه يحب النظارات وشكلها مشيراً إلى أنه لا يقول إن الشركة لا تعمل عليها. وذكر أن الأجهزة لا تُصنع في يوم واحد، وأن هذه مفاهيم عملت عليها الشركة لفترة من الوقت.\n\nوتسعى Amazon لزيادة استخدام المستخدمين لـ Alexa وتحقيق مكاسب مالية من خلال المعاملات المالية عبر المساعد الصوتي. وفي الوقت الذي يركز فيه الإصدار المدفوع Alexa+ حالياً على الاستخدام المنزلي، تتطور قدرات المساعد الصوتي لتقديم معلومات ذات صلة دون مطالبة وفهم أفضل للبريد الإلكتروني والمعلومات الشخصية خلال السنوات الثلاث القادمة.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-10T22:27:49.345221Z"
+    "collectedAt": "2026-12-10T22:27:49.345221Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "أمازون تعتزم إطلاق أجهزة ذكاء اصطناعي محمولة في عام 2027",
+    "arabicSummary": "أكد مسؤول الأجهزة والخدمات في Amazon Panos Panay أن الشركة تخطط لدخول مجال أجهزة الذكاء الاصطناعي المحمولة بحلول العام المقبل. وأشار إلى أن العملاء يطلبون هذه التقنيات، مع تلميحات حول احتمالية تطوير نظارات ذكية.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-a894a8967ae81768",
@@ -155,10 +207,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
     "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
-    "content": "",
+    "content": "أعلنت شركة Google عن إطلاق نموذجين جديدين للذكاء الاصطناعي مخصصين لتفريغ الصوت، واللذان سيكونان متاحين للاستخدام داخل تطبيق Gemini. ووفقاً للشركة، يقدم النموذجان المسميان Gemini Transcribe Live 1 وGemini Transcribe 1 دقة أعلى ويتيحان للمستخدمين إضافة ما يصل إلى 1000 مصطلح مخصص.\n\nصُمم نموذج Gemini Transcribe Live 1 لوكلاء الصوت المتدفقي العاملين في الوقت الفعلي والمكالمات الهاتفية الحية بتردد 8 كيلو هرتز، مع تقديم التعرف الأقوى على الردود المنطوقة القصيرة والمزعجة والحروف الرقمية. أما نموذج Gemini Transcribe 1، فقد صُمم للتفريغ الدفعي على ملفات صوتية تصل مدتها إلى ثماني ساعات، ويوفر طوابع زمنية على مستوى الكلمة والتعرف على ما يصل إلى 8 متحدثين في التسجيلات التي تقل مدتها عن 15 دقيقة. كما زعمت Google أن نموذج Gemini Transcribe 1 يمكنه معالجة الصوت المسجل مسبقاً بشكل أسرع بنحو 30 بالمائة مقارنة بنموذج Gemini 3.5 Transcribe الذي أُصدر في شهر أغسطس.\n\nيأتي إطلاق نماذج تفريغ الصوت المذكورة ضمن عائلة Gemini Audio في أعقاب إعلان Google عن نموذجين صوتيين من طراز Gemini 4 في الأسبوع الماضي. وبالإضافة إلى توفر النماذج الجديدة في تطبيق Gemini، ستتوفر أيضاً على YouTube لتقديم تسميات توضيحية تلقائية على جميع مقاطع الفيديو، وكذلك في متصفح Chrome ومنصة Google Antigravity.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-10T22:27:49.345221Z"
+    "collectedAt": "2026-12-10T22:27:49.345221Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "Google تطلق نموذجين جديدين للذكاء الاصطناعي لتفريغ الصوت داخل تطبيق Gemini",
+    "arabicSummary": "أعلنت Google عن إطلاق نموذجين جديدين للذكاء الاصطناعي مخصصين لتفريغ الصوت داخل تطبيق Gemini. يوفر النموذجان دقة أعلى وإمكانية إضافة ما يصل إلى 1000 مصطلح مخصص.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-11ef95ff670bb277",
@@ -582,27 +641,6 @@
     "collectedAt": "2026-12-10T22:27:49.345221Z"
   },
   {
-    "id": "draft-aca9324069f97c06",
-    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-10T02:00:00Z",
-    "sourceName": "TechCrunch AI",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-    "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-    "content": "أعلنت شركة الأجهزة الناشئة Nothing، ومقرها لندن، عن أولى خطوتها في مجال الأجهزة القابلة للارتداء المدعومة بالذكاء الاصطناعي من خلال طرح سماعات Ear (note) بسعر 199 دولاراً، والتي تتيح للمستخدمين تسجيل الملاحظات. وفي حوار مع TechCrunch، أوضح الرئيس التنفيذي للشركة كارل باي أن اختيار السماعات جاء بناءً على خبرة الشركة السابقة في تصنيعها، ولتجنب إرهاق المستخدمين بحمل جهاز إضافي يتطلب الشอน والشحن المستمر، مشيراً إلى أن المنتج يحتفظ بميزات جودة الصوت وإلغاء الضوضاء المتوارثة من منتجات الصوت الأخرى للشركة.\n\nوفي سياق الحديث عن السوق، أشار باي إلى أن حجم سوق تدوين الملاحظات لا يزال في مرحلة التطور ولا يتجاوز بمليارات الدولارات الأحادية، مؤكداً أنه لا يمكن للشركة الاكتفاء بحصة سوقية تقل عن 1% كما حدث في صناعة الهواتف الذكية. وأوضح أن الشركة أصدرت تطبيق Essential لأجهزة iPhone وMac وAndroid لعرض الملاحظات والنصوص والملخصات، إلى جانب إطلاق خادم Model Context Protocol لمشاركة المعلومات مع وكلاء الذكاء الاصطناعي، فضلاً عن إعلان شراكة مع تطبيق Granola.\n\nمن جهة أخرى، تطرق باي إلى التحديات التي تواجه سوق الهواتف الذكية في ظل ارتفاع أسعار الذاكرة نتيجة إقبال شركات الذكاء الاصطناعي على المكونات لبناء مراكز البيانات. وأكد أن Nothing تقترب من الاستقرار وتحقيق الربحية في قطاعي الهواتف والصوت، على الرغم من عدم رضا باي عن سرعة تبني شركته لأدوات الذكاء الاصطناعي داخلياً. وأوضح أن الشركة لا تزال تعتمد جزئياً على أساليب عمل تقليدية، مما دفعهم لتشكيل مجموعات عمل مصغرة، مثل مجموعة سان فرانسيسكو، لتغيير سير العمل وإلهام باقي أقسام الشركة تدريجياً.",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-10T04:59:34.741495Z",
-    "sourceFetchAttempts": 1,
-    "arabicTitle": "شركة Nothing تخطط لتجاوز دور المنافس التقليدي في مجال الأجهزة القابلة للارتداء المدعومة بالذكاء الاصطناعي",
-    "arabicSummary": "تستعد شركة Nothing لدخول سوق الأجهزة القابلة للارتداء المخصصة لتسجيل الملاحظات عبر سماعات Ear (note). وأكد الرئيس التنفيذي كارل باي أن الشركة تسعى لتسريع تبني أدوات الذكاء الاصطناعي داخل عملياتها.",
-    "editorialNote": "",
-    "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
-  },
-  {
     "id": "draft-157522e8de9b10b3",
     "title": "Nvidia just issued a slew of new warnings about problems with its business",
     "category": "الذكاء الاصطناعي",
@@ -641,6 +679,20 @@
     "imageCredit": "Unsplash — صورة توضيحية",
     "imageRightsStatus": "unsplash_library",
     "publishedToProductionAt": "2026-12-10T01:55:35.806388Z"
+  },
+  {
+    "id": "draft-24af17d4f6e9c01a",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-09T22:30:00Z",
+    "sourceName": "Google AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-11T01:56:03.307810Z"
   },
   {
     "id": "draft-f2944333fc3d4fb9",
@@ -758,6 +810,20 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-10T22:27:49.345221Z"
+  },
+  {
+    "id": "draft-0c95bfcf4aa2cada",
+    "title": "AI’s Jevons paradox may be losing steam",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-09T20:04:30Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+    "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-11T01:56:03.307810Z"
   },
   {
     "id": "draft-12815399e3210418",
@@ -1228,6 +1294,20 @@
     "imageCredit": "Unsplash — صورة توضيحية",
     "imageRightsStatus": "unsplash_library",
     "publishedToProductionAt": "2026-12-08T01:30:42.291937Z"
+  },
+  {
+    "id": "draft-c1161beae27cd07e",
+    "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+    "category": "أجهزة وتقنيات",
+    "publishedAt": "2026-12-07T23:05:46Z",
+    "sourceName": "NVIDIA",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+    "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-11T01:56:03.307810Z"
   },
   {
     "id": "draft-1db277e961ee58c4",
