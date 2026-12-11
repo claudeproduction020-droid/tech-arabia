@@ -551,7 +551,8 @@
     "editorialFlags": [
       "بيانات RSS قد تكون ترويجية أو وصف صورة"
     ],
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-11T08:16:17.793023Z"
   },
   {
     "id": "draft-cf030aa2cfc26279",
