@@ -334,7 +334,7 @@ def main():
             and arabic_chars / max(len(title), 1) >= 0.25
             and 60 <= len(summary) <= 650
             and 160 <= len(content) <= 7000
-            and len(content.split("\n\n")) >= 2
+            and (len(content) < 300 or len(content.split("\n\n")) >= 2)
             and bool(TECH.search(text_scope))
             # Image URL/metadata are deliberately not editorial rejection criteria.
             # ensure_illustrative_image() always supplies a fallback image above.
