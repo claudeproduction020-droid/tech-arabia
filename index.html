@@ -55,6 +55,21 @@ body.drawer-open .drawer{transform:translateX(0)}
 .news-tag{display:inline-block;margin:0 0 7px;padding:2px 9px;border-radius:999px;background:rgba(18,52,92,.9);color:#cfe1ff;font-size:11px;font-weight:600;line-height:1.8}
 .featured-title{direction:rtl;text-align:right;margin:0;color:#fff;font-size:18px;font-weight:500;line-height:1.6}
 .news-list{width:100%;margin:0;padding:10px 12px 24px;display:flex;flex-direction:column;gap:10px}
+.homepage-sections{margin:18px 10px 26px;padding:18px 10px 20px;border:1px solid #18385f;border-radius:18px;background:radial-gradient(ellipse at top,#102849 0%,#081323 58%,#060d18 100%);box-shadow:0 0 24px #087bff18}
+.homepage-sections h2{margin:0 auto 8px;padding:9px 18px;width:max-content;max-width:95%;border:2px solid #168dff;border-radius:999px;background:#071426;color:#fff;font-size:clamp(19px,4.6vw,28px);font-weight:800;text-align:center;box-shadow:0 0 14px #168dff55}
+.homepage-sections .section-subtitle{margin:0 0 18px;text-align:center;color:#c7d7ed;font-size:14px;line-height:1.8}
+.homepage-section-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.homepage-section-card{--section-accent:#168dff;display:flex;flex-direction:column;position:relative;overflow:hidden;border:2px solid var(--section-accent);border-radius:18px;background:linear-gradient(180deg,#101c35 0%,#061020 100%);color:#fff;text-decoration:none;box-shadow:0 0 13px color-mix(in srgb,var(--section-accent) 28%,transparent);min-width:0}
+.homepage-section-card .section-visual{height:clamp(125px,22vw,235px);position:relative;overflow:hidden;background:#071426}
+.homepage-section-card .section-visual img{width:100%;height:100%;object-fit:cover;display:block}
+.homepage-section-card .section-icon{position:absolute;bottom:-21px;left:50%;transform:translateX(-50%);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--section-accent);background:#071426;color:var(--section-accent);font-size:23px;box-shadow:0 0 14px color-mix(in srgb,var(--section-accent) 40%,transparent)}
+.homepage-section-card .section-copy{padding:28px 10px 12px;text-align:center;display:flex;flex-direction:column;flex:1;gap:8px}
+.homepage-section-card .section-name{font-size:clamp(14px,2.2vw,20px);font-weight:800;line-height:1.6}
+.homepage-section-card .section-desc{color:#c3cfe0;font-size:clamp(11px,1.5vw,14px);line-height:1.7;min-height:48px}
+.homepage-section-card .section-cta{margin-top:auto;display:flex;justify-content:center;align-items:center;gap:8px;border:2px solid var(--section-accent);border-radius:999px;padding:7px 9px;color:#fff;font-weight:700;font-size:13px;background:#071426}
+.homepage-section-card .section-cta b{font-size:22px;color:var(--section-accent)}
+.homepage-section-card:hover{transform:translateY(-2px);box-shadow:0 0 20px color-mix(in srgb,var(--section-accent) 42%,transparent)}
+@media(max-width:600px){.homepage-sections{padding:15px 8px}.homepage-section-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.homepage-section-card .section-visual{height:150px}.homepage-section-card .section-name{font-size:15px}.homepage-section-card .section-desc{font-size:12px;min-height:56px}.homepage-section-card .section-copy{padding:28px 8px 10px}}
 .homepage-sections{margin:8px 12px 20px;padding:14px;border:1px solid #26364e;border-radius:15px;background:#111c2d}.homepage-sections h2{font-size:17px;margin:0 0 12px;color:#f5f7fb}.homepage-section-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.homepage-section-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--section-accent);border-right:4px solid var(--section-accent);border-radius:11px;background:#0b1220;color:#fff;text-decoration:none}.homepage-section-card img{width:100%;height:95px;object-fit:cover}.homepage-section-card span{padding:9px 8px;text-align:center;font-size:13px;font-weight:600;line-height:1.5}
 .news-item{min-height:184px;display:flex;direction:ltr;align-items:stretch;gap:14px;padding:13px;border:1px solid #24334a;border-radius:14px;background:#111c2d;color:inherit;text-decoration:none;overflow:hidden}
 /* Category-specific frames keep each story visually tied to its section */
@@ -344,14 +359,14 @@ function renderNews(){
  const remaining=filtered.filter(item=>item!==featuredItem);
  let previousImage="";
  const sectionCards=[
-  {name:"الذكاء الاصطناعي",key:"الذكاء الاصطناعي",alt:"تصوير بصري لدماغ رقمي وشبكة ذكاء اصطناعي مضيئة",image:"https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=90",color:"#2dd4bf"},
-  {name:"الأجهزة والتقنيات",key:"الأجهزة والصناعات التقنية",alt:"أجهزة تقنية حديثة وحاسوب محمول ومكونات إلكترونية",image:"https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=90",color:"#f2b65d"},
-  {name:"الأمن السيبراني",key:"الأمن السيبراني",alt:"درع حماية رقمي وشبكة أمن سيبراني",image:"https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=90",color:"#60a5fa"},
-  {name:"الشروحات والأدلة الرقمية",key:"الشروحات",alt:"شخص يتعلم ويشرح استخدام التقنية عبر الحاسوب",image:"https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=90",color:"#9b7bff"}
+  {name:"الذكاء الاصطناعي",key:"الذكاء الاصطناعي",desc:"النماذج والتطبيقات وابتكارات الذكاء الاصطناعي",alt:"روبوت ودماغ رقمي مضيء يرمزان للذكاء الاصطناعي",image:"https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=900&q=90",color:"#ffb000",icon:"✦"},
+  {name:"الأجهزة والتقنيات",key:"الأجهزة والصناعات التقنية",desc:"الهواتف والحواسيب والرقائق والابتكارات الجديدة",alt:"مجموعة أجهزة تقنية حديثة وحاسوب محمول",image:"https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=90",color:"#a855f7",icon:"▣"},
+  {name:"الأمن السيبراني",key:"الأمن السيبراني",desc:"الاختراقات والحماية والخصوصية وأمن البيانات",alt:"درع رقمي وشبكة حماية للأمن السيبراني",image:"https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=90",color:"#00d6a3",icon:"⬡"},
+  {name:"الشروحات والأدلة الرقمية",key:"الشروحات",desc:"شروحات عملية وتطبيقات ونصائح تقنية للقارئ",alt:"تعلم التقنية والشروحات عبر حاسوب محمول",image:"https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=90",color:"#159dff",icon:"◆"}
  ];
- const sectionStrip=document.createElement("section");sectionStrip.className="homepage-sections";sectionStrip.innerHTML='<h2>تصفح حسب اهتمامك</h2><div class="homepage-section-grid"></div>';
+ const sectionStrip=document.createElement("section");sectionStrip.className="homepage-sections";sectionStrip.innerHTML='<h2>تصفح حسب اهتماماتك</h2><p class="section-subtitle">اختر القسم الذي يهمك للاطلاع على أحدث الأخبار والمقالات</p><div class="homepage-section-grid"></div>';
  const sectionGrid=sectionStrip.querySelector(".homepage-section-grid");
- sectionCards.forEach(section=>{const card=document.createElement("a");card.className="homepage-section-card";card.href="/?section="+encodeURIComponent(section.key);card.style.setProperty("--section-accent",section.color);card.innerHTML='<img loading="lazy" alt=""><span></span>';card.querySelector("img").src=section.image;card.querySelector("img").alt=section.alt;card.querySelector("span").textContent=section.name;sectionGrid.append(card);});
+ sectionCards.forEach(section=>{const card=document.createElement("a");card.className="homepage-section-card";card.href="/?section="+encodeURIComponent(section.key);card.style.setProperty("--section-accent",section.color);card.innerHTML='<div class="section-visual"><img loading="lazy" alt=""><span class="section-icon"></span></div><div class="section-copy"><span class="section-name"></span><span class="section-desc"></span><span class="section-cta">استعرض القسم <b>›</b></span></div>';card.querySelector("img").src=section.image;card.querySelector("img").alt=section.alt;card.querySelector(".section-icon").textContent=section.icon;card.querySelector(".section-name").textContent=section.name;card.querySelector(".section-desc").textContent=section.desc;sectionGrid.append(card);});
 
  const imageFor=item=>{
   const preferred=item.image||automaticTechImage(item,previousImage);
