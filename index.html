@@ -344,14 +344,14 @@ function renderNews(){
  const remaining=filtered.filter(item=>item!==featuredItem);
  let previousImage="";
  const sectionCards=[
-  {name:"الذكاء الاصطناعي",key:"الذكاء الاصطناعي",image:"https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=700&q=85",color:"#2dd4bf"},
-  {name:"الأجهزة والتقنيات",key:"الأجهزة والصناعات التقنية",image:"https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=85",color:"#f2b65d"},
-  {name:"الأمن السيبراني",key:"الأمن السيبراني",image:"https://images.unsplash.com/photo-1550703125-ea4b3a7e4f3c?auto=format&fit=crop&w=700&q=85",color:"#60a5fa"},
-  {name:"الشروحات والأدلة الرقمية",key:"الشروحات",image:"https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=85",color:"#9b7bff"}
+  {name:"الذكاء الاصطناعي",key:"الذكاء الاصطناعي",alt:"تصوير بصري لدماغ رقمي وشبكة ذكاء اصطناعي مضيئة",image:"https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=90",color:"#2dd4bf"},
+  {name:"الأجهزة والتقنيات",key:"الأجهزة والصناعات التقنية",alt:"أجهزة تقنية حديثة وحاسوب محمول ومكونات إلكترونية",image:"https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=90",color:"#f2b65d"},
+  {name:"الأمن السيبراني",key:"الأمن السيبراني",alt:"درع حماية رقمي وشبكة أمن سيبراني",image:"https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=90",color:"#60a5fa"},
+  {name:"الشروحات والأدلة الرقمية",key:"الشروحات",alt:"شخص يتعلم ويشرح استخدام التقنية عبر الحاسوب",image:"https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=90",color:"#9b7bff"}
  ];
  const sectionStrip=document.createElement("section");sectionStrip.className="homepage-sections";sectionStrip.innerHTML='<h2>تصفح حسب اهتمامك</h2><div class="homepage-section-grid"></div>';
  const sectionGrid=sectionStrip.querySelector(".homepage-section-grid");
- sectionCards.forEach(section=>{const card=document.createElement("a");card.className="homepage-section-card";card.href="/?section="+encodeURIComponent(section.key);card.style.setProperty("--section-accent",section.color);card.innerHTML='<img loading="lazy" alt=""><span></span>';card.querySelector("img").src=section.image;card.querySelector("span").textContent=section.name;sectionGrid.append(card);});
+ sectionCards.forEach(section=>{const card=document.createElement("a");card.className="homepage-section-card";card.href="/?section="+encodeURIComponent(section.key);card.style.setProperty("--section-accent",section.color);card.innerHTML='<img loading="lazy" alt=""><span></span>';card.querySelector("img").src=section.image;card.querySelector("img").alt=section.alt;card.querySelector("span").textContent=section.name;sectionGrid.append(card);});
 
  const imageFor=item=>{
   const preferred=item.image||automaticTechImage(item,previousImage);
