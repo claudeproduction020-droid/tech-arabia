@@ -158,8 +158,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #a5a0
 .compact-section-card{--section-accent:#168dff;min-width:0;min-height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:7px 3px;border:1px solid var(--section-accent);border-radius:10px;background:linear-gradient(145deg,#14243b,#091525);color:#f5f9ff;text-decoration:none;text-align:center;box-shadow:0 0 8px color-mix(in srgb,var(--section-accent) 20%,transparent)}
 .compact-section-icon{width:21px;height:21px;color:var(--section-accent);display:grid;place-items:center}
 .compact-section-icon svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.compact-section-name{font-size:clamp(9px,2.3vw,12px);font-weight:700;line-height:1.4}
-@media(max-width:360px){.compact-section-grid{gap:5px}.compact-section-card{min-height:53px;padding:6px 2px}.compact-section-name{font-size:9px}}
+.compact-section-name{font-size:clamp(13px,3.4vw,15px);font-weight:800;line-height:1.35;white-space:nowrap}
+@media(max-width:360px){.compact-section-grid{gap:5px}.compact-section-card{min-height:56px;padding:6px 2px}.compact-section-name{font-size:12px}}
 </style>
 </head>
 <body>
@@ -415,10 +415,10 @@ function renderNews(){
  const remaining=filtered.filter(item=>item!==featuredItem);
  let previousImage="";
  const topSections=[
-  {name:"الطب والصحة التقنية",key:"الطب والصحة التقنية",color:"#34d399",icon:'<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M20 5h8v15h15v8H28v15h-8V28H5v-8h15z"/></svg>'},
-  {name:"القانون والتنظيم التقني",key:"القانون والتنظيم التقني",color:"#f59e0b",icon:'<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5v37M10 13h28M14 13 6 28h16L14 13zm20 0-8 15h16L34 13zM15 42h18"/></svg>'},
-  {name:"التعليم والبحث العلمي",key:"التعليم والبحث العلمي",color:"#60a5fa",icon:'<svg viewBox="0 0 48 48" aria-hidden="true"><path d="m4 17 20-10 20 10-20 10zM12 22v12c7 6 17 6 24 0V22M44 18v14"/></svg>'},
-  {name:"الاقتصاد والاستثمار التقني",key:"الاقتصاد والاستثمار التقني",color:"#9b7bff",icon:'<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 40h36M10 34V22h8v12m6 0V12h8v22m6 0V6h6v28"/></svg>'}
+  {name:"الطب",key:"الطب والصحة التقنية",color:"#34d399",icon:'<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M20 5h8v15h15v8H28v15h-8V28H5v-8h15z"/></svg>'},
+  {name:"القانون",key:"القانون والتنظيم التقني",color:"#f59e0b",icon:'<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5v37M10 13h28M14 13 6 28h16L14 13zm20 0-8 15h16L34 13zM15 42h18"/></svg>'},
+  {name:"التعليم",key:"التعليم والبحث العلمي",color:"#60a5fa",icon:'<svg viewBox="0 0 48 48" aria-hidden="true"><path d="m4 17 20-10 20 10-20 10zM12 22v12c7 6 17 6 24 0V22M44 18v14"/></svg>'},
+  {name:"الاقتصاد",key:"الاقتصاد والاستثمار التقني",color:"#9b7bff",icon:'<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 40h36M10 34V22h8v12m6 0V12h8v22m6 0V6h6v28"/></svg>'}
  ];
 const sectionCards=[
   {name:"الذكاء الاصطناعي",key:"الذكاء الاصطناعي",desc:"النماذج والتطبيقات وابتكارات الذكاء الاصطناعي",alt:"شريحة ذكاء اصطناعي متوهجة على لوحة إلكترونية",image:"/assets/sections/ai.webp",color:"#2dd4bf",icon:'<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="10" width="28" height="28" rx="5"/><path d="M17 17h14v14H17zM4 16h6m-6 8h6m-6 8h6m28-16h6m-6 8h6m-6 8h6M16 4v6m8-6v6m8-6v6m-16 28v6m8-6v6m8-6v6"/></svg>'},
