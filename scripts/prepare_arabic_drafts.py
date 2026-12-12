@@ -223,7 +223,7 @@ def quality_checks(item, result, source_text):
         flags.append("الملخص يحتاج مراجعة للطول")
     if len(content) < 160:
         flags.append("المادة قصيرة جداً؛ راجع كفاية المعلومات قبل النشر")
-    if len(content.split("\n\n")) < 2:
+    if len(content) >= 300 and len(content.split("\n\n")) < 2:
         flags.append("متن الخبر يحتاج تقسيمه إلى فقرات")
     if len(source_text) < MIN_SOURCE_CHARS:
         flags.append("النص المستخرج من المصدر محدود")
