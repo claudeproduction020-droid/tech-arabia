@@ -147,6 +147,11 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #a5a0
  .homepage-section-card .section-cta b{font-size:19px}
 }
 @media(max-width:360px){.homepage-section-card .section-visual{height:96px}.homepage-section-card .section-copy{padding-top:21px}.homepage-section-card .section-name{font-size:13px}.homepage-section-card .section-desc{font-size:10px}}
+
+/* Fix section icons being clipped at the image/card boundary */
+.homepage-section-card .section-visual{overflow:visible}
+.homepage-section-card .section-visual img{border-radius:0;}
+.homepage-section-card .section-icon{z-index:2}
 </style>
 </head>
 <body>
