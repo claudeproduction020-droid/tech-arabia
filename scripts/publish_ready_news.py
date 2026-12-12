@@ -333,7 +333,7 @@ def main():
             and 12 <= len(title) <= 140
             and arabic_chars / max(len(title), 1) >= 0.25
             and 60 <= len(summary) <= 650
-            and 300 <= len(content) <= 7000
+            and 160 <= len(content) <= 7000
             and len(content.split("\n\n")) >= 2
             and bool(TECH.search(text_scope))
             # Image URL/metadata are deliberately not editorial rejection criteria.
