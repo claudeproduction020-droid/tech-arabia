@@ -55,6 +55,7 @@ body.drawer-open .drawer{transform:translateX(0)}
 .news-tag{display:inline-block;margin:0 0 7px;padding:2px 9px;border-radius:999px;background:rgba(18,52,92,.9);color:#cfe1ff;font-size:11px;font-weight:600;line-height:1.8}
 .featured-title{direction:rtl;text-align:right;margin:0;color:#fff;font-size:18px;font-weight:500;line-height:1.6}
 .news-list{width:100%;margin:0;padding:10px 12px 24px;display:flex;flex-direction:column;gap:10px}
+.homepage-sections{margin:8px 12px 20px;padding:14px;border:1px solid #26364e;border-radius:15px;background:#111c2d}.homepage-sections h2{font-size:17px;margin:0 0 12px;color:#f5f7fb}.homepage-section-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.homepage-section-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--section-accent);border-right:4px solid var(--section-accent);border-radius:11px;background:#0b1220;color:#fff;text-decoration:none}.homepage-section-card img{width:100%;height:95px;object-fit:cover}.homepage-section-card span{padding:9px 8px;text-align:center;font-size:13px;font-weight:600;line-height:1.5}
 .news-item{min-height:184px;display:flex;direction:ltr;align-items:stretch;gap:14px;padding:13px;border:1px solid #24334a;border-radius:14px;background:#111c2d;color:inherit;text-decoration:none;overflow:hidden}
 /* Category-specific frames keep each story visually tied to its section */
 .news-item,.featured-link{border:1px solid var(--category-accent,#398bff);border-right:4px solid var(--category-accent,#398bff);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--category-accent,#398bff) 13%,transparent)}
@@ -342,6 +343,16 @@ function renderNews(){
   :[...filteredNews].sort((a,b)=>(Date.parse(b.publishedAt||"")||0)-(Date.parse(a.publishedAt||"")||0))[0]||filtered[0];
  const remaining=filtered.filter(item=>item!==featuredItem);
  let previousImage="";
+ const sectionCards=[
+  {name:"الذكاء الاصطناعي",key:"الذكاء الاصطناعي",image:"https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=700&q=85",color:"#2dd4bf"},
+  {name:"الأجهزة والتقنيات",key:"الأجهزة والصناعات التقنية",image:"https://images.unsplash.com/photo-151938 last?auto=format&fit=crop&w=700&q=85",color:"#f2b65d"},
+  {name:"الأمن السيبراني",key:"الأمن السيبراني",image:"https://images.unsplash.com/photo-1550703125-ea4b3a7e4f3c?auto=format&fit=crop&w=700&q=85",color:"#60a5fa"},
+  {name:"الشروحات والأدلة الرقمية",key:"الشروحات",image:"https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=85",color:"#9b7bff"}
+ ];
+ const sectionStrip=document.createElement("section");sectionStrip.className="homepage-sections";sectionStrip.innerHTML='<h2>تصفح حسب اهتمامك</h2><div class="homepage-section-grid"></div>';
+ const sectionGrid=sectionStrip.querySelector(".homepage-section-grid");
+ sectionCards.forEach(section=>{const card=document.createElement("a");card.className="homepage-section-card";card.href="/?section="+encodeURIComponent(section.key);card.style.setProperty("--section-accent",section.color);card.innerHTML='<img loading="lazy" alt=""><span></span>';card.querySelector("img").src=section.image;card.querySelector("span").textContent=section.name;sectionGrid.append(card);});
+
  const imageFor=item=>{
   const preferred=item.image||automaticTechImage(item,previousImage);
   const chosen=preferred===previousImage?automaticTechImage(item,previousImage):preferred;
@@ -349,7 +360,7 @@ function renderNews(){
   return chosen;
  };
  featuredContainer.append(createNewsCard(featuredItem,true,imageFor(featuredItem)));
- remaining.forEach(item=>newsList.append(createNewsCard(item,false,imageFor(item))));
+ remaining.forEach((item,index)=>{newsList.append(createNewsCard(item,false,imageFor(item)));if(index===9&&!query&&!selectedCategory)newsList.append(sectionStrip);});
 }
 categoryButtons.forEach(button=>button.addEventListener("click",()=>{
  selectedCategory=button.dataset.category||"";
