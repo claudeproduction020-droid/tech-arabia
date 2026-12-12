@@ -397,6 +397,7 @@ function renderNews(){
   return (Number.isFinite(dateB)?dateB:0)-(Number.isFinite(dateA)?dateA:0);
  });
  featuredContainer.replaceChildren();newsList.replaceChildren();
+ document.querySelector(".compact-sections")?.remove();
  if(!filtered.length){
   const empty=document.createElement("div");empty.className="empty-state";empty.textContent="لا توجد أخبار تطابق اختيارك.";
   newsList.append(empty);return;
