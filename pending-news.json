@@ -1,5 +1,47 @@
 [
   {
+    "id": "draft-6913132630c2d337",
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-12T00:11:21Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+    "content": "كشفت شركة Hyprlabs الناشئة، التي أسسها المؤسس المشارك والرئيس التنفيذي السابق لشركة Zoox تيم كينتلي-كلاي، عن أحدث ابتساماتها المتمثل في روبوت التوصيل المسمى Roobot. جاء ذلك خلال عرض عام أقيم في سان فرانسيسكو، حيث قام الروبوت بتوصيل سلطة إلى طاولة إحدى السيدات. أمضت الشركة أربعة أعوام في تطوير هذا الروبوت المجهز بإطارات ضخمة وملونة والمصمم لنقل الطعام من المطاعم إلى منازل العملاء أو مكاتبهم، في منافسة مع شركات أخرى مثل Serve Robotics وStarship وDoorDash.\n\nتعتمد Hyprlabs على نموذج أعمال يلتزم بإلغاء رسوم التوصيل تماماً للعملاء، حيث تدفع المطاعم رسوم منصة ثابتة بنسبة 10 بالمئة بينما يذهب الإغراء أو البقشيش إلى طاقم المطعم الذي أعد الوجبة، وفقاً لما ذكرته الشركة. وتدعي Hyprlabs أن تكلفة كل عملية توصيل تقل للشركة إلى نحو 20 سنتاً بفضل كفاءة تشغيل روبوتاتها.\n\nصُمم Roobot ليكون قادراً على التعامل مع مختلف التضاريس، إذ تصفه الشركة بأنه الروبوت الوحيد البني للطرق والأرصفة والأماكن المغلقة، وتبلغ سرعته القصوى 25 ميلاً في الساعة مع قدرة على حمل ما يصل إلى 22 رطلاً والعمل لمدة تصل إلى 10 ساعات. كما يمكن للروبوت، الذي يشبه أجهزة Segways الملونة وله أذان لتلقي الأوامر اللفظية، التحول من وضعه المستقيم إلى وضع مدمج يشبه العجلة الكبيرة لتوفير مساحة التخزين والشحن.\n\nتخطط Hyprlabs لإطلاق برنامج تجريبي في مدينة أمريكية لم يُكشف عن اسمها بعد العام المقبل، حيث تقوم الشركة بتجميع 40 وحدة جديدة في مصنعها بمدينة كولونيا الألمانية لاستخدامها في هذا البرنامج التجريبي الذي سيساعد المهندسين في إجراء اختبارات سريعة لتطوير الروبوتات قبل نشرها في الشوارع.",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-12T01:53:32.825060Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "مشروع مؤسس Zoox الجديد يكشف عن روبوت توصيل متغير الشكل",
+    "arabicSummary": "كشفت شركة Hyprlabs النقاب عن روبوت التوصيل Roobot الذي يتميز بقدرته على التعامل مع التضاريس المختلفة ونموذج أعمال يلغي رسوم التوصيل على العملاء. أمضت الشركة أربع سنوات في تطوير الروبوت الذي يمكنه التحول والتنقل بسرعة تصل إلى 25 ميلاً في الساعة.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "draft-bf81f85f80fb0163",
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-11T23:13:05Z",
+    "sourceName": "The Verge AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+    "content": "أصبح بإمكان أداة اكتشاف المحتوى الذكي من Google عرض معلومات مستمدة من بيانات C2PA، مثل التطبيقات المستخدمة وسجل التعديلات. وأصبحت أداة SynthID Detector قادرة على رصد بيانات C2PA لتحديد المزيد من حالات الوسائط المُولَّدة أو المُعدَّلة بواسطة الذكاء الاصطناعي، وتقديم معلومات خلفية حول طريقة صنعها.\n\nتُعد SynthID تقنية علامة مائية تطويرها Google للإشارة إلى ما إذا كان المحتوى المُحمَّل قد تم إنشاؤه أو تعديله باستخدام الذكاء الاصطناعي، مع العلم أن عدداً قليلًا من الشركات يدعمها حالياً ومنها OpenAI وNvidia وKakao وApple. في المقابل، تحظى بيانات C2PA بدعم قائمة أوسع من الأدوات تتضمن Adobe Photoshop وكاميرات من شركات مثل Canon وNikon وSony، حيث توفر تفاصيل مثل الجهة المنتجة، والتطبيقات أو الأدوات المحددة المستخدمة في الإنشاء والتعديل، والأصول المستخدمة، وتسلسل زمن التغييرات. وقد بدأت أداة اكتشاف المحتوى بالانتشار عالمياً.\n\nذكرت Google في منشور مدونتها أن منصة الفيديو والأفاتار المعتمدة على الذكاء الاصطناعي HeyGen ستبدأ في استخدام SynthID. بالإضافة إلى ذلك، أتاحت Google Cloud واجهة البرمجة Verify AI بشكل عام للصور بدءاً من يوم الخميس، حيث تقوم هذه الواجهة بفحص بكسرات الصور بحثاً عن خصائص الذكاء الاصطناعي التوليدي والتحقق من بيانات C2PA المتضمنة للتوقيعات الرقمية المشفرة والكيان الموقّع المعتمد واستهلاك النموذج وسجل التعديلات المسجل.",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-12T01:53:32.825060Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "أداة SynthID Detector من Google تدعم بيانات C2PA",
+    "arabicSummary": "أصبحت أداة SynthID Detector من Google قادرة على رصد بيانات C2PA لتحديد الوسائط المُولَّدة أو المُعدَّلة بواسطة الذكاء الاصطناعي. كما أعلنت Google عن تحديثات تخص منصة HeyGen وGoogle Cloud.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "draft-27f4c2a978b7c78c",
     "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
     "category": "أجهزة وتقنيات",
@@ -218,10 +260,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
     "summary": "Surveillance hawks in Congress failed to sneak a controversial warrantless wiretapping authority into the National Defense Authorization Act (NDAA), seemingly scuttling their last-ditch effort to reauthorize Section 702 of the Foreign Intelligence Surveillance Act (FISA) before the holiday recess. But the fight for FISA isn't over yet - the House Rules Committee will reportedly revisit […]",
-    "content": "",
+    "content": "فشل دعاة المراقبة في الكونغرس في إدراج صلاحيات التنصت بدون إذن ضمن قانون تفويض الدفاع الوطني (NDAA)، مما أدى إلى تعثر محاولتهم الأخيرة لإعادة تفويض القسم 702 من قانون مراقبة الاستخبارات الأجنبية (FISA) قبل عطلة العيد. ورغم هذا التعثر، فإن المعركة بشأن القسم 702 لم تنته بعد، حيث تشير التقارير إلى أن لجنة القواعد في مجلس النواب ستعيد النظر في إعادة تفويض القسم 702 الأسبوع المقبل.\n\nتضمن قانون تفويض الدفاع الوطني (NDAA)، وهو قانون إنفاق دفاعي ضخم يقع في 4110 صفحات، القسم 702 من قانون FISA الذي يسمح بالتنصت بدون إذن على الأهداف الأجنبية خارج الولايات المتحدة. وقد فشل مشروع القانون بنتيجة 197 صوتاً مقابل 224 صوتاً، وغالباً على أسس حزبية، على الرغم من انشقاق 14 جمهورياً صوتوا ضد القانون لافتقاره إلى إصلاحات حقيقية في القسم 702.\n\nأكد النائب مايك روجرز، رئيس لجنة القواعد بمجلس النواب، لموقع Politico أن قانون تفويض الدفاع الوطني كان ليتم تمريره لولا قضية FISA. وقبل التصويت، ضغط مدير الاستخبارات الوطنية جاي كلايتون على المشرعين لتمرير تمديد القسم 702، وفقاً لتقارير Politico، بينما واصلت القيادة رفض تقديم نسخة تتضمن إصلاحات.\n\nعلى عكس المعارك التشريعية الأخرى، لا تُعد المعركة حول القسم 702 حزبية بحتة، حيث يدفع بعض الديمقراطيين نحو إعادة تفويض \"نظيفة\"، بينما يطالب منتقدو القسم من الديمقراطيين التقدميين وأعضاء تكتل الحرية الجمهوري بمتطلبات مذكرة للبحث وإغلاق ثغرة \"البحث الخلفي\". ورغم أن السلطة انتهت تقنياً في شهر يونيو، إلا أن احكامها تظل سارية حتى شهر مارس القادم.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-11T19:40:30.382236Z"
+    "collectedAt": "2026-12-11T19:40:30.382236Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "إفشال محاولة تمرير تمديد التنصت بدون إذن في الكونغرس مؤقتاً",
+    "arabicSummary": "فشل مؤيدو المراقبة في الكونغرس في إدراج صلاحيات التنصت بدون إذن ضمن قانون تفويض الدفاع الوطني (NDAA). ومع ذلك، تستعد لجنة القواعد في مجلس النواب لإعادة النظر في إعادة تفويض القسم 702 الأسبوع المقبل.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-06e52414936bcc8a",
@@ -232,10 +281,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
     "summary": "A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with several other high-profile figures after discovering vulnerabilities across international border control systems, as reported earlier by the Associated Press and CNBC. In a post on his blog, researcher Eaton Zveare writes that […]",
-    "content": "",
+    "content": "تمكن الباحث في مجال الأمن السيبراني Eaton Zveare من الوصول إلى تفاصيل جوازات سفر تخص رئيس تنفيذ شركة OpenAI الـ Sam Altman، وBill Gates، والأمير هاري وزوجته Meghan Markle، إلى جانب شخصيات بارزة أخرى، وذلك بعد اكتشاف ثغرات عبر أنظمة مراقبة الحدود الدولية.\n\nوفي منشور على مدونته، كتب الباحث Eaton Zveare أنه حصل على حق الوصول إلى ملايين السجلات بعد اختراق الواجهة الخلفية لأنظمة الهجرة التي تديرها نيجيريا وإثيوبيا وفيجي وسريلانكا وزامبيا وغانا. وقد قدم بحثه في مؤتمر Black Hat للأمن السيبراني يوم الخميس، مبيناً أن جميع الثغرات قد تم إصلاحها منذ ذلك الحين. وكشفت النتائج أن نيجيريا كانت الأكثر تأثراً بالثغرات الأمنية التي منحته الوصول إلى أكثر من 830 ألف طلب جواز سفر عبر 54 دولة وسفارة، مع القدرة على الموافقة عليها أو رفضها.\n\nبدأ Zveare مشروعه في عام 2025 بعد اكتشاف نظام خلفي لجوازات السفر النيجيرية عبر بحث Bing، ومن ثم اكتشف ثغرات في واجهات برمجة التطبيقات سمحت له بالعثور على تفاصيل جوازات السفر والصور الخاصة بشخصيات بارزة أخرى مثل Angelina Jolie، والرئيس الفرنسي Emmanuel Macron، ورئيس وزراء الهند Narendra Modi، والملكة Mary ملكة الدنمارك، والرئيس الألماني Frank-Walter Steinmeier، ورئيس وزراء المملكة المتحدة الأسبق Boris Johnson. وقد أفصح الباحث عن الثغرة لنيجيريا في ديسمبر 2025، وأكدت مصلحة الهجرة النيجيرية في منشور على منصة X أنها اتخذت خطوات لمعالجة الثغرات المحددة وأدخلت طبقات متعددة من الأمان.\n\nوفي مقابلة مع BBC، ذكر Zveare أنه استخدم أدوات وتقنيات تقليدية لاستغلال الثغرات عبر أنظمة الهجرة، مضيفاً أن نماذج الذكاء الاصطناعي الحالية كان بإمكانها العثور على هذه الأمور في أقل من يوم.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-11T19:40:30.382236Z"
+    "collectedAt": "2026-12-11T19:40:30.382236Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "باحث أمني يصل إلى جوازات سفر شخصيات بارزة عبر ثغرات أنظمة الهجرة",
+    "arabicSummary": "تمكن باحث أمني من الوصول إلى بيانات جوازات سفر شخصيات بارزة، بينهم Sam Altman وBill Gates، بعد اكتشاف ثغرات في أنظمة مراقبة الحدود الدولية. وأكد الباحث أنه تم إصلاح جميع الثغرات.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-b827c50a7456b365",
@@ -385,27 +441,6 @@
     "aiModel": "gemini-3.5-flash-lite"
   },
   {
-    "id": "draft-2982ced6e358543a",
-    "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-    "category": "أجهزة وتقنيات",
-    "publishedAt": "2026-12-11T04:51:12Z",
-    "sourceName": "The Verge Technology",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-    "summary": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly half a minute to clap and shout, he added a call to action: He asked […]",
-    "content": "فاز استوديو الألعاب House House بجائزة Games for Impact في فعالية The Game Awards عن لعبته Big Walk، حيث صعد المطور جيك ستراسر لتقديم رسالة للحاضرين قوبلت بتصفيق استمر خمس وعشرين ثانية. وبعد أن منح الجمهور نحو نصف دقيقة للتصفيق والهتاف، أطلق عبارة Free Palestine داعياً الجمهور، الذي شمل 1.6 مليون مشاهد مباشر على بث YouTube الرئيسي وحده، إلى مقاطعة منتجات الألعاب الخاصة بـ Microsoft.\n\nوقال ستراسر خلال كلمته: \"هناك أشياء يمكننا القيام بها معاً لمحاولة إنهاء هذه الإبادة الجماعية. ألغوا اشتراك Game Pass الخاص بكم، قاطعوا ألعاب Xbox، وفلسطين حرة\". ولم يكن واضحاً ما إذا كانت هذه الرسالة قد شكلت مفاجأة لفعالية The Game Awards ومضيفها جيف كيلي اللذين يعتمدان على Microsoft وناشرين كبار آخرين لإعلانات الألعاب الحصرية التي تجذب المشاهدين للعرض.\n\nوأكد استوديو House House لموقع The Verge أنه سحب لعبة Untitled Goose Game من متجر Xbox تماشياً مع حركة المقاطعة وسحب الاستثمارات وفرض العقوبات BDS التي تقودها فلسطين، والتي صنفت Microsoft كهدف أولوية بسبب عملها مع وزارة الدفاع الإسرائيلية. وتخطت لعبة Big Walk التي فازت بالجائزة الإصدار على منصة Xbox تماماً للسبب ذاته.\n\nوفي نهاية الفقرة، عقب المضيف جيف كيلي بالقول: \"تهانينا يا جيك وفريق Big Walk\" بعد مغادرة ستراسر للمسرح، حيث أفيد بأنه جلس مباشرة عبر الممر من فريق Xbox التابع لشركة Microsoft. كما أضاف مطورو لعبة Mina the Hollower التي فازت بجائزة Best Independent Game عبارة Free Palestine في نهاية خطابهم أيضاً خلال نفس الليلة.",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-11T04:51:28.815776Z",
-    "sourceFetchAttempts": 1,
-    "arabicTitle": "مطور Big Walk يطلق شعار Free Palestine ويدعو لمقاطعة Xbox في The Game Awards",
-    "arabicSummary": "وجه المطور جيك ستراسر رسالة دعم لفلسطين ودعوة لمقاطعة منتجات الألعاب التابعة لـ Microsoft خلال فعالية The Game Awards. كما أزال استوديو House House لعبة Untitled Goose Game من متجر Xbox.",
-    "editorialNote": "",
-    "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
-  },
-  {
     "id": "draft-011107cbb7b9664c",
     "title": "Nvidia’s stock gives back its Huang bump entirely",
     "category": "الذكاء الاصطناعي",
@@ -440,10 +475,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-    "content": "",
+    "content": "استخدمت Mozilla نظام GPT-6 Cyber لتحديد ثغرات جديدة في متصفح Firefox، وهو متصفح أمضت عقوداً في تعزيز حمايته. وخلال نحو ثلاثة أسابيع من الاختبارات على كود Firefox الحالي، أبلغت Mozilla عن العثور على 146 خطأ، كان من بينها 17 خطأً عالي الخطورة.\n\nبنى الفريق سير عمل يعتمد على الوكلاء حول GPT-6 Cyber لفحص كود Firefox، واختبار الثغرات المشتبه بها باستخدام أدوات اختبار الأمان الخاصة بـ Mozilla، وإنتاج حالات اختبار قابلة لإعادة الإنتاج وإصلاحات مقترحة. وتنتقل النتائج التي يتم التحقق منها إلى عملية المراجعة الهندسية في Mozilla، حيث يقوم مهندسو المتصفح بتقييم الأدلة، وتطوير التصحيحات النهائية، ومراجعتها قبل دمجها في قاعدة رموز Firefox.\n\nاستخدمت Mozilla أيضاً نظام GPT-6 Cyber لإجراء عمليات مسح المتغيرات، حيث يبحث الوكيل عن أنماط مرتبطة بأخطاء الأمان المعروفة عبر قاعدة الكود. وفي إحدى عمليات التشغيل، استخدم الفريق 198 هدفاً مستمداً من الأخطاء عالية الخطورة التي تم إصلاحها في عام 2023 ووجدوا 14 خطأً جديداً، بما في ذلك ثلاثة أخطاء مصنفة على أنها عالية الخطورة.\n\nساعد التعاون بين Mozilla وOpenAI أيضاً في طرح إصلاحات قبل مسابقة الاختراق Pwn2Own لعام 2026. وقبل الحدث بقليل، أبلغ فريق الأمن السيبراني في OpenAI عن ثغرات قامت Mozilla بإصلاحها ونقلها إلى إصدارات Firefox المحدثة، ولم ينجح أي منافس في اختراق Firefox خلال الحدث.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-11T19:40:30.382236Z"
+    "collectedAt": "2026-12-11T19:40:30.382236Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "كيف استخدمت Mozilla نظام GPT-6 Cyber لاكتشاف 146 خطأ في Firefox",
+    "arabicSummary": "أعلنت Mozilla عن اكتشاف 146 خطأ في متصفح Firefox خلال نحو ثلاثة أسابيع من الاختبارات باستخدام GPT-6 Cyber. وقام مهندسو المتصفح بتقييم النتائج ومراجعة الإصلاحات قبل وصولها للمستخدمين.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-afe76e65272a854f",
@@ -867,20 +909,6 @@
     "collectedAt": "2026-12-11T22:18:19.644837Z"
   },
   {
-    "id": "draft-aca9324069f97c06",
-    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-10T02:00:00Z",
-    "sourceName": "TechCrunch AI",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-    "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-    "content": "",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-11T04:51:28.815776Z"
-  },
-  {
     "id": "draft-157522e8de9b10b3",
     "title": "Nvidia just issued a slew of new warnings about problems with its business",
     "category": "الذكاء الاصطناعي",
@@ -919,6 +947,20 @@
     "imageCredit": "Unsplash — صورة توضيحية",
     "imageRightsStatus": "unsplash_library",
     "publishedToProductionAt": "2026-12-10T01:55:35.806388Z"
+  },
+  {
+    "id": "draft-24af17d4f6e9c01a",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-09T22:30:00Z",
+    "sourceName": "Google AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-12T01:53:32.825060Z"
   },
   {
     "id": "draft-f2944333fc3d4fb9",
@@ -1289,6 +1331,20 @@
     "imageCredit": "Unsplash — صورة توضيحية",
     "imageRightsStatus": "unsplash_library",
     "publishedToProductionAt": "2026-12-08T01:30:42.291937Z"
+  },
+  {
+    "id": "draft-c1161beae27cd07e",
+    "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+    "category": "أجهزة وتقنيات",
+    "publishedAt": "2026-12-07T23:05:46Z",
+    "sourceName": "NVIDIA",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+    "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-12T01:53:32.825060Z"
   },
   {
     "id": "draft-1db277e961ee58c4",
