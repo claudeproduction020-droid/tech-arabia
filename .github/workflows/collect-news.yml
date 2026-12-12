@@ -81,6 +81,8 @@ jobs:
         run: python scripts/prepare_arabic_drafts.py
 
       - name: Automatically publish only drafts that pass every quality gate
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: python scripts/publish_ready_news.py
 
       - name: Generate crawlable static article pages and sitemap
