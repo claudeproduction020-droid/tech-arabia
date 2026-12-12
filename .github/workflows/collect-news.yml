@@ -42,6 +42,9 @@ jobs:
             pip install -r requirements.txt
           fi
 
+      - name: Validate publishing script syntax
+        run: python -m py_compile scripts/publish_ready_news.py
+
       - name: Collect RSS and Atom news
         run: python scripts/fetch_news.py
 
