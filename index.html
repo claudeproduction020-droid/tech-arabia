@@ -147,7 +147,7 @@ const menuOpen=document.getElementById("menu-open");
 const menuClose=document.getElementById("menu-close");
 const backdrop=document.getElementById("drawer-backdrop");
 const categoryButtons=[...document.querySelectorAll(".category-button")];
-let newsItems=[],articleItems=[],selectedCategory="";
+let newsItems=[],articleItems=[],selectedCategory=new URLSearchParams(location.search).get("section")||"";
 function setEditorialText(element,value){
  const text=String(value??"");
  const pattern=/[A-Za-z][A-Za-z0-9._+#/-]*/g;
@@ -345,7 +345,7 @@ function renderNews(){
  let previousImage="";
  const sectionCards=[
   {name:"الذكاء الاصطناعي",key:"الذكاء الاصطناعي",image:"https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=700&q=85",color:"#2dd4bf"},
-  {name:"الأجهزة والتقنيات",key:"الأجهزة والصناعات التقنية",image:"https://images.unsplash.com/photo-151938 last?auto=format&fit=crop&w=700&q=85",color:"#f2b65d"},
+  {name:"الأجهزة والتقنيات",key:"الأجهزة والصناعات التقنية",image:"https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=85",color:"#f2b65d"},
   {name:"الأمن السيبراني",key:"الأمن السيبراني",image:"https://images.unsplash.com/photo-1550703125-ea4b3a7e4f3c?auto=format&fit=crop&w=700&q=85",color:"#60a5fa"},
   {name:"الشروحات والأدلة الرقمية",key:"الشروحات",image:"https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=85",color:"#9b7bff"}
  ];
