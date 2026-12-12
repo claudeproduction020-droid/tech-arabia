@@ -72,6 +72,8 @@ body.drawer-open .drawer{transform:translateX(0)}
 .news-item .news-tag,.featured-copy .news-tag{background:color-mix(in srgb,var(--category-accent,#398bff) 24%,#101a2b);color:#fff;border:1px solid color-mix(in srgb,var(--category-accent,#398bff) 65%,transparent)}
 
 .news-item-image{width:36%;min-width:124px;max-width:220px;height:154px;align-self:center;object-fit:cover;border-radius:10px;background:#17263b}
+.news-item-image[src*="simpleicons.org"]{object-fit:contain;padding:12px;background:#0b1220;border:1px solid #26364e}
+.featured-image[src*="simpleicons.org"]{object-fit:contain;padding:22px;background:#0b1220}
 .news-item-copy{min-width:0;display:flex;flex:1;flex-direction:column;justify-content:center;align-items:flex-end;direction:rtl;text-align:right;gap:4px}
 .news-item-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:nowrap;width:100%;margin-top:auto;padding-top:6px;border-top:1px solid #26364e;direction:rtl;text-align:right}
 .news-item .news-tag{margin:0;font-size:9px;padding:1px 6px;line-height:1.6;order:0;flex:none}.news-item .news-time{order:0;margin-inline-start:0;text-align:left;flex:none}
@@ -357,7 +359,7 @@ categoryButtons.forEach(button=>button.addEventListener("click",()=>{
 newsSearch.addEventListener("input",renderNews);
 fetch("/news.json").then(response=>{if(!response.ok)throw new Error("news.json");return response.json();}).then(records=>{
  newsItems=records.filter(item=>item.published===true).sort((a,b)=>{const dateA=Date.parse(a.publishedAt||"");const dateB=Date.parse(b.publishedAt||"");return (Number.isFinite(dateB)?dateB:0)-(Number.isFinite(dateA)?dateA:0);}).map(item=>({
-  title:item.title||"خبر تقني",summary:item.summary||"",content:item.content||"",sourceName:item.sourceName||"",image:item.imageUrl&&!item.imageUrl.includes("simpleicons.org")?item.imageUrl:"",category:editorialCategory(item),publishedAt:item.publishedAt||"",
+  title:item.title||"خبر تقني",summary:item.summary||"",content:item.content||"",sourceName:item.sourceName||"",image:item.imageUrl||"",category:editorialCategory(item),publishedAt:item.publishedAt||"",
   url:"/news-pages/"+encodeURIComponent(item.id)+"/"
  }));
  return fetch("/articles.json").then(response=>{if(!response.ok)throw new Error("articles.json");return response.json();}).then(records=>{
