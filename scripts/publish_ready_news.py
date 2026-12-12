@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """Publish only fully prepared, source-grounded, quality-checked Tech Arabia drafts."""
 import json
+import os
 import re
 import sys
+import urllib.parse
+import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote
@@ -103,8 +106,38 @@ def matches_brand_term(text, term):
     return term in text
 
 
-def ensure_illustrative_image(item):
+def pexels_image(search_text, used_urls):
+    """Optionally retrieve a relevant, unique landscape photo from Pexels using its API key."""
+    api_key = os.getenv("PEXELS_API_KEY", "").strip()
+    if not api_key:
+        return None
+    terms = re.findall(r"[A-Za-z][A-Za-z0-9-]{2,}", search_text)
+    query = " ".join(terms[:5]) or "technology innovation"
+    params = urllib.parse.urlencode({"query": query + " technology", "per_page": 12, "orientation": "landscape"})
+    request = urllib.request.Request(
+        "https://api.pexels.com/v1/search?" + params,
+        headers={"Authorization": api_key, "User-Agent": "TechArabiaNews/1.0"},
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=8) as response:
+            data = json.loads(response.read().decode("utf-8"))
+        for photo in data.get("photos", []):
+            src = photo.get("src", {})
+            url = src.get("large") or src.get("large2x") or src.get("landscape")
+            if url and url.startswith("https://") and url not in used_urls:
+                return {
+                    "url": url,
+                    "label": photo.get("alt") or "صورة تقنية من Pexels",
+                    "credit": "Pexels — " + str(photo.get("photographer") or "صورة توضيحية"),
+                }
+    except Exception as exc:
+        print("Pexels image search unavailable; using Unsplash fallback:", str(exc))
+    return None
+
+
+def ensure_illustrative_image(item, used_urls=None):
     """Keep only explicitly licensed source images or Unsplash library images."""
+    used_urls = set(used_urls or [])
     existing_url = str(item.get("imageUrl") or "").strip()
     existing_alt = str(item.get("imageAlt") or "").strip()
     rights_ok = (
@@ -132,11 +165,27 @@ def ensure_illustrative_image(item):
     # Company marks are poor cover images and often render as tiny/blank previews
     # when shared on social networks. Use a licensed source photo only when
     # its reuse rights were explicitly verified; otherwise choose Unsplash.
-    if unsplash_ok:
+    if unsplash_ok and existing_url not in used_urls:
         item["imageRightsStatus"] = "unsplash_library"
         return "existing_unsplash"
 
+    pexels = pexels_image(search_text, used_urls)
+    if pexels:
+        item["imageUrl"] = pexels["url"]
+        item["imageAlt"] = pexels["label"] or "صورة توضيحية مرتبطة بموضوع الخبر"
+        item["imageCredit"] = pexels["credit"]
+        item["imageRightsStatus"] = "pexels_library"
+        item.pop("imageLicense", None)
+        item.pop("imageSourceUrl", None)
+        return "assigned_pexels"
+
     selected = DEFAULT_IMAGE
+    matching = [rule for rule in IMAGE_LIBRARY if any(key in search_text for key in rule["keys"])]
+    alternatives = [rule for rule in IMAGE_LIBRARY if rule["url"] not in used_urls]
+    if matching:
+        selected = matching[0]
+    if alternatives:
+        selected = next((rule for rule in alternatives if rule in matching), alternatives[0])
     for rule in IMAGE_LIBRARY:
         if any(key in search_text for key in rule["keys"]):
             selected = rule
@@ -239,7 +288,8 @@ def main():
             print("SECTION 24-HOUR LIMIT: keeping draft in queue:", item.get("id", "unknown"), "|", section)
             continue
 
-        image_status = ensure_illustrative_image(item)
+        used_image_urls = {str(existing.get("imageUrl") or "") for existing in news}
+        image_status = ensure_illustrative_image(item, used_image_urls)
         # Image availability must never block publication: enforce a known
         # HTTPS editorial fallback before evaluating the article's quality.
         if not str(item.get("imageUrl") or "").startswith("https://"):
@@ -256,8 +306,8 @@ def main():
             print("Assigned an illustrative Unsplash image:", item.get("id", "unknown"), "|", item.get("imageAlt", ""))
         elif image_status == "licensed_source":
             print("Using source image with explicit reusable license:", item.get("id", "unknown"), "|", item.get("imageLicense", ""))
-        elif image_status == "company_logo":
-            print("Assigned company identification mark:", item.get("id", "unknown"), "|", item.get("imageCredit", ""))
+        elif image_status == "assigned_pexels":
+            print("Assigned unique Pexels photo:", item.get("id", "unknown"), "|", item.get("imageCredit", ""))
 
         # Editorial language guard: catch known translation artifacts and malformed
         # mixed Arabic/English phrasing before automatic publication. This is a
