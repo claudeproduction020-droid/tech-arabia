@@ -381,7 +381,7 @@ function createNewsCard(item,featured=false,imageOverride=""){
 function renderNews(){
  const query=normalizeSearchText(newsSearch.value);
  const filteredNews=newsItems.filter(item=>matchesSearch(query,[item.title,item.summary,item.content,item.sourceName,item.category])&&(!selectedCategory||editorialCategory(item)===selectedCategory));
- const filteredArticles=query?articleItems.filter(item=>matchesSearch(query,[item.title,item.excerpt,item.content,item.category])&&(!selectedCategory||editorialCategory(item)===selectedCategory)):[];
+ const filteredArticles=(query||selectedCategory==="الشروحات")?articleItems.filter(item=>matchesSearch(query,[item.title,item.excerpt,item.content,item.category])&&(!selectedCategory||selectedCategory==="الشروحات"||editorialCategory(item)===selectedCategory)):[];
  const filtered=[...filteredNews,...filteredArticles].sort((a,b)=>{
   const dateA=Date.parse(a.publishedAt||"");
   const dateB=Date.parse(b.publishedAt||"");
