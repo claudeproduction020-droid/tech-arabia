@@ -186,10 +186,6 @@ def ensure_illustrative_image(item, used_urls=None):
         selected = matching[0]
     if alternatives:
         selected = next((rule for rule in alternatives if rule in matching), alternatives[0])
-    for rule in IMAGE_LIBRARY:
-        if any(key in search_text for key in rule["keys"]):
-            selected = rule
-            break
 
     item["imageUrl"] = selected["url"]
     item["imageAlt"] = "صورة توضيحية عن " + selected["label"] + "، وليست صورة للحدث نفسه"
