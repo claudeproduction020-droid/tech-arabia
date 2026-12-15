@@ -144,6 +144,7 @@ def main():
             ET.SubElement(node, f"{{{ns['sm']}}}lastmod").text = date
         ET.SubElement(node, f"{{{ns['sm']}}}changefreq").text = "weekly"
         ET.SubElement(node, f"{{{ns['sm']}}}priority").text = "0.8"
+    ET.register_namespace("", ns["sm"])
     ET.indent(tree, space="  ")
     SITEMAP_FILE.write_bytes(ET.tostring(root, encoding="utf-8", xml_declaration=True))
     print(f"Generated {len(published)} static article pages and updated sitemap.")
