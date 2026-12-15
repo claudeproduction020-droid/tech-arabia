@@ -116,12 +116,25 @@ def main():
     tree = ET.parse(SITEMAP_FILE)
     root = tree.getroot()
     ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-    # Keep the site's non-article URLs; replace legacy query-string article URLs
-    # with stable, server-rendered article URLs.
+    # Keep static/non-article URLs, but remove both legacy query-string article
+    # URLs and previously generated static article URLs before rebuilding the
+    # article section. This prevents sitemap growth and duplicate URLs on every
+    # scheduled collection/publication run.
     for node in list(root.findall("sm:url", ns)):
         loc = node.find("sm:loc", ns)
-        if loc is not None and "/news-article.html?id=" in (loc.text or ""):
+        url = (loc.text or "").strip() if loc is not None else ""
+        if "/news-article.html?id=" in url or "/news-pages/" in url:
             root.remove(node)
+
+    # Deduplicate any remaining static URLs while preserving their first entry.
+    seen_static_urls = set()
+    for node in list(root.findall("sm:url", ns)):
+        loc = node.find("sm:loc", ns)
+        url = (loc.text or "").strip() if loc is not None else ""
+        if url and url in seen_static_urls:
+            root.remove(node)
+        elif url:
+            seen_static_urls.add(url)
     for item in published:
         ident = str(item["id"])
         node = ET.SubElement(root, f"{{{ns['sm']}}}url")
