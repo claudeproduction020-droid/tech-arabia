@@ -1,60 +1,59 @@
 <?xml version='1.0' encoding='utf-8'?>
-<ns0:urlset xmlns:ns0="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <ns0:url>
+<ns0:url>
     <ns0:loc>https://tech-arabia-3gd.pages.dev/</ns0:loc>
     <ns0:lastmod>2026-12-06</ns0:lastmod>
     <ns0:changefreq>daily</ns0:changefreq>
     <ns0:priority>1.0</ns0:priority>
   </ns0:url>
-  <ns0:url>
+<ns0:url>
     <ns0:loc>https://tech-arabia-3gd.pages.dev/news.html</ns0:loc>
     <ns0:lastmod>2026-12-06</ns0:lastmod>
     <ns0:changefreq>daily</ns0:changefreq>
     <ns0:priority>0.9</ns0:priority>
   </ns0:url>
-  <ns0:url>
+<ns0:url>
     <ns0:loc>https://tech-arabia-3gd.pages.dev/article.html?id=ai-tools</ns0:loc>
     <ns0:lastmod>2026-12-04</ns0:lastmod>
     <ns0:changefreq>monthly</ns0:changefreq>
     <ns0:priority>0.7</ns0:priority>
   </ns0:url>
-  <ns0:url>
+<ns0:url>
     <ns0:loc>https://tech-arabia-3gd.pages.dev/article.html?id=cloud-basics</ns0:loc>
     <ns0:lastmod>2026-12-04</ns0:lastmod>
     <ns0:changefreq>monthly</ns0:changefreq>
     <ns0:priority>0.7</ns0:priority>
   </ns0:url>
-  <ns0:url>
+<ns0:url>
     <ns0:loc>https://tech-arabia-3gd.pages.dev/article.html?id=phone-buying</ns0:loc>
     <ns0:lastmod>2026-12-04</ns0:lastmod>
     <ns0:changefreq>monthly</ns0:changefreq>
     <ns0:priority>0.7</ns0:priority>
   </ns0:url>
-  <ns0:url>
+<ns0:url>
     <ns0:loc>https://tech-arabia-3gd.pages.dev/article.html?id=cybersecurity</ns0:loc>
     <ns0:lastmod>2026-12-04</ns0:lastmod>
     <ns0:changefreq>monthly</ns0:changefreq>
     <ns0:priority>0.7</ns0:priority>
   </ns0:url>
-  <ns0:url>
+<ns0:url>
     <ns0:loc>https://tech-arabia-3gd.pages.dev/article.html?id=web-accessibility</ns0:loc>
     <ns0:lastmod>2026-12-04</ns0:lastmod>
     <ns0:changefreq>monthly</ns0:changefreq>
     <ns0:priority>0.7</ns0:priority>
   </ns0:url>
-  <ns0:url>
+<ns0:url>
     <ns0:loc>https://tech-arabia-3gd.pages.dev/article.html?id=tech-news-check</ns0:loc>
     <ns0:lastmod>2026-12-04</ns0:lastmod>
     <ns0:changefreq>monthly</ns0:changefreq>
     <ns0:priority>0.7</ns0:priority>
   </ns0:url>
-  <ns0:url>
+<ns0:url>
     <ns0:loc>https://tech-arabia-3gd.pages.dev/privacy.html</ns0:loc>
     <ns0:lastmod>2026-12-04</ns0:lastmod>
     <ns0:changefreq>yearly</ns0:changefreq>
     <ns0:priority>0.3</ns0:priority>
   </ns0:url>
-  <ns0:url>
+<ns0:url>
     <ns0:loc>https://tech-arabia-3gd.pages.dev/editorial-policy.html</ns0:loc>
     <ns0:lastmod>2026-12-04</ns0:lastmod>
     <ns0:changefreq>yearly</ns0:changefreq>
