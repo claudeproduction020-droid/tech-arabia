@@ -29,7 +29,7 @@ def render(item):
     url = f"{BASE}/news-pages/{quote(ident, safe='')}/"
     title = clean_text(item.get("title")) or "خبر تقني"
     summary = clean_text(item.get("summary")) or title
-    content = str(item.get("content") or "").strip()
+    content = str(item.get("content") or "").replace("\\n", "\n").strip()
     category = clean_text(item.get("category")) or "تقنية"
     date = clean_text(item.get("publishedAt") or item.get("date"))
     source = clean_text(item.get("sourceName")) or "المصدر الأصلي"
@@ -142,8 +142,8 @@ def main():
         date = clean_text(item.get("updatedAt") or item.get("publishedAt") or item.get("date"))[:10]
         if re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
             ET.SubElement(node, f"{{{ns['sm']}}}lastmod").text = date
-        ET.SubElement(node, f"{{{ns['sm']}}}changefreq").text = "weekly"
-        ET.SubElement(node, f"{{{ns['sm']}}}priority").text = "0.8"
+        ET.SubElement(node, f"{{{ns['sm']}}}changefreq").text = "yearly" if ident.startswith("archive-") else "weekly"
+        ET.SubElement(node, f"{{{ns['sm']}}}priority").text = "0.5" if ident.startswith("archive-") else "0.8"
     ET.register_namespace("", ns["sm"])
     ET.indent(tree, space="  ")
     SITEMAP_FILE.write_bytes(ET.tostring(root, encoding="utf-8", xml_declaration=True))
