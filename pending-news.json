@@ -55,13 +55,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
     "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-    "content": "",
+    "content": "أعلنت شركة Goodfire الناشئة في مجال أمان الذكاء الاصطناعي، والتي تساعد مختبرات الذكاء الاصطناعي على تفسير سلوك النماذج، عن جمع 200 مليون دولار في جولة تمويلية من الفئة C قادتها شركة NEA. ووفقاً لما أفادت به Semafor، فقد قدرت جولة الاستثمار الشركة بقيمة 2.1 مليار دولار.\n\nتأسست الشركة في يونيو 2024 لمساعدة المختبرات على فهم نماذجها بشكل أفضل نظراً لأن سلوك هذه النماذج القوية ليس متوقعاً دائماً أو مرغوباً فيه. وتندمج Goodfire داخل المختبرات لتدقيق مجالات مثل تكوين النماذج والسلوك بهدف فهم سبب تصرف الذكاء الاصطناعي بالطريقة التي يتصرف بها، وصولاً إلى محاذاة أفضل تنفذ أوامر البشر وقواعد الأمان بدقة أكبر.\n\nفي نوفمبر، أعلنت Goodfire أنها كانت واحدة من عدد قليل من المدققين الذين استأجرتهم OpenAI لإجراءات الأمان الجديدة الخاصة بها، إلى جانب منظمات أخرى مثل Apollo Research وMETR وTransluce. وشملت جولة التمويل مشاركة مستثمرين آخرين مثل Zanbato وBattery Ventures وSound Ventures، بالإضافة إلى الداعمين السابقين Lightspeed وJuniper Ventures وMenlo Park Ventures وSalesforce.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-16T01:25:10.440534Z",
-    "sourceFetchAttempts": 2,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "sourceFetchAttempts": 3,
+    "aiStatus": "draft_ready",
+    "arabicTitle": "شركة Goodfire المتخصصة في أمان الذكاء الاصطناعي ترفع تمويلها إلى 200 مليون دولار بقيمة 2.1 مليار دولار",
+    "arabicSummary": "جمعت شركة Goodfire الناشئة في مجال أمان الذكاء الاصطناعي 200 مليون دولار في جولة تمويلية بقيمة 2.1 مليار دولار. وتعمل الشركة كمدقق أمان لشركات مثل OpenAI.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-cb54ba7291cbad39",
@@ -285,7 +289,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-15T22:29:42.019065Z"
+    "collectedAt": "2026-12-15T22:29:42.019065Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-17ed63382734bfc3",
@@ -296,10 +303,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
     "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing […]",
-    "content": "",
+    "content": "أعلنت Google عن إطلاق Lyria 4، أحدث نسخة من نظام الذكاء الاصطناعي المخصص لصناعة الموسيقى. يبدأ الإصدار الجديد بإنشاء مخطط هيكلي للأغنية قبل توليدها، ويشمل ذلك الأقسام المختلفة مثل المقدمة، والتصاعد، والقصيدة، واللازمة، والجسر، والخاتمة، إلى جانب سرعة الإيقاع، والآلات الموسيقية، والأسلوب، والكلمات. وتتميز هذه الأقسام بتضمنها طوابع زمنية تتيح توجيه الذكاء الاصطناعي لتعديل مقاطع أو آلات أو كلمات معينة دون الحاجة إلى تغيير الأغنية بأكملها أو إعادة إنشائها من الصفر.\n\nتتضمن خيارات التعديل الموسعة في Lyria 4 تعديل المقطوعات بالتحكم في التوجيهات النصية، حيث ذكرت Google أنه يمكن استخدامها لاستخراج أو تبديل أو إعادة تنسيق الآلات حول الأصوات الغنائية والألحان، أو إنشاء نسخ مغطاة تحافظ على الأصوات الأصلية مع استبدال الترتيب الداعم. كما يمتلك النموذج القدرة على تغيير نوع الموسيقى وتوليد تسجلات بديلة بأساليب مثل البوب، وR&B، والأغاني الصوتية، والمقاطع الإلكترونية الراقصة. ووفقاً لـ Google، يستطيع Lyria 4 توليد مقاطع تتراوح مدتها بين 45 وثمس دقائق، وهو ما يمثل زيادة مقارنة بالحد الأقصى السابق البالغ ثلاث دقائق.\n\nيبدأ طرح النموذج الجديد اليوم عبر Google Flow Music، وGemini API، وGoogle AI Studio، وتطبيق Gemini لمشتركي Google AI Ultra. وفي النسخ السابقة من Lyria، اقتصر الأمر على التوجيهات النصية، بينما يتيح الإصدار الحالي استخدام المراجع الصوتية المسجلة، حيث يمكن للمستخدمين رفع مقطع صوتي فردي أو لحن مدندن أو مقطع أسلوبي يتراوح طوله بين 5 إلى 20 ثانية كمرجع أساسي لتوليد أغنية أصلية. إضافة إلى ذلك، أصبح بإمكان المستخدمين ترجمة بعض أو كل كلمات الأغاني إلى عدة لغات تشمل الإنجليزية والإسبانية والفرنسية والإيطالية والبرتغالية واليابانية.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-15T22:29:42.019065Z"
+    "collectedAt": "2026-12-15T22:29:42.019065Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "إطلاق الإصدار الرابع من نموذج Google لتوليد الموسيقى Lyria 4",
+    "arabicSummary": "أعلنت Google عن إطلاق Lyria 4، أحدث إصدار من تقنية الذكاء الاصطناعي لتوليد الموسيقى، والذي يبدأ بوضع مخطط تفصيلي ومحدد زمنياً قبل إنشاء الأغاني. يتيح هذا الإصدار للمستخدمين تعديل مقاطع أو آلات موسيقية أو كلمات محددة دون إعادة توليد الأغنية بالكامل.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-65243fa546e0dd39",
@@ -310,10 +324,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
     "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-    "content": "",
+    "content": "أعلنت شركة Google عن نموذج توليد الموسيقى الجديد Lyria 4، القادر على إنتاج مقاطع صوتية تصل مدتها إلى خمس دقائق. يقدم هذا النموذج تحسينات في اتباع التعليمات والتعديل التكراري، ويستטיع قبول تحميل الملفات لدمجها مع مخرجات التوليد. ويقوم النموذج بفهم بنية الأغنية وتخطيط الإقاعات والأبيات والآلات الموسيقية والتصميم قبل توليد أي نغمة.\n\nيوفر Lyria 4 مخرجات صوتية عالية الجودة مناسبة للإنتاج الموسيقي، مع وعود بتحسين الكلمات المולدة أو استخدام كلمات خاصة بالمستخدم. وتؤكد Google أن تسمية فنان معين في الموجه ستُعتبر إلهامًا واسع النطاق فقط دون تقليد أي شخص، مع وجود مرشحات لمنع تكرار المحتوى المحمي بحقوق النشر. كما يدعم النموذج تحميل عينات صوتية أو حلقات طبول أو مقاطع آلات موسيقية لتوجيه اللحن والأسلوب، مع إمكانية عزل عناصر محددة واستبدالها أو ترجمة الكلمات إلى لغات مختلفة.\n\nسيكون Lyria 4 متاحًا عبر منظومة Google AI بما في ذلك Gemini API وتطبيق Gemini لمشتركي AI Ultra فقط في البداية، بينما سيكون مقره الأساسي في Google Flow Music. وتتضمن المنصة أدوات إنتاج موسيقي تتيح للمستخدمين تعديل الإيقاع أو النوع أو لغة الكلمات، وعرض خط زمني لتحديد أقسام المسار وإجراء تغييرات مستهدفة. وتحمل جميع مخرجات Lyria 4 علامات مائية من SynthID لتتعرف الأنظمة الآلية على كون هذه الأغاني مولدة بالذكاء الاصطناعي.\n\nتتوفر خدمة Flow Music مجانًا مع رصيد لتوليد عدد محدود من المقاطع يوميًا، بينما يحصل مشتركوا اشتراك Google AI على آلاف النقاط والمزيد من عمليات التوليد المتزامنة وعمليات إعادة تعبئة يومية إضافية، وتتوفر أيضًا اشتراكات مستقلة تتراوح تكلفتها بين 6 و48 دولارًا شهريًا.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-15T22:29:42.019065Z"
+    "collectedAt": "2026-12-15T22:29:42.019065Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "Google تعلن عن نموذج الذكاء الاصطناعي الموسيقي Lyria 4",
+    "arabicSummary": "أعلنت Google عن نموذج توليد الموسيقى Lyria 4 الذي يقدم تحكمًا إبداعيًا أكبر وقدرات تعديل متقدمة. يتيح النموذج إنتاج مقاطع صوتية بمدى يصل إلى خمس دقائق ودعم ميزات جديدة للإنتاج الموسيقي.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-4e15380ee7ce05b5",
@@ -327,7 +348,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-15T22:29:42.019065Z"
+    "collectedAt": "2026-12-15T22:29:42.019065Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-e86aae62215a24bc",
