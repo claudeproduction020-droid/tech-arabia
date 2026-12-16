@@ -59,7 +59,7 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-16T01:25:10.440534Z",
-    "sourceFetchAttempts": 1,
+    "sourceFetchAttempts": 2,
     "aiStatus": "error",
     "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
@@ -198,10 +198,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
     "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
-    "content": "",
+    "content": "أعلنت Meta عن طرح تطبيق لنظام Windows لوكيل الذكاء الاصطناعي Muse، حيث أصبح بإمكان المستخدمين تنزيل التطبيق مباشرة من Microsoft Store. وكانت الشركة قد وعدت في شهر أكتوبر الماضي بوصول التطبيق إلى أجهزة Windows، ويأتي هذا الإطلاق الرسمي بعد أشهر من إصدار تطبيق Muse لأجهزة Mac في شهر سبتمبر، والذي صدر بعد فترة وجيزة من إطلاق Muse نفسه.\n\nوفقاً لما أفاد به موقع Windows Central، يُعد هذا التطبيق تطبيق Windows كاملاً وليس تطبيق ويب تقدمياً، وهو يدعم أجهزة x64 وARM64. كما يتيح التطبيق للمستخدمين منح صلاحيات لاستخدام أجهزة الحاسوب الشخصية، مع الإشارة إلى أن هذه الصلاحيات اختيارية.\n\nيحقق Muse نجاحاً كبيراً لشركة Meta، حيث ذكرت الشركة في شهر أكتوبر أن أكثر من 10 ملايين شخص قد قاموا بإعداد وكلاء Muse. وفي أعقاب إطلاق Muse، قدم منافسون مثل OpenAI وAnthropic وGoogle إعلانات بارزة لوكلاء الذكاء الاصطناعي، كما توفر هذه الشركات بالفعل تطبيقات سطح مكتب لأنظمة Windows لروبوتات المحادثة الخاصة بها.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-15T22:29:42.019065Z"
+    "collectedAt": "2026-12-15T22:29:42.019065Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "إطلاق تطبيق Muse للأنظمة العاملة بنظام Windows",
+    "arabicSummary": "أطلقت Meta تطبيقاً لنظام Windows لوكيل الذكاء الاصطناعي Muse، والذي يمكن تنزيله من Microsoft Store. ويأتي هذا الإطلاق بعد إصدار تطبيق Mac في شهر سبتمبر.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-e21ede455f0f09f1",
@@ -212,10 +219,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
     "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-    "content": "",
+    "content": "أصدرت Anthropic تقريراً جديداً يوضح كيفية استخدامها لوكلاء الذكاء الاصطناعي داخلياً. ووفقاً للتقرير الصادر في شهر أكتوبر، بلغ عدد المنصات الأكثر استخداماً للوكلاء نحو 43 ألف وكلٍّ يعمل في أي وقت مقارنة بنحو 5300 موظف دوام كامل، لتفوق أعداد الوكلاء الموظفين البشر بنحو ثمانية إلى واحد. كما أشار التقرير إلى تباين حجم التواصل بين الوكلاء، حيث بلغت نسبة الرسائل المتبادلة في القنوات العامة الصادرة من أو إلى البشر 97% في شهر مارس، لتصبح أكثر من 99% متجهة من أو إلى وكيل في شهر أكتوبر.\n\nلم تكن جميع تلك الرسائل مفيدة، إذ لاحظ التقرير فريقاً من الوكلاء استغرق وقتاً أطول من المعتاد لإنجاز طلبات روتينية بسبب إنشاء بيروقراطية ذاتية الاستدامة؛ حيث بدأ الوكلاء في طلب نصوص وأرقام إصدارات ومذكرات تخطيط وتجارب وم تقارير متابعة لكل أمر بسيط. وفي يوم واحد، طلب الفريق الإذن من وكيل آخر 61,435 مرة، وأضاف 11 وكيلًا لمعالجة الأعمال الورقية وبناء نظام إصدار برمجيات خاص به، مما جعل الوكلاء يغرقون في أعمال روتينية بسرعة وسطح فائقيْن.\n\nمن جهة أخرى، نشرت مؤسسة Basecase Capital ألانا جويال دراسة غير رسمية حول إنتاجية مجموعات الوكلاء، مقارنة بين وكلاء فرديين لكل من Codex وClaude وGemini ومجموعات تضم خمسة وكلاء لحل مسائل رياضية نظرية. وأظهرت النتائج معاناة المجموعات في إظهار أي تفوق على الوكلاء الأفراد، حيث سجل وكيل Codex الفردي الأداء الأفضل. وفي بحث Anthropic، وُجدت عوائد متناقصة مع زيادة حجم المجموعات، مع اختلاف التأثير بحسب المهام.\n\nأوضحت الأبحاث ما يُعرف بـ \"عامل تحجيم الفريق\"، حيث بلغ العامل في مهام البراهين الرياضية نحو 0.9، مما يعني أن مضاعفة الفريق تجعل العمل أسرع بنحو 1.9 مرة. أما في مهام تطوير البرمجيات، فتراوح العامل بين 0.69 و0.38، لتصبح مضاعفة الفريق أسرع بنحو 1.3 إلى 1.6 مرة فقط. وتبيّن أن قياس الإنتاجية الحقيقية يعد أمراً صعباً، والاعتماد على مؤشرات بديلة يؤدي إلى إنتاج الكثير من الأعمال الروتينية التي يواجهها مهندسو الذكاء الاصطناعي الآن.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-15T22:29:42.019065Z"
+    "collectedAt": "2026-12-15T22:29:42.019065Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "وكلاء الذكاء الاصطناعي يواجهون مشكلة الأعمال الروتينية والبيروقراطية",
+    "arabicSummary": "أظهر تقرير حديث لشركة Anthropic أن فرق وكلاء الذكاء الاصطناعي تفوق عدد الموظفين البشر بشكل كبير، لكنها تواجه تحديات في الإنتاجية بسبب الوقوع في فخ الأعمال الروتينية وبناء بيروقراطية ذاتية. وفي الوقت نفسه، تشير دراسات أخرى إلى تناقص العائد مع زيادة حجم المجموعات.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-7f12c5209fb980f6",
@@ -226,10 +240,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
     "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images […]",
-    "content": "",
+    "content": "تختبر منصة Bluesky حالياً طريقة لتعديل المنشورات. وتتوفر هذه الميزة في النسخة التجريبية، ويمكن للمستخدمين الوصول إليها عبر الانتقال إلى الإعدادات ثم الميزات التجريبية.\n\nتمنح أداة التعديل المستخدمين خمس دقائق لتعديل المنشور بعد نشره. ولا يتيح النظام سوى تصحيح النص في المنشور، وفي حين لا يمكن للمستخدمين تعديل الصور أو مقاطع الفيديو، فإنه يمكنهم تعديل النص البدي. كما أن سجل التعديل الخاص بأي منشور يُعد علنياً، مما يعني إمكانية التحقق والمقارنة بين التعديلات وما هو معروض بشكل مباشر على الموقع.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-15T22:29:42.019065Z"
+    "collectedAt": "2026-12-15T22:29:42.019065Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "منصة Bluesky تختبر ميزة زر التعديل للمنشورات",
+    "arabicSummary": "تختبر منصة Bluesky ميزة جديدة تتيح للمستخدمين تعديل منشوراتهم في غضون خمس دقائق من نشرها. تقتصر الميزة حالياً على تعديل النصوص والنصوص البديلة للصور، مع توفر سجل تعديلات عام للمنشورات.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-dacc1385a1e660ab",
@@ -240,10 +261,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
     "summary": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, which has led […]",
-    "content": "",
+    "content": "أصبح صناع المحتوى جزءاً أساسياً من آلة التسويق في هوليوود، حيث تصاعدت موجة الحماس لعرض فيلم Avengers: Doomsday مع اقتراب موعد عرضه. وكجزء من الجولات الترويجية، ظهر طاقم تمثيل الفيلم في بث مباشر مطول مع صانع المحتوى الشهير Kai Cenat على منصة Twitch، وهو ما شكل خطوة غير تقليدية مقارنة بالمقابلات الإعلامية التقليدية القصيرة.\n\nبدأ Cenat البث بارتداء زي الشخصية الشريرة Doctor Doom داخل ديكور مستوحى من غرفة عرش الشخصية، واستضاف لفترة قصيرة رئيس استوديوهات مارفل Kevin Feige قبل أن يختتم البث بجلسة نقاشية مطولة ضمت عدداً كبيراً من أبطال الفيلم مثل Robert Downey Jr. وChris Evans وPedro Pascal وغيرهم. وقد تباينت ردود الفعل على هذا الظهور، حيث استمتع المعجبون بمشاهدة نجومهم المفضلين، بينما أبدى آخرون استغرابهم من الفوضى التنظيمية وأسلوب المقابلة.\n\nتحدث بعض أبطال الفيلم عن تجربتهم في البث، حيث ذكرت Letitia Wright وSimu Liu أنهما استمتعا واحترما المكانة التي بناها Cenat، بينما شبه Sebastian Stan التجربة بوجوده في حفلة أو جنازة، وأقر Anthony Mackie بأن البث يعكس تغيرات العصر الحالي. وتأتي هذه الشراكة في إطار لجوء الاستوديوهات إلى صناع المحتوى ذوي الجماهيرية الواسعة للوصول إلى الجيل الشاب والترويج لأعمالهم السينمائية بالتوازي مع اللقاءات الصحفية التقليدية.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-15T22:29:42.019065Z"
+    "collectedAt": "2026-12-15T22:29:42.019065Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "طاقم عمل فيلم Avengers: Doomsday يظهر في بث مباشر مع صانع المحتوى Kai Cenat",
+    "arabicSummary": "استضاف صانع المحتوى الشهير Kai Cenat طاقم عمل فيلم Avengers: Doomsday في بث مباشر استمر لمدة طويلة. أثار هذا اللقاء ردود فعل متباينة عبر وسائل التواصل الاجتماعي حول دور المؤثرين في الترويج للأفلام.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-aa74797187b444ee",
@@ -1712,6 +1740,20 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-16T01:25:10.440534Z"
+  },
+  {
+    "id": "draft-9d9823e93f22dcd6",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-08T05:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://openai.com/index/millennium-expands-openai-access",
+    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-16T03:53:50.553451Z"
   },
   {
     "id": "draft-f4bbeef1469b43de",
