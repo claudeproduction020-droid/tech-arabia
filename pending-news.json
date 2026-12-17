@@ -63,6 +63,23 @@
     "aiModel": "gemini-3.5-flash-lite"
   },
   {
+    "id": "draft-a9e79e8ade0e8634",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-17T00:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-17T09:57:27.739132Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  },
+  {
     "id": "draft-3c21eefd68205009",
     "title": "Google launches Titanium, its first dedicated frontier cyber model",
     "category": "الذكاء الاصطناعي",
@@ -441,7 +458,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-16T18:55:53.734964Z"
+    "collectedAt": "2026-12-16T18:55:53.734964Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-ebba7d7b1d91adf3",
@@ -452,10 +472,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "summary": "Gemini Titanium logo on a metallic blue background",
-    "content": "",
+    "content": "أعلنت جوجل اليوم عن إطلاق نموذج الأمن السيبراني المتطور Gemini Titanium، والذي يتميز بأداء متقدم في مجالات الدفاع السيبراني. وأوضحت الشركة أن النموذج الجديد متاح للشركاء المعت هندين من خلال فئة جديدة تحمل اسم Fairwind Beacon ضمن برنامج الأمن السيبراني Fairwind Program، وهي فئة مخصصة تتطلب عمليات تدقيق إضافية وضوابط أمان قوية نظراً لطبيعتها الحساسة.\n\nبدأت جوجل بنشر نموذج Gemini Titanium لفرق مختصة داخل الشركة بهدف تعزيز مرونة أنظمتها، إضافة إلى التعاون مع باحثين أمنيين. وقد استخدم فريق الأمان في Chrome أداة الكشف التلقائي عن الثغرات وإصلاحها CodeMender لاختبار النموذج على قاعدة بيانات Chromium، حيث اكتشف النموذج ثغرات أكثر مقارنة بالنماذج المنافسة، إضافة إلى توليد إصلاحات ذات جودة عالية في نسبة كبيرة من الحالات. كما قيّمت شركة Wiz النموذج داخل أداة اختبار الاختراق Red Agent، مسجلة نتائج متقدمة في الوصول إلى الثغرات واكتشافها.\n\nإلى جانب ذلك، تعاونت Mandiant Consulting مع جوجل لاختبار النموذج في سيناريوهات دفاعية محددة ضمن بيئة معزولة، حيث أظهر قدرة عالية على محاكاة أداء الفرق الحمراء. كما استخدم فريق عمليات الأمان في جوجل النموذج لاجتياز معايير تتعلق بالتحقيقات في التهديدات، مسجلاً دقة متقدمة في تحليل التنبيهات والتحقيقات المرتبطة بالحوادث. ومن خلال برنامج اختبار مبكر، تم مشاركة النموذج مع باحثين سيبرانيين لاكتشاف الثغرات الحرجة.\n\nصُمم Gemini Titanium لتقديم قدرات شاملة تشمل اكتشاف الثغرات، والاستغلال، واختبار الاختراق، والإصلاح، والهندسة العكسية للملفات الضارة المتقدمة، والمساعدة في العمليات الأمنية، واختبار الاختراق للأنظمة المعتمدة على الذكاء الاصطناعي. ولضمان الاستخدام الآمن، تقتصر الإتاحة عبر فئة Fairwind Beacon على المنظمات التي تلبي معايير الأهلية والأمان الصارمة، مع الحفاظ على حماية أساسية ضد إساءة الاستخدام.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-16T18:55:53.734964Z"
+    "collectedAt": "2026-12-16T18:55:53.734964Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "جوجل تكشف عن نموذج الأمن السيبراني Gemini Titanium",
+    "arabicSummary": "أعلنت جوجل عن إطلاق نموذج الأمن السيبراني الجديد Gemini Titanium، والذي صُمم لتقديم أداء متطور في الدفاع السيبراني واكتشاف الثغرات وإصلاحها. يتوفر النموذج للشركاء المعتمدين عبر فئة جديدة تُسمى Fairwind Beacon مع ضوابط أمان صارمة.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-1b15cdfebb47abed",
@@ -466,10 +493,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
     "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-    "content": "",
+    "content": "تسعى شركة إدارة النفقات Ramp لجمع جولة تمويل أساسي بقيمة 3 مليارات دولار، مما رفع تقييمها إلى 78 مليار دولار. وأوضحت الشركة أن هذه الأموال ستُخصص لتحسين منصتها المالية ومجموعة منتجاتها من أدوات الذكاء الاصطناعي.\n\nتتضمن جولة التمويل إصدار أسهم جديدة للمستثمرين بهدف جلب رأس مال جديد، وقادت الجولة شركة Coatue Management بمشاركة كل من Thrive Capital وFounders Fund وTPG. وتُعد هذه الجولة هي التمويل الثالث الذي تحققه الشركة خلال العام الجاري، حيث جمعت شركة التقنية المالية سابقاً 1.85 مليار دولار بتقييم 60 مليار دولار قبل شهرين، وقبل ذلك 750 مليون دولار بتقييم 44 مليار دولار في شهر يونيو.\n\nتعتزم الشركة توجيه الأموال نحو نمو أدوات الذكاء الاصطناعي، والتي تشمل أداة Router لمواءمة كل مهمة مع نموذج الذكاء الاصطناعي المناسب بناءً على الأداء والتكلفة، ومساحة العمل التعاونية Glass لبناء النماذج الأولية، ووكيل البرمجة Inspect الذي صرحت Ramp بأنه كتب داخلياً 74% من طلبات السحب الخاصة بالشركة الشهر الماضي.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-16T18:55:53.734964Z"
+    "collectedAt": "2026-12-16T18:55:53.734964Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "ارتفاع تقييم Ramp إلى 78 مليار دولار بعد جمع تمويل بقيمة 3 مليارات دولار",
+    "arabicSummary": "تجمع شركة Ramp تمويلاً أساسياً بقيمة 3 مليارات دولار بتقييم بلغ 78 مليار دولار، وهو التمويل الثالث للشركة خلال العام الحالي لتوسيع منصتها المالية وأدوات الذكاء الاصطناعي.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-aef5335eb7a175c9",
@@ -480,13 +514,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
     "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]",
-    "content": "",
+    "content": "تتيح شركة Adobe للمستخدمين إمكانية حظر ميزات الذكاء الاصطناعي التوليدي بالكامل في تطبيقات Creative Cloud، وذلك بعد دمجها بشكل متزايد في هذه التطبيقات. وتطرح الشركة إعداداً جديداً يقوم بإيقاف تشغيل جميع ميزات الذكاء الاصطناعي التوليدي في Creative Cloud بدءاً من Photoshop وLightroom، استجابة لطلبات المبدعين الذين يريدون مزيداً من التحكم والشفافية حول كيفية استخدام التقنية في عملهم.\n\nيمكن العثور على الإعداد كمفتاح تبديل لتفعيل ميزات الذكاء الاصطناعي التوليدي ضمن قائمة الذكاء الاصطناعي في الإعدادات، وهو متوفر الآن لأحدث إصدارات Photoshop لأجهزة سطح المكتب والويب، وLightroom لأجهزة سطح المكتب والإصدار الكلاسيكي والويب. ويأتي هذا التحديث في أعقاب مشكلات متزايدة تتعلق بالشفافية حول كيفية صنع الصور والفيديوهات أو تعديلها باستخدام أدوات الذكاء الاصطناعي التوليدي في حزمة أدوات Adobe الإبداعية.\n\nيؤدي إيقاف تشغيل هذا الإعداد إلى تعطيل ميزات مثل Generative Fill وGenerative Expand في Photoshop وGenerative Remove في Lightroom، ولكنه لن يؤثر على الأدوات المدعومة بالذكاء الاصطناعي مثل Select Subject أو Masking التي لا تستخدم التقنية التوليدية. وأشارت Adobe إلى أن الميزات لن تختفي في Photoshop، بل ستظهر بلون رمادي لمساعدة المستخدمين على تحديد الأدوات التي تستخدم الذكاء الاصطناعي التوليدي، بينما ستختفي بعض الميزات أو تظهر بلون رمادي في Lightroom اعتماداً على مكان وجودها في البرنامج.\n\nصرحت ديبا سبرامانيام، رئيسة التسويق للمنتجات في Adobe، في إعلان مدونة الشركة أنهم سيبنون على ذلك من خلال ضوابط إضافية ووضوح أكبر داخل المنتج عبر Creative Cloud خلال الأشهر القادمة. وتعمل الشركة على تغييرات تشمل منح المبدعين القدرة على اختيار ميزات الذكاء الاصطناعي التوليدي المحددة التي يريدون إيقاف تشغيلها، وتوحيد طريقة ظهورها عند تعطيلها، وتوفير الإعداد لتطبيقات Creative Cloud إضافية عبر أجهزة سطح المكتب والويب والهواتف المحمولة بدءاً من Illustrator وInDesign في شهر يناير، تليها Premiere وAfter Effects وغيرها في الربيع.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-16T15:51:14.808042Z",
-    "sourceFetchAttempts": 1,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "sourceFetchAttempts": 2,
+    "aiStatus": "draft_ready",
+    "arabicTitle": "Adobe تتيح للمستخدمين تعطيل ميزات الذكاء الاصطناعي التوليدي في Photoshop وLightroom",
+    "arabicSummary": "تستعد شركة Adobe لمنح المستخدمين إمكانية حظر ميزات الذكاء الاصطناعي التوليدي بالكامل في تطبيقات Creative Cloud. وتأتي هذه الخطوة استجابة لطلبات المبدعين للحصول على مزيد من التحكم والشفافية.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-69f2cd0dec4cbbf6",
