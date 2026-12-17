@@ -1,5 +1,26 @@
 [
   {
+    "id": "draft-c15a5e33bf07a7d9",
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-17T04:53:24Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "content": "تعد شركة Higgsfield التي تصمم أدوات ذكاء اصطناعي تمكن المبدعين والشركات من إنتاج مقاطع فيديو ذات مظهر احترافي، واحدة من أسرع الشركات نمواً في قطاع الشركات الناشئة للذكاء الاصطناعي. وأوضح يرزات دولات، الشريك المؤسس ورئيس تقنية المعلومات في الشركة، في مقابلة، استراتيجية الشركة التنافسية والنمو السريع الذي حققته.\n\nبدأت نقطة التحول للشركة عندما أتى المؤسسون بمبدعين للعمل جنباً إلى جنب مع مهندسي تعلم الآلة لتطوير أدوات الإنتاج المهني. وأشار دولات إلى أن إنتاج فيديو احترافي عالي الجودة بالذكاء الاصطناعي يتطلب تحكماً في الإخراج الفني والإضاءة وحركات الكاميرا والاستمرارية، وهو ما دفع الشركة للتركيز على سير العمل المعقد لتنسيق نماذج ذكاء اصطناعي متعددة.\n\nتضم منصة الشركة أدوات مثل Higgsfield DoP للتحكم في الكاميرا، ونموذج توليد الصور Soul. وتواجه الشركة منافسين مثل Runway وLuma AI، إلى جانب نماذج الشركات الكبرى مثل Google Veo وKling، بينما تقدم المنصة أيضاً نماذج لجهات أخرى ضمن خدماتها.\n\nتخطط Higgsfield للتوسع خارج نطاق إنشاء الفيديو ليشمل توزيع الإعلانات وتحليل الأداء، وتهدف على المدى الطويل إلى إنتاج فيديو بالذكاء الاصطناعي في الوقت الفعلي وأشكال جديدة من الترفيه.",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-17T07:11:57.601517Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "كيف بنيت Higgsfield عملاً سريع النمو في مجال فيديو الذكاء الاصطناعي",
+    "arabicSummary": "تستعرض الشركة الناشئة Higgsfield استراتيجيتها لنمو نشاطها في قطاع فيديو الذكاء الاصطناعي التنافسي. وأشار المؤسسون إلى دور الدمج بين فرق الهندسة والمبدعين في تحقيق هذا النجاح.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "draft-cde4124590239b2e",
     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
     "category": "الذكاء الاصطناعي",
@@ -223,13 +244,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
     "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-    "content": "",
+    "content": "كشفت تقارير صادرة عن شركات Anthropic وOpenAI وMeta عن استخدام عملية تجنيد روسية لأدوات الذكاء الاصطناعي ومنصات التواصل الاجتماعي لاستقطاب مواطنين أجانب للقتال ضمن صفوف الجيش الروسي في أوكرانيا. وجاءت هذه الكشوفات في وقت تسعى فيه روسيا لتعويض خسائرها العسكرية في ظل الغزو الذي يقوده الرئيس الروسي فلاديمير بوتين، حيث استخدم المنخرطون في الحملة صوراً تولد بالذكاء الاصطناعي وبرمجيات وتطبيقات مثل Facebook وInstagram.\n\nبحسب مدونة Anthropic، انطلقت الحملة من شركة برمجيات مفترضة مسجلة في موسكو استهدفت الباحثين عن عمل ذوي الدخل المنخفض في دول مثل زيمبابوي وجمهورية الكونغو الديمقراطية وأكوادور. وعرضت هذه الجهات وظائف غير قتالية كسائقين وفنيين برواتب مغرية ومكافآت مالية، لكن الوثائق أظهرت أن العود كانت مخادعة وأن المجندين كان مصيرهم جبهات القتال الأمامية دون دفع المبالغ المعودة كاملة.\n\nاستخدمت المنظمة الروسية، التي تحمل اسم SKALA Technologies، نحو عشرة نماذج وأدوات ذكاء الاصطناعي شملت Claude من Anthropic وCodex من OpenAI وGrok من SpaceX وGemma من Google DeepMind وQwen من Alibaba وCursor. وقد استخدمت هذه الأدوات لكتابة وتطوير البرمجيات وإنشاء مواقع إلكترونية وروبوتات محادثة وترجمة الرسائل، بالإضافة إلى استخدام ChatGPT لتوليد الصور لإعلانات وسائل التواصل الاجتماعي وتطوير تطبيق محمول لمراقبة مواقع المجندين.\n\nمن جانبها، أعلنت Meta أنها أزالت شبكة استخدمت Facebook وInstagram وWhatsApp وThreads لمحاولة تجنيد مواطنين أجانب للخدمة في الجيش الروسي، مع التركيز على دول مثل جنوب إفريقيا، عبر إخفاء التجنيد العسكري في هيئة توظيف مدني ووكالات تأشيرات. وفي السياق ذاته، قامت الشركات التقنية باتخاذ إجراءات شملت حظر الحسابات المطورة وتطوير أنظمة آلية لاكتشاف الأنشطة المخالفة الجديدة ومنعها.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-16T18:55:53.734964Z",
-    "sourceFetchAttempts": 2,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "sourceFetchAttempts": 3,
+    "aiStatus": "draft_ready",
+    "arabicTitle": "روسيا تستخدم أدوات Anthropic وOpenAI وMeta لتجنيد أجانب لحرب بوتين",
+    "arabicSummary": "كشفت شركات تقنية أمريكية عن استخدام جهات تجنيد روسية لأدوات الذكاء الاصطناعي ومنصات التواصل الاجتماعي لاستقطاب مواطنين أجانب للقتال في أوكرانيا. وأكدت الشركات أنها عطّلت هذه الحسابات والأنشطة المخالفة.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-4f754e2a41a9af21",
@@ -350,10 +375,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
     "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-    "content": "",
+    "content": "وافقت شركة Google يوم الأربعاء على دفع مليار دولار لتسوية مزاعم لجنة التجارة الفيدرالية (FTC) بأنها طرحت نموذج Gemini للمستخدمين دون سن الثالثة عشرة بطريقة خادعة وجمعت بيانات الأطفال بشكل غير لائق. وأكدت لجنة التجارة الفيدرالية أن هذه الغرامة تمثل أكبر مبلغ يتم تحصيله على الإطلاق بسبب انتهاك قاعدة حماية خصوصية الأطفال على الإنترنت.\n\nبموجب التسوية، ستسمح Google للآباء والمدارس باستخدام محرك البحث الخاص بها دون وضع الذكاء الاصطناعي، وذلك بعد أن كانت تصر سابقاً على أن دمج هذه الميزات يعد أمراً غير قابل للتفاوض. ووافقت الشركة أيضاً على تنفيذ برنامج لضمان امتثال أدوات الذكاء الاصطناعي الخاصة بها لقواعد حماية خصوصية الأطفال، وحذف أي معلومات شخصية تم جمعها من الأطفال عبر Gemini ما لم تحصل على موافقة الوالدين.\n\nمن جانبها، أوضحت Google أنها ستتيح قريباً خيارات جديدة لمسؤولي المدارس في جميع أنحاء العالم لاستخدام نسخة من محرك البحث لا تتضمن ميزات الذكاء الاصطناعي مثل AI Overviews أو AI Mode أو Lens. كما سيتمكن الآباء من فعل الشيء نفسه في المنازل لحسابات أطفالهم عبر تطبيق Family Link، بينما ستظل أدوات مثل Gemini معطلة بشكل افتراضي.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-16T18:55:53.734964Z"
+    "collectedAt": "2026-12-16T18:55:53.734964Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "موقف Google المتشدد بشأن البحث المدعوم بالذكاء الاصطناعي في المدارس يكلفها مليار دولار",
+    "arabicSummary": "وافقت Google على دفع مليار دولار لتسوية دعاوىدرجتها لجنة التجارة الفيدرالية بشأن طرح Gemini للأطفال دون 13 عاماً، مما يتيح للآباء والمدارس تعطيل ميزات الذكاء الاصطناعي.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-ea8eb6cc78eee082",
@@ -364,10 +396,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
     "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-    "content": "",
+    "content": "أعلنت شركة Google أنها ستتيح لمسؤولي مدارس K-12 اختيار نسخة من Google Search تخلو من ميزات الذكاء الاصطناعي، مثل AI Overviews وAI Mode وGoogle Lens، بحيث يقتصر محرك البحث على علامات تبويب الويب والصور والفيديوهات والأخبار والكتب. وذكرت الشركة التقنية أنها ستوفر مجموعة مشابهة من الميزات لأولياء الأمور للتحكم في وصول أطفالهم إلى الذكاء الاصطناعي.\n\nتأتي هذه التغييرات، التي ستُطرح خلال الأشهر المقبلة، عقب اتفاق مع لجنة التجارة الفيدرالية (FTC) وافقت فيه الشركة على دفع مليار دولار لتسوية ادعاءات الوكالة، في أكبر تسوية من نوعها بموجب قانون حماية خصوصية الأطفال على الإنترنت (COPPA). وكانت الوكالة قد اتهمت Google بطرح تقنية Gemini AI للمستخدمين دون سن 13 عاماً دون موافقة الوالدين وانتهاك القانون المذكور.\n\nيأتي هذا القرار بعد موجة انتقادات واجهتها Google إثر خططها المعلنة في نوفمبر القاضية بتعطيل وصول المدارس إلى Google Search إذا قيدت ميزات الذكاء الاصطناعي، زاعمةً حينها استحالة فصل الذكاء الاصطناعي عن البحث لشدة اندماجهما. وأوضح كريس فيليبس، نائب الرئيس ومدير عام قطاع التعليم في Google، استجابة الشركة لآراء المعلمين وأولياء الأمور وصانعي السياسات بمنح العائلات والمدارس مزيداً من التحكم في منتجات الذكاء الاصطناعي.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-16T18:55:53.734964Z"
+    "collectedAt": "2026-12-16T18:55:53.734964Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "جوجل تسمح للمدارس بتعطيل الذكاء الاصطناعي في محرك البحث بعد تسوية بقيمة مليار دولار مع لجنة التجارة الفيدرالية",
+    "arabicSummary": "أعلنت جوجل أنها ستتيح لمسؤولي المدارس وأولياء الأمور اختيار نسخة من Google Search خالية من ميزات الذكاء الاصطناعي. يأتي هذا القرار بعد تسوية بقيمة مليار دولار مع لجنة التجارة الفيدرالية.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-acb9b63395571516",
@@ -378,10 +417,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
     "summary": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old. The Retro 68HE Gaming Keyboard features a CNC-machined aluminum alloy case and dye-sublimated PBT keycaps with a shiny metallic finish. Although the […]",
-    "content": "",
+    "content": "أعلنت شركة 8BitDo عن لوحة مفاتيح جديدة للألعاب تحمل اسم Retro 68HE، وذلك بعد يوم واحد من إطلاق لوحة مفاتيح وفأرة Riviera. وتستلزم لوحة المفاتيح الجديدة تصميمها من الإصدار البلاتيني لجهاز Nintendo GameCube ذي اللمسات النهائية الفضية، وتأتي بسعر 179.99 دولاراً مع إتاحة الطلب المسبق بدءاً من اليوم، على أن تبدأ الشحنات في موعد لا يقل عن 25 فبراير 2027. وتتضمن اللوحة هيكلاً مصنوعاً بتقنية CNC من سبائك الألومنيوم وأغطية مفاتيح PBT مع لمسة نهائية معدنية لامعة، وهي متوافقة حصراً مع نظام التشغيل Windows وتتصل بالحواسيب عبر كابل USB-C دون توفر تقنية البلوتوث أو الاتصال اللاسلكي.\n\nتعاونت شركة 8BitDo مع شركة Huano الصينية لتطوير مفاتيح Console Gray HE Linear Magnetic Switches الخاصة بلوحة المفاتيح، والتي تتميز بهيكل دعم مركزي إضافي لتخفيف اصطدام المفاتيح ومنح شعور أكثر نعومة وهدوءاً واستقراراً أثناء الكتابة. كما تتيح اللوحة للمستخدمين التبديل بين تكوين Top Mount الأكثر صلابة أو Gasket Mount الأكثر مرونة عبر تفكيك جزء منها باستخدام مفك البراغي.\n\nتتضمن خيارات التخصيص نقطة تشغيل قابلة للتعديل وخيار التشغيل السريع الذي يعيد ضبط المفاتيح عند تغيير اتجاه حركتها، بالإضافة إلى قرص مخصص للتبديل بين ثلاثة ملفات تعريف مخصصة ومفتاح قفل البطولة Tournament Lock Key لتعطيل مفاتيح محددة عبر برمجيات Ultimate Software. وتحتوي لوحة المفاتيح على إضاءة خلفية تضم 19 تأثيراً مختلفاً لتقنية RGB مع شريط إضاءة ديناميكي Dynamic Light Bar يضيء استجابة لمدى الضغط على المفاتيح.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-16T18:55:53.734964Z"
+    "collectedAt": "2026-12-16T18:55:53.734964Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "شركة 8BitDo تكشف عن لوحة المفاتيح Retro 68HE مستوحاة من جهاز Nintendo GameCube",
+    "arabicSummary": "أعلنت شركة 8BitDo عن لوحة مفاتيح الألعاب الجديدة Retro 68HE بسعر 179.99 دولاراً، وهي مستوحاة من الإصدار البلاتيني لجهاز Nintendo GameCube. وتتميز اللوحة بهيكل مصنوع من سبائك الألومنيوم ومفاتيح مغناطيسية.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-ec20092f3711ddfa",
