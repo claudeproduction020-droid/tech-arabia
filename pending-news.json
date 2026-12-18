@@ -164,7 +164,7 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-18T01:09:52.751341Z",
-    "sourceFetchAttempts": 1,
+    "sourceFetchAttempts": 2,
     "aiStatus": "error",
     "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
@@ -307,7 +307,7 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-17T18:56:01.272333Z",
-    "sourceFetchAttempts": 1,
+    "sourceFetchAttempts": 2,
     "aiStatus": "error",
     "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
@@ -346,13 +346,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
     "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-    "content": "",
+    "content": "أعلنت شركة Mistral الناشئة المتخصصة في الذكاء الاصطناعي عن إطلاق نموذجقين جديدين مفتوحي الأوزان هما Mistral Nano وMistral Flash 5. وأوضح بيير ستوك، نائب رئيس العلوم في الشركة، أن نموذج Flash 5 يضاهي في أدائه أحدث نموذج أطلقته شركة DeepSeek الصينية، مشيراً إلى أن هذين النموذجين يمثلان تقدماً كبيراً في قطاع النماذج مفتوحة الأوزان.\n\nيأتي هذا الإطلاق بعد أربعة أشهر فقط من طرح نموذج Mistral Flash 4، حيث يتميز نموذج Mistral Nano بصغر حجمه الذي يبلغ عشر حجم النماذج الرائدة القياسية، محققاً أداءً يتفوق على نماذج أكبر مثل Inkling 2 Small من شركة Thinking Machines، فضلاً عن تساويه في الأداء مع نموذج Claude Haiku 5.5 من شركة Anthropic. وحسب تقييمات Artificial Analysis، يتفوق نموذج Flash 5 على نموذج Ergo الجديد من أمازون في مؤشر الذكاء.\n\nتم التدريب المسبق للنموذجين بالتعاون مع Nvidia، مع التركيز على آلية الانتباه لجعلها ملائمة لتسلسلات طويلة وعملية. وأشار ستوك إلى أن Nano يناسب المهام عالية التردد مثل تحليل المستندات، بينما يُستخدم Flash 5 في مجالات المالية والهندسة العملية والدفاع السيبراني. كما أكد أن طموحات Mistral تتجاوز منافسة النماذج الصينية لتشمل قيادة قطاع الذكاء الاصطناعي بحلول عام 2027.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-17T18:56:01.272333Z",
-    "sourceFetchAttempts": 1,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "sourceFetchAttempts": 2,
+    "aiStatus": "draft_ready",
+    "arabicTitle": "شركة Mistral تطلق نموذجين جديدين للمنافسة في قطاع الذكاء الاصطناعي المفتوح",
+    "arabicSummary": "أطلقت شركة Mistral الناشئة نموذجزين جديدين هما Mistral Nano وMistral Flash 5، بهدف منافسة النماذج المفتوحة الصينية وتطوير كفاءة وأداء تقنيات الذكاء الاصطناعي.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-e5f0b4156fa3d4de",
@@ -405,10 +409,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
     "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
-    "content": "",
+    "content": "يوظف المطورون نماذج الذكاء الاصطناعي المتقدمة بالتكامل مع مكتبات NVIDIA Omniverse لبناء تطبيقات محاكاة متطورة تهدف إلى استكشاف السيناريوهات المختلفة وتحقيق التحسينات في التصاميم. ويتيح توجيه وكلاء الذكاء الاصطناعي عبر تعليمات بلغة طبيعية للمطورين إمكانية مراجعة النتائج وإدخال التعديلات المطلوبة، بينما تقدم مكتبات Omniverse قدرات محاكاة فيزيائية ورسومية مدعومة بوحدات معالجة الرسومات.\n\nتتعدد المشاريع التطبيقية التي تبرز كفاءة هذه التقنيات؛ حيث استخدم مطورون نماذج مثل Claude Code وGPT-6 Astra وClaude Opus 5.5 لتنفيذ مهام متنوعة شملت بناء جوقة موسيقية روبوتية مصغرة، وتحويل صور الأعياد إلى آلاف أحجار الدومينو المتساقطة باستخدام نطاقات مخصصة في NVIDIA Isaac Sim، وتصميم مشاهد كرات ثلجية افتراضية ومحاكاة تفاعلات فيزيائية معقدة.\n\nكما شملت التطبيقات بناء مقاهٍ افتراضية واختبار حركات أذرع الروبوتات الصناعية المخصصة لركوب الملاهي، وصولاً إلى إنشاء توائم رقمية على مستوى المنشآت الصناعية باستخدام منصات مثل Falkor Surface على Microsoft Azure ومكتبات NVIDIA RTX PRO. وساهمت هذه الأساليب في تمكين المهندسين من اختبار السيناريوهات وخصائص الحركة والجاذبية ومعالجة الأخطاء الفيزيائية قبل الشروع في التنفيذ الفعلي.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-17T21:48:57.120236Z"
+    "collectedAt": "2026-12-17T21:48:57.120236Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "المطورون يوظفون نماذج الذكاء الاصطناعي ومكتبات NVIDIA Omniverse لإنشاء عمليات المحاكاة",
+    "arabicSummary": "يستعين المطورون بنماذج الذكاء الاصطناعي المتقدمة ومكتبات NVIDIA Omniverse لبناء تطبيقات محاكاة تفاعلية وتجربة سيناريوهات مختلفة. تتيح هذه التقنيات توجيه الوكلاء عبر تعليمات بلغة طبيعية لدمج الفيزياء والرسومات بدقة.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-87588e29dd0215bb",
@@ -419,10 +430,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://openai.com/index/global-post-election-report",
     "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-    "content": "",
+    "content": "أصدرت OpenAI تقريرها العالمي لما بعد الانتخابات، مسلطة الضوء على دور ChatGPT والتقنيات المتقدمة في دعم الناخبين ومكافحة إساءة الاستخدام خلال الفعاليات الانتخابية حول العالم في عام 2026. وأشار التقرير إلى أن المنصة شهدت نمواً في عدد المستخدمين النشطين أسبوعياً منذ الانتخابات السابقة، بينما حرصت فرق العمل على الاستعداد لمختلف السيناريوهات مع تطور الذكاء الاصطناعي.\n\nاعتمدت جهود الشركة الانتخابية على ثلاثة أهداف رئيسية شملت دعم الناخبين عبر تقديم إجابات دقيقة ومحايدة سياسياً، ومكافحة إساءة الاستخدام بتكامل الضوابط النظامية وإنفاذ السياسات، وتجهيز المدافعين من خلال مشاركة الرؤى والأدوات الأمنية. ومن خلال الشراكات مع منظمات مثل Democracy Works وThe Associated Press، تم تزويد مستخدمي ChatGPT بمعلومات موثوقة حول عمليات التسجيل ونتائج التصويت الحية في عدة دول.\n\nتضمنت الإجراءات التقنية تحسين أدوات الرصد وتطبيق معايير المصدرية مثل دمج علامات Google DeepMind المائية من نوع SynthID وبيانات C2PA الوصفية للصور والملفات الصوتية. كما طبقت الشركة ضوابط لتحويل الصور الحساسة المتعلقة بالانتخابات إلى رسومات كرتونية لمنع انتشار التضليل، وحظرت الإعلانات السياسية، مما أدى إلى حظر نحو عشرة آلاف حساب عالمياً نتيجة محاولات انتهاك السياسات الانتخابية.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-17T18:56:01.272333Z"
+    "collectedAt": "2026-12-17T18:56:01.272333Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "تقرير OpenAI العالمي لما بعد الانتخابات يعرض جهود حماية الناخبين ومكافحة إساءة الاستخدام",
+    "arabicSummary": "نشرت OpenAI تقريراً حول دور ChatGPT والتقنيات التابعة لها في دعم الناخبين وتوفير معلومات موثوقة خلال الانتخابات العالمية في عام 2026. ويسلط التقرير الضوء على جهود الحد من إساءة استخدام الذكاء الاصطناعي وحماية الأنظمة الانتخابية.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-e5453592470cc1df",
@@ -671,6 +689,20 @@
     "aiModel": "gemini-3.5-flash-lite"
   },
   {
+    "id": "draft-c15a5e33bf07a7d9",
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-17T04:53:24Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-18T07:16:00.302612Z"
+  },
+  {
     "id": "draft-cde4124590239b2e",
     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
     "category": "الذكاء الاصطناعي",
@@ -697,23 +729,6 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-18T01:09:52.751341Z"
-  },
-  {
-    "id": "draft-a9e79e8ade0e8634",
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-17T00:00:00Z",
-    "sourceName": "OpenAI",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
-    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-    "content": "",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-17T09:57:27.739132Z",
-    "sourceFetchAttempts": 1,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-40dbfac25aab41f7",
