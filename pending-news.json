@@ -273,30 +273,6 @@
     "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
-    "id": "draft-3bbb431df6768a53",
-    "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-    "category": "أجهزة وتقنيات",
-    "publishedAt": "2026-12-18T14:18:28Z",
-    "sourceName": "The Verge Technology",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-    "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]",
-    "content": "يبدو أن بائع تجزئة للإلكترونيات في أستراليا قد سرّب تفاصيل تتعلق بهاتف الفئة المتوسطة القادم من Google، وهو Pixel 11a. والتقط أحد مستخدمي موقع Reddit صورة لعرض في متجر JB Hi-Fi يوضح التحسينات القادمة لهاتف Pixel 11a قبل أن تعلن عنه Google رسمياً، وهو ما رصده موقع Android Authority.\n\nقد يحصل هاتف Pixel 11a على شريحة Tensor G6 التي أطلقتها Google مع سلسلة Pixel 11، متجاوزة شريحة Tensor G5 التي ظهرت لأول مرة قبل أكثر من عام. وسيحتفظ الهاتف الجديد بنفس ذاكرة الوصول العشوائي البالغة 8 جيجابايت الموجودة في طراز 10A، بينما ستكون شاشته مقاس 6.3 بوصة أكثر سطوعاً قليلاً مع زيادة من 3,000 شمعة إلى 3,300 شمعة، وتظهر خيارات الألوان باللون الأخضر والوردي والفضي والأسود.\n\nتضمنت الترقيات الأخرى لهاتف Pixel 11a التي كشف عنها بائع التجزئة كاميرا أمامية مطورة تتميز بتركيز تلقائي محسّن، وعمر بطارية يزيد عن 36 ساعة. وقدرت Google عمر بطارية Pixel 10A بأكثر من 30 ساعة باستخدام نفس البطارية سعة 5,100 مللي أمبير في الساعة الموجودة في طراز 9A، في حين أن المواصفات الدقيقة لبطارية طراز 11a ليست معروفة بعد.",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-18T15:47:58.021132Z",
-    "sourceFetchAttempts": 1,
-    "arabicTitle": "تسريب مواصفات هاتف Google Pixel 11a تكشف عن معالج وبطارية أفضل",
-    "arabicSummary": "كشف بائع تجزئة إلكتروني أسترالي عن تفاصيل هاتف Google الفئة المتوسطة القادم Pixel 11a قبل الإعلان الرسمي عنه. وتتضمن أبرز التحديثات استخدام معالج Tensor G6 وبطارية تدوم لأكثر من 36 ساعة.",
-    "editorialNote": "",
-    "editorialFlags": [
-      "بيانات RSS قد تكون ترويجية أو وصف صورة"
-    ],
-    "aiStatus": "needs_editor_review",
-    "aiModel": "gemini-3.5-flash-lite",
-    "reviewFlaggedAt": "2026-12-18T15:54:43.209423Z"
-  },
-  {
     "id": "draft-74b25d94af48d625",
     "title": "The Download: Changing Hollywood’s longevity narrative",
     "category": "الذكاء الاصطناعي",
