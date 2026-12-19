@@ -1,5 +1,24 @@
 [
   {
+    "id": "draft-1169268bea83ed9d",
+    "title": "ميزة دعم تطبيقات Linux تحل إحدى أكبر مشكلات Googlebooks",
+    "summary": "أطلقت Google ميزة Apps Lab لتوفير متصفحات سطح المكتب الكاملة وتطبيقات Linux لأجهزة Googlebooks، مما يحل أبرز مشكلاتها السابقة.",
+    "category": "أجهزة وتقنيات",
+    "publishedAt": "2026-12-18T23:47:42Z",
+    "sourceName": "The Verge Technology",
+    "sourceUrl": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+    "content": "أعلنت شركة Google عن ميزة Apps Lab الجديدة التي تتيح لأجهزة Googlebooks الحصول على إصدار سطح المكتب الكامل من متصفح Chrome وتطبيقات Linux. وفي السابق، عندما تم اختبار الأجهزة الأولى من Googlebooks، كانت محصورة في متصفحات الجوال مع إصدار من Chrome لنظام Android يدعم الإضافات لكنه افتقر إلى ميزات سطح المكتب المهمة مثل خيار تعدد ملفات تعريف المستخدمين. ومع إصدار Apps Lab، أصبح هناك حل لتلك المشكلة.\n\nتتيح الميزة الجديدة تثبيت إصدارات سطح المكتب من تطبيقات مثل Slack وDiscord، بالإضافة إلى إمكانية إنشاء أيقونات تشغيل تلقائية لكل تطبيق تظهر بجانب تطبيقات Android، والسماح لتطبيقات Linux بإظهار الإشعارات. ومع ذلك، لا تزال Apps Lab ميزة معاينة مبكرة تحتاج إلى بعض التحسينات، حيث واجهت بعض المتصفحات مثل Firefox أعطالاً فورية عند فتح علامات تبويب جديدة، بينما واجه تشغيل منصة الألعاب Steam أخطاء عند محاولة الإطلاق.\n\nورغم حالتها المبكرة، نجت Apps Lab في معالجة إحدى أبرز المشكلات التي واجهت أجهزة Googlebooks، وأتاحت استخدام أجهزة مثل Asus Googlebook 14 لمهام العمل اليومية بفضل متصفح سطح المكتب وتطبيقاته.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85",
+    "imageAlt": "صورة توضيحية عن الشرائح الإلكترونية ومعالجات الحاسوب، وليست صورة للحدث نفسه",
+    "imageCredit": "Unsplash — صورة توضيحية",
+    "imageRightsStatus": "unsplash_library",
+    "imageLicense": "",
+    "imageSourceUrl": "",
+    "published": true,
+    "reviewStatus": "published",
+    "publishedToProductionAt": "2026-12-19T06:59:36.497087Z"
+  },
+  {
     "id": "draft-89e5ed66400dbe23",
     "title": "OpenAI تضيف ميزة الدردشة الفيديوية الحية إلى ChatGPT",
     "summary": "أطلقت شركة OpenAI إصداراً جديداً يسمح لمستخدمي ChatGPT بإظهار محيطهم عبر كاميرا الهاتف للحصول على إجابات فورية. وتتوفر هذه الميزة مع تحديثات تشمل أصواتاً جديدة ونماذج محسنة لمختلف الباقات.",
