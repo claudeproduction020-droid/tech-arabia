@@ -485,48 +485,6 @@
     "aiModel": "gemini-3.5-flash-lite"
   },
   {
-    "id": "draft-7d4d9ecdf3e68684",
-    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-18T13:00:03Z",
-    "sourceName": "The Verge AI",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-    "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
-    "content": "أعلنت شركة Anthropic أن وكلاء الذكاء الاصطناعي Claude قد ولّدوا عشرات الآلاف من الاكتشافات المحتملة في مجال علم الأحياء. وتحتاج الشركة حالياً إلى علماء بشريين للمساعدة في اختبار هذه الاكتشافات في العالم الحقيقي، مقدمة منحاً تصل إلى 100 مليون دولار لتشجيعهم على القيام بذلك.\n\nذكرت الشركة في منشور على مدونتها أن فرقاً من آلاف وكلاء Claude قامت بتحليل بيانات الجينوم المتاحة للعامة لاقتراح فرضيات جديدة بناءً على توجيهات عالية المستوى للبحث عن أمور غير معتادة أو غير مسبوقة. وقد نُشرت هذه الاكتشافات المحتملة في كتالوج مفتوح أُطلق عليه اسم Claude Conjectures، وهي تغطي شجرة الحياة وتتضمن أفكاراً تتعلق بالحيوانات والنباتات والفيروسات والفطريات والبكتيريا، بالإضافة إلى أصول الخلايا المعقدة وكيمياء الحمض النووي.\n\nتتطلب هذه الأفكار أعمال مخبرية لتأكيدها، وقد بدأت الشركة بالفعل في اختبار بعضها بنفسها بعد افتتاح مختبرها الحيوي في وقت سابق من العام. وأوضحت Anthropic أن استخدام مصطلح conjecture أو تخمين هو خيار مقصود للإشارة إلى بيانات مدعومة بأدلة قوية ولكنها لم تُؤكد بعد بالتجربة. ويمكن للعلماء الراغبين في استكشاف هذه التخمينات تقديم طلبات للحصول على منح نقدية تصل إلى 120,000 دولار، بالإضافة إلى 100,000 دولار في صورة أرصدة لاستخدام Claude ضمن برنامج AI for Science.\n\nقال الرئيس التنفيذي والمشارك في تأسيس الشركة Dario Amodei في منشور على منصة X إن مشروع Claude Conjectures يمثل بحد ذاته تجربة، مشيراً إلى أن الشركة لا تزال لا تعلم على وجه اليقين ما إذا كانت هذه هي الطريقة الصحيحة للعمل مع المجتمع العلمي، لكنها منفتحة جداً على التعليقات لتحقيق علم أفضل.",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-19T12:56:38.295886Z",
-    "sourceFetchAttempts": 1,
-    "arabicTitle": "Anthropic ترصد ملايين الدولارات لاختبار اكتشافات Claude في علم الأحياء",
-    "arabicSummary": "أعلنت شركة Anthropic أن وكلاء الذكاء الاصطناعي Claude أنتجوا عشرات الآلاف من الاكتشافات المحتملة في علم الأحياء، وتعتزم تقديم منح تصل إلى 100 مليون دولار للعلماء البشريين لاختبار هذه الفرضيات في الواقع.",
-    "editorialNote": "",
-    "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
-  },
-  {
-    "id": "draft-06c460a997b4fa7b",
-    "title": "TP-Link changed its name to Arqorem in the US",
-    "category": "أجهزة وتقنيات",
-    "publishedAt": "2026-12-18T11:55:56Z",
-    "sourceName": "The Verge Technology",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-    "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 billion into US research and development and establish […]",
-    "content": "أعلنت شركة TP-Link Systems عن تغيير اسمها التجاري إلى Arqorem في الولايات المتحدة، وذلك سعياً منها للابتعاد عن أصولها الصينية في ظل الحظر الأمريكي المفروض على أجهزة التوجيه الأجنبية. ووفقاً للشركة، فإن هذا التغيير يعكس التزامها طويل الأجل تجاه الولايات المتحدة، إلى جانب إعادة تأكيد التعهدات القائمة باستثمار مليار دولار في مجال البحث والتطوير داخل الولايات المتحدة، وإنشاء وحدة إنتاج أجهزة محلية بالشراكة مع المصنع الأمريكي Key Tronic.\n\nويهدف إعادة الهوية التجارية إلى إقناع المشرعين بأن أعمال شركة TP-Link Systems، التي حملت اسم Arqorem ومقرها في مدينة إرفاين بولاية كاليفورنيا، منفصلة تماماً عن شركة TP-Link Technologies الصينية التي انفصلت عنها في عام 2024. وأوضحت الشركة أن تشابه الأسماء استمر في إثارة الارتباك بين العملاء والشركاء. ورغم ذلك، ستواصل الشركة استخدام اسم TP-Link على منتجاتها من أجهزة توجيه Wi-Fi، بينما ستظل علامات Tapo وOmada وAgient تحت اسم الشركة الأم Arqorem.\n\nوقال المؤسس والرئيس التنفيذي لشركة Arqorem، جيفري تشاو، في بيان صحفي: \"نريد أن يتم تصميم المزيد من المنتجات التي نبيعها في الولايات المتحدة واختبارها وتصنيعها هنا في أمريكا\". وأضاف أن هوية الشركة المؤسسية الجديدة تعكس هويتها الحالية واتساع أعمالها وطموحاتها للمستقبل كشركة أمريكية مستقلة.",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-19T12:56:38.295886Z",
-    "sourceFetchAttempts": 1,
-    "arabicTitle": "شركة TP-Link تغير اسمها التجاري إلى Arqorem في الولايات المتحدة",
-    "arabicSummary": "قامت TP-Link Systems بتغيير اسمها التجاري إلى Arqorem في الولايات المتحدة في محاولة للنأي بنفسها عن أصولها الصينية وسط حظر أجهزة التوجيه الأجنبية. وذكرت الشركة أن الاسم الجديد يعكس التزامها طويل الأجل تجاه الولايات المتحدة.",
-    "editorialNote": "",
-    "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
-  },
-  {
     "id": "draft-88f5bfc0a828ea1a",
     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
     "category": "الذكاء الاصطناعي",
@@ -542,27 +500,6 @@
     "sourceFetchAttempts": 1,
     "arabicTitle": "قياس الإشراف البشري على أبحاث الذكاء الاصطناعي بوساطة الوكلاء في OpenAI",
     "arabicSummary": "نشرت OpenAI تقارير تبحث القرارات التي يتخذها وكلاء الذكاء الاصطناعي في العمليات البحثية وكيفية إشراف الباحثين البشريين عليها. أظهرت النتائج أن الباحثين قد يواجهون صعوبات في فهم بعض القرارات التي تتخذها الأنظمة وتتبع تفاصيلها بدقة.",
-    "editorialNote": "",
-    "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
-  },
-  {
-    "id": "draft-89e318dead23de80",
-    "title": "The shocking methane math of the data center boom",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-18T10:00:00Z",
-    "sourceName": "MIT Technology Review",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-    "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
-    "content": "في سباق تأمين طاقة الحوسبة للذكاء الاصطناعي، تعتمد بعض كبرى شركات التقنية على نوع من محركات الغاز التي يمكن أن تعزز بشكل كبير انبعاثات غاز الميثان، وهو غاز دفيئة قوي. ووفقاً لأرقام أكتوبر الصادرة عن شركة أبحاث السوق Cleanview، يخطط مطورو مراكز البيانات الكبيرة، التي كان من المقرر أن توفر موارد الحوسبة لشركات مثل Anthropic وGoogle وMeta وOpenAI، لتشغيل المرافق جزئياً على الأقل عبر محركات ترددية معروفة بإطلاق كميات كبيرة من الميثان غير المحترق في الهواء.\n\nأوضح عالم المناخ زيك هاوسفاذير في تحليل حديث أن مراكز البيانات التي تعمل بهذه المحركات يمكنها توليد تلوث بغازات الدفيئة يزيد بنسبة 70% لكل ميغاوات-ساعة مقارنة بالمرافق التي تعمل عبر الشبكة، بافتراض متوسط مستويات انبعاثات الكهرباء في الولايات المتحدة. وهناك قائمة متزايدة من المقترحات لاستخدام هذه المحركات، وإذا تم بناء جميع تلك المشاريع وتشغيلها بالقرب من طاقتها القصوى، فقد تولد مئات الملايين من الأطنان من التلوث المناخي الإضافي سنوياً.\n\nتتضمن المقترحات التي تعتمد على المحركات الترددية مشروعاً لشركة Nscale في مقاطعة ماسون بولاية فرجينيا الغربية بقدرة تصل إلى 8 غيغاوات، والذي سيوفر الكهرباء لحرم Monarch Compute Campus الذي تزيد مساحته عن 2000 فدان، وقد أبرمت شركة Anthropic اتفاقية بقيمة 45 مليار دولار لتأمين طاقة الحوسبة من المرفق. ومع ذلك، فإن توقيت المشروع غير واضح حالياً، حيث أعلنت Nscale أنها خفضت مؤقتاً أعمال التطوير في الموقع بينما تقوم بإنهاء تمويل المشروع بالكامل، مؤكدة في الوقت ذاته أنها تنوي المضي قدماً في المشروع باستخدام أكثر من 850 محركاً ترددياً من إنتاج Caterpillar.\n\nتُحفز قرارات استخدام هذه المحركات بسبب الحاجة إلى السرعة، إذ يسارع مطورو مراكز البيانات لجلب الخوادم عبر الإنترنت واختيار بناء توليد طاقة الغاز الطبيعي الخاص بهم في الموقع بدلاً من الانتظار لسنوات للاتصال بالشبكات الكهربائية الإقليمية. ومع ذلك، أدى سباق تسلح الذكاء الاصطناعي أيضاً إلى أوقات انتظار طويلة لتوربينات الغاز الطبيعي ذات الدورة المركبة الحديثة، مما دفع المزيد من المطورين نحو تقنيات أكثر تلويثاً ولكنها أسهل في الحصول عليها، مثل المحركات الترددية وتوربينات الدورة البسيطة ومحركات الطائرات والسفن.",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-19T12:56:38.295886Z",
-    "sourceFetchAttempts": 1,
-    "arabicTitle": "مخاوف بيئية من استخدام محركات الغاز لتشغيل مراكز بيانات الذكاء الاصطناعي",
-    "arabicSummary": "تعتمد بعض كبرى شركات التقنية لتأمين طاقة مراكز بيانات الذكاء الاصطناعي على محركات غازية قد تضاعف انبعاثات الميثان. ويسعى المطورون لتجاوز طوابير الانتظار الطويلة للشبكات الكهربائية عبر بناء محطات توليد مستقلة.",
     "editorialNote": "",
     "editorialFlags": [],
     "aiStatus": "draft_ready",
@@ -748,7 +685,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-20T01:06:50.543750Z"
+    "collectedAt": "2026-12-20T01:06:50.543750Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-91969b34ea7fca89",
@@ -788,7 +728,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-20T01:06:50.543750Z"
+    "collectedAt": "2026-12-20T01:06:50.543750Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-7861a2e65be39e79",
@@ -802,7 +745,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-19T21:42:17.499199Z"
+    "collectedAt": "2026-12-19T21:42:17.499199Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-4a70df600f04035a",
@@ -816,7 +762,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-19T21:42:17.499199Z"
+    "collectedAt": "2026-12-19T21:42:17.499199Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-a4b671a4dff51c5c",
@@ -830,7 +779,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-19T21:42:17.499199Z"
+    "collectedAt": "2026-12-19T21:42:17.499199Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-63d8af9cb5af2e27",
@@ -1027,46 +979,18 @@
     "collectedAt": "2026-12-19T15:43:01.286418Z"
   },
   {
-    "id": "draft-cdd6332d9fef4dce",
-    "title": "Open models had a moment this year: Here's what you need to know about them.",
+    "id": "draft-a9e79e8ade0e8634",
+    "title": "PerfectTed is making AI everyone’s advantage",
     "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-17T12:00:05Z",
-    "sourceName": "Ars Technica AI",
+    "publishedAt": "2026-12-17T00:00:00Z",
+    "sourceName": "OpenAI",
     "sourceLanguage": "en",
-    "sourceUrl": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-    "summary": "Experts explain why open models don’t work quite like open source software.",
+    "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-19T12:56:38.295886Z"
-  },
-  {
-    "id": "draft-32534dffa407f994",
-    "title": "Why is the world so worried about China’s control of rare earths?",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-17T11:00:00Z",
-    "sourceName": "MIT Technology Review",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-    "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
-    "content": "",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-19T12:56:38.295886Z"
-  },
-  {
-    "id": "draft-ae3d9de5f0b57572",
-    "title": "These 10 charts show what changed in AI in 2026",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-17T09:40:09Z",
-    "sourceName": "MIT Technology Review",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-    "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
-    "content": "",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-19T12:56:38.295886Z"
+    "collectedAt": "2026-12-20T09:45:32.548611Z"
   },
   {
     "id": "draft-0c8696af6c680815",
@@ -1285,20 +1209,6 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-19T15:43:01.286418Z"
-  },
-  {
-    "id": "draft-5d71f4713a843de6",
-    "title": "In 2026, we asked what TVs were really doing with our data",
-    "category": "أجهزة وتقنيات",
-    "publishedAt": "2026-12-15T22:49:54Z",
-    "sourceName": "The Verge Technology",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-    "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it seems […]",
-    "content": "",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-19T12:56:38.295886Z"
   },
   {
     "id": "draft-aa74797187b444ee",
