@@ -435,30 +435,6 @@
     "aiModel": "gemini-3.5-flash-lite"
   },
   {
-    "id": "draft-3bbb431df6768a53",
-    "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-    "category": "أجهزة وتقنيات",
-    "publishedAt": "2026-12-18T14:18:28Z",
-    "sourceName": "The Verge Technology",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-    "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]",
-    "content": "كشفت تفاصيل مسربة من متجر إلكتروني أسترالي عن معلومات تخص هاتف Google المرتقب للفئة المتوسطة Pixel 11a. والتقط أحد مستخدمي Reddit صورة لعرض في متجر JB Hi-Fi يوضح التحسينات القادمة للهاتف قبل أن تعلن عنه Google رسمياً، وهو ما رصده موقع Android Authority.\n\nتتمثل أبرز الترقيات في أن هاتف Pixel 11a قد يحصل على شريحة Tensor G6 التي قدمتها Google لأول مرة مع سلسلة Pixel 11، متجاوزاً بذلك شريحة Tensor G5. وسيحتفظ الهاتف بذاكرة وصول عشوائي (RAM) بحجم 8 جيجابايت مثل الإصدار السابق Pixel 10a، بينما ستكون شاشته ذات مقاس 6.3 بوصة أكثر سطوعاً قليلاً مع زيادة تتراوح من 3,000 شمعة إلى 3,300 شمعة، وتشمل خيارات الألوان الأخضر والوردي والفضي والأسود.\n\nأظهرت التفاصيل التي كشف عنها المتجر أيضاً ترقيات أخرى تشمل كاميرا سامي محسنة تتميز بتحسين التركيز التلقائي وعمر بطارية يتجاوز 36 ساعة. وكانت Google قد قدرت عمر بطارية Pixel 10a بأكثر من 30 ساعة باستخدام نفس بطارية الإصدار السابق سعة 5,100 ميللي أمبير في الساعة، بينما لا تزال المواصفات الدقيقة لبطارية Pixel 11a غير معروفة حتى الآن.",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-19T18:51:35.224358Z",
-    "sourceFetchAttempts": 1,
-    "arabicTitle": "تسريب مواصفات هاتف Google Pixel 11a تكشف عن معالج محسن وبطارية أفضل",
-    "arabicSummary": "كشف تسريب من متجر إلكتروني أسترالي عن تفاصيل هاتف Google القادم الفئة المتوسطة Pixel 11a. وأظهرت الصور تفاصيل التحسينات المتوقعة قبل الإعلان الرسمي.",
-    "editorialNote": "",
-    "editorialFlags": [
-      "بيانات RSS قد تكون ترويجية أو وصف صورة"
-    ],
-    "aiStatus": "needs_editor_review",
-    "aiModel": "gemini-3.5-flash-lite",
-    "reviewFlaggedAt": "2026-12-19T18:58:30.874141Z"
-  },
-  {
     "id": "draft-74b25d94af48d625",
     "title": "The Download: Changing Hollywood’s longevity narrative",
     "category": "الذكاء الاصطناعي",
