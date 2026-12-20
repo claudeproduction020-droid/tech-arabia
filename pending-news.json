@@ -56,16 +56,21 @@
     "sourceUrl": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
     "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. […]",
     "content": "أمضى مراجع تقني أياما في اختبار نظارات الواقع المعزز الجديدة Specs من Snap لمحاولة فهم الغرض من وجودها والسبب الذي قد يدفع أي شخص لشراؤها، وخلص إلى أنها غير جيدة في أي شيء يتجاوز عرضا توضيحيا أو عرضين ممتعين. وعلى الرغم من أن إنجاز شركة Snap في وضع تكنولوجيا الواقع المعزز داخل تصميم مستقل دون الحاجة إلى بطارية خارجية يُعد أمرا مثيرا للإعجاب، إلا أن المنتج النهائي يواجه عقبات كبيرة تمنعه من العمل بشكل سليم.\n\nتأتي النظارات بأحجام عديدة وتزن 134 غراما، وهو وزن يعادل ضعف أو ثلاثة أضعاف وزن نظارات الشمس العادية، مما يضغط على الأنف ويؤذي الأذنين، فضلا عن مظهرها الضخم والبارز الذي يلفت الأنظار باستمرار. يعاني نظام العرض أيضا من ضبابية ومجال رؤية محدود يماثل حمل جهاز لوحي على مسافة ذراع مع انعدام الرؤية المحيطية، بالإضافة إلى تأثير قوس قزح اللامع ووجود انعكاسات على حواف العدسات تشتت الانتباه باستمرار.\n\nيواجه نظام التشغيل والواجهة مشاكل معقدة، حيث تظهر قائمة الشاشة الرئيسية بشكل متكرر على يدي المستخدم أثناء محاولته تفقد هاتفه أو ممارسة الألعاب، فضلا عن فشل النظارات في الحفاظ على ثبات العناصر الافتراضية في مكانها بسبب ضعف تتبع الوعي المكاني وحركة الأيدي. أما بالنسبة للتطبيقات والألعاب، فإن المشاكل التقنية ومحدودية مجال الرؤية تجعل التجربة مرهقة ومتعبة للعين، كما أن ميزة المساعد الذكي Specs Intelligence تقدم إمكانيات محدودة للغاية.\n\nتعتمد النظارات في عملها على شبكة Wi-Fi، مما يجعلها عديمة الفائدة فعليا خارج نطاق الاتصال، وتتطلب ربطها بالهاتف بينما تنفد البطارية بعد حوالي ساعة واحدة فقط من الاستخدام المستمر للواقع المعزز. ومع سعر يبلغ 2,195 دولارا، ينصح المراجع بعدم شراء هذه النظارات، معتبرا أن الأجهزة البديلة مثل نظارات Xreal أو منتجات Meta قد تكون خيارات أفضل بكثير رغم متطلباتها المختلفة.",
-    "published": false,
-    "reviewStatus": "pending",
+    "published": true,
+    "reviewStatus": "published",
     "collectedAt": "2026-12-19T15:43:01.286418Z",
     "sourceFetchAttempts": 1,
     "arabicTitle": "تجربة نظارات Snap الواقع المعزز الجديدة تكشف عن عيوب تصميمية وأداء محدود",
     "arabicSummary": "أظهرت مراجعة لنظارات الواقع المعزز الجديدة من Snap أن الجهاز يعاني من ثقل الوزن، وضعف عمر البطارية، ومشاكل في تتبع الحركة والعرض، مما يجعلها غير مفيدة بالقدر الكافي رغم سعرها المرتفع.",
     "editorialNote": "",
     "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiStatus": "published_automatically",
+    "aiModel": "gemini-3.5-flash-lite",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85",
+    "imageAlt": "صورة توضيحية عن الأجهزة الإلكترونية والهواتف الذكية، وليست صورة للحدث نفسه",
+    "imageCredit": "Unsplash — صورة توضيحية",
+    "imageRightsStatus": "unsplash_library",
+    "publishedToProductionAt": "2026-12-20T07:02:09.570431Z"
   },
   {
     "id": "draft-a077186f78fc98de",
@@ -435,6 +440,29 @@
     "aiModel": "gemini-3.5-flash-lite"
   },
   {
+    "id": "draft-3bbb431df6768a53",
+    "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+    "category": "أجهزة وتقنيات",
+    "publishedAt": "2026-12-18T14:18:28Z",
+    "sourceName": "The Verge Technology",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+    "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]",
+    "content": "يبدو أن متجر إلكترونيات أسترالياً قد سرب تفاصيل تتعلق بهاتف Google الفئة المتوسطة القادم Pixel 11a. والتقط أحد مستخدمي موقع Reddit صورة لشاشة عرض في متجر JB Hi-Fi توضح التحسينات القادمة إلى Pixel 11A قبل أن تعلن عنه Google رسمياً، وهو ما رصده موقع Android Authority.\n\nالترقية الأبرز هي أن هاتف 11A سيستخدم شريحة Tensor G6 التي قدمتها Google لأول مرة مع سلسلة Google Pixel 11 في وقت سابق من هذا العام، متجاوزاً شريحة Tensor G5 التي ظهرت لأول مرة قبل أكثر من عام. وسيحتفظ Pixel 11A بنفس ذاكرة الوصول العشوائي (RAM) سعة 8 جيجابايت الموجودة في طراز 10A، لكن شاشته التي يبلغ حجمها 6.3 بوصة ستكون أكثر سطوعاً قليلاً مع زيادة من 3000 شمعة إلى 3300 شمعة، بينما تشمل خيارات الألوان الأخضر والوردي والفضي والأسود.\n\nتتضمن الترقيات الأخرى لهاتف Pixel 11A التي كشف عنها المتجر كاميرا أمامية مطورة مع تركيز تلقائي محسّن وعمر بطارية يزيد عن 36 ساعة. وكانت Google قد قدرت عمر بطارية Pixel 10A بأكثر من 30 ساعة باستخدام نفس البطارية سعة 5100 مللي أمبير في الساعة الموجودة في طراز 9A، في حين أن المواصفات الدقيقة لبطارية طراز 11A ليست معروفة بعد.",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-20T07:01:43.754143Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "تسريب مواصفات هاتف Google Pixel 11a يكشف عن معالج أفضل وتحسن في بطاريته",
+    "arabicSummary": "كشف تسريب جديد من متجر إلكتروني أسترالي عن تفاصيل هاتف Google الفئة المتوسطة القادم Pixel 11a، وتتضمن أبرز التحديثات معالجاً جديداً وبطارية تدوم لفترة أطول.",
+    "editorialNote": "",
+    "editorialFlags": [
+      "بيانات RSS قد تكون ترويجية أو وصف صورة"
+    ],
+    "aiStatus": "needs_editor_review",
+    "aiModel": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "draft-74b25d94af48d625",
     "title": "The Download: Changing Hollywood’s longevity narrative",
     "category": "الذكاء الاصطناعي",
@@ -632,10 +660,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
     "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-    "content": "",
+    "content": "في الوقت الذي تضخ فيه الهند مليارات الدولارات لبناء منظومة محلية للتقنية العميقة، تحتفظ Silicon Valley بميزة تفضيلية بفضل شبكتها الراسخة من المستثمرين الذين يمتلكون الخبرة والشهية لتمويل التقنيات المعقدة. هذا التفاوت يساهم في رسم ملامح مستقبل شركة Copperhead الناشئة التي تأسست في بنغالور لتطوير أدوات ذكاء اصطناعي لتصميم لوحات الدوائر المطبوعة.\n\nبدأ مؤسس الشركة، Animesh Chouhan، إجراءات تأسيس الشركة الناشئة التي يبلغ عمرها خمسة أشهر في الولايات المتحدة، ويخطط لنقل جزء من فريق الهندسة الخاص به وإيواء ملكيته الفكرية هناك، بعد أن واجه صعوبة في جمع رأس المال من شركات رأس المال المخاطر في الهند. وتأتي تجربة Chouhan في وقت تشهد فيه الشركات الناشئة في مجال التقنية العميقة في الهند تراجعاً في حصولها على استثماراتها الأولى، حيث انخفض عدد هذه الشركات بنسبة 53% ليصل إلى 84 شركة في عام 2026، وفقاً لتقرير صادر عن شركة أبحاث السوق Tracxn.\n\nوفي المقابل، نما إجمالي تمويل التقنية العميقة في الهند بنسبة 38% على أساس سنوي ليصل إلى مستوى قياسي بلغ 3.1 مليار دولار. ومع ذلك، انخفض عدد جولات التمويل بنسبة 42% ليصل إلى 348 جولة، حيث استحوذت أكبر 10 جولات على أكثر من نصف رأس المال الذي تم جمعه خلال العام. وأعرب Chouhan، الموظف السابق في JPMorgan Chase، عن إحباطه علناً من منظومة رأس المال المخاطر في الهند، مشيراً إلى أن المستثمرين المحليين يبحثون عن التحقق من صحة الاستثمار من Silicon Valley قبل دعم مؤسسيهم المحليين.\n\nمن جانبه، أوضح Arun Kumar، الشريك الإداري في Celesta Capital ورئيس تحالف التقنية العميقة في الهند IDTA، أن التحديات التي يواجهها Chouhan تعكس تحدياً أوسع تواجهه صناعة رأس المال المخاطر في الهند، والتي نجحت تاريخياً في دعم شركات الإنترنت الاستهلاكية وبرمجيات الاستهلاك. وأشار Anil Joshi، مؤسس وشريك إداري في صندوق Unicorn India Ventures، إلى أن الاستثمار في التقنية العميقة والتقنيات الرائدة في الهند لا يزال في مرحلة مبكرة نسبياً، حيث يطور المستثمرون المحليون تدريجياً الخبرة الفنية وشهية المخاطرة اللازمة لدعم هذه الشركات الناشئة.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-20T01:06:50.543750Z"
+    "collectedAt": "2026-12-20T01:06:50.543750Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "طموحات التقنية العميقة في الهند تصطدم بشهية المخاطرة لدى المستثمرين المحليين",
+    "arabicSummary": "تواجه الشركات الناشئة في مجال التقنية العميقة في الهند صعوبات في تأمين التمويل المبكر وسط تراجع عدد الصفقات، مما دفع بعض المؤسسين للتفكير في نقل أعمالهم إلى الولايات المتحدة.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-5b22c12081187622",
@@ -646,10 +681,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
     "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
-    "content": "",
+    "content": "يواجه نموذج GPT-6.3 Astra الجديد من OpenAI اهتماماً واسعاً ومخاوف متزايدة بعد انتشار مقاطع فيديو على منصات التواصل الاجتماعي تُظهر قدرته المزعومة على كشف معلومات شخصية وحساسة. وشملت الادعاءات المنتشرة قدرة النموذج على تخمين أرقام التعريف الشخصية، وقراءة الشفاه من مقاطع مصورة، وإعادة تركيب المستندات المقطعة، وفك رموز الكتابة اليدوية من حركة القلم.\n\nأجريت اختبارات عملية للتحقق من هذه الادعاءات، وأظهرت النتائج تبايناً واضحاً. ففي اختبارات قراءة الشفاه وتخمين كلمات المرور، فشل النموذج في تحقيق نتائج دقيقة أو قدم تقديرات ضعيفة للغاية، في حين نجحت محاولات أخرى في تحديد النصوص المكتوبة بدقة بناءً على حركة القلم عند ضبط مستوى الجهد على مرتفع. وفي المقابل، أشار طالب سابق في OpenAI يدعى Thijs Simonian إلى نجاح النموذج في إعادة تركيب مستندات مقطعة بعد جهود يدوية لتصوير القطع.\n\nأثارت هذه المقاطع والقدرات تساؤلات حقيقية بشأن الخصوصية والأمان عند توفر مثل هذه التقنيات للعامة، فضلاً عن مدى فعالية تدابير الحماية المعتمدة. ولم ترد OpenAI على طلبات التعليق حول قدرات GPT-6.3 Astra والادعاءات المثارة بشأنها.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-19T18:51:35.224358Z"
+    "collectedAt": "2026-12-19T18:51:35.224358Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "استخدام نموذج GPT-6.3 Astra كأداة مراقبة يثير مخاوف أمنية",
+    "arabicSummary": "أثار نموذج GPT-6.3 Astra الحديث من OpenAI جدلاً واسعاً بعد انتشار مقاطع فيديو تظهر قدراته المحتملة على كشف معلومات خاصة، بينما أظهرت الاختبارات نتائج متباينة.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-5bd559d3620895a8",
@@ -660,10 +702,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-    "content": "",
+    "content": "تستفيد شركة Abundance Wealth Counselors من الذكاء الاصطناعي لأتمتة الأعمال الورقية وبناء أدوات مخصصة ورصد المشكلات قبل تفاقمها. ويهدف ريان أولسون، المدير التشغيلي ومدير الامتثال في الشركة، إلى مساعدة العملاء في وضع خطط لبناء الثروة وحمايتها، وذلك عبر إدارة حجم عمل واسع يجمع بين المهام اليومية والخطط طويلة الأجل.\n\nلمدارة ضغط العمل، بدأ الفريق اعتماد الذكاء الاصطناعي في المهام الإدارية عبر ChatGPT، وتوسعت الاستخدامات لاحقاً لتشمل بناء أدوات باستخدام Codex، إضافة إلى الاعتماد على المساعد الشخصي المسمى Cayde للمتابعة والتدقيق. وساعدت الأتمتة في تقسيم ملفات PDF الخاصة بنماذج الضرائب، وتلخيص البيانات، وإنشاء نصوص برمجية بلغة Python لتوفير الوقت المستغرق في النسخ واللصق اليدوي.\n\nإلى جانب ذلك، يستخدم الفريق ChatGPT لإعداد حزم ومواد للمقابلات المصورة التي ينتجها أولسون لتقييم أداء الصناديق الاستثمارية. وتتم مراجعة مخرجات الذكاء الاصطناعي دائماً، مع وجود شرط لمراجعة المواد الموجهة للعملاء من قِبل شخص ثانٍ قبل نشرها، مع الالتزام بالإفصاح عن استخدام الذكاء الاصطناعي وحفظ السياق في سجلات العملاء.\n\nيُستخدم المساعد Cayde في الخلفية لرصد الرسائل الواردة وتنبيه الإدارة للمشكلات العاجلة، مثل رصد أخطاء في الصيغ الحسابية ضمن جداول البيانات، أو تتبع المراسلات والمستندات الخاصة بالمؤسسات المالية، فضلاً عن تنظيم الجداول الزمنية وإدارة المهام عبر الربط بتطبيقات Microsoft Planner وOutlook. كما يستخدم الفريق تطبيق Codex لبناء برامج وتطبيقات مخصصة للمهام الداخلية وتلخيص بيانات الحسابات من منصة Tamarac لإدارة المحافظ.\n\nتسعى الشركة من خلال هذه الحلول إلى منح فريقها الصغير وقتاً أطول للتركيز على العلاقات مع العملاء وبناء الثقة، مع التخطيط لإدخال إضافات تجريبية جديدة تدمج مهارات التحضير للاجتماعات وتوثيق الملاحظات لتحسين سير العمل بشكل مستمر.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-20T01:06:50.543750Z"
+    "collectedAt": "2026-12-20T01:06:50.543750Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "كيف تستخدم شركة مالية صغيرة أدوات الذكاء الاصطناعي لإنجاز المهام",
+    "arabicSummary": "تعتمد شركة Abundance Wealth Counselors على الذكاء الاصطناعي لأتمتة الأعمال الإدارية، وبناء أدوات مخصصة، واكتشاف المشكلات مبكراً. ويستخدم فريق العمل تقنيات مثل ChatGPT وCodex لتوفير الوقت وزيادة التركيز على العملاء.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-cafa28babd98a68f",
@@ -674,10 +723,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://openai.com/business/customer-stories/qodo",
     "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-    "content": "",
+    "content": "أوضح اختبار منصة Qodo أن إصدار OpenAI من GPT-5.6 قلل استخدام الرموز لكل مراجعة بنسبة النصف تقريباً وقدم مراجعات أسرع بنسبة 1.5 ضعف مقارنة بـ GPT-5.5 مع تحسين الدقة، وذلك وفقاً لما ذكره إيتامار فريدمان، الشريك المؤسس والرئيس التنفيذي لـ Qodo.\n\nتستخدم Qodo أيضاً نماذج GPT-6 Astra وGPT-6 Sol وGPT-6 Luna لاكتشاف الأخطاء وتحديد انتهاكات قواعد الهندسة أثناء مراجعة الكود، حيث تمتلك نماذج GPT-6 Sol وGPT-6 Luna أعلى استخدام في الإنتاج. وأشار فريدمان إلى أنه عند الانتقال من GPT-5.6 Sol إلى GPT-6 Sol، زادت نسبة اكتشاف الأخطاء التي يتعامل معها المستخدمون بحوالي 20%.\n\nتستفيد الشركات التي تستخدم منصة Qodo من توفير وقت الهندسة واكتشاف المشكلات قبل الإنتاج؛ حيث تفيد التقارير بأن أحد أكبر تجار التجزئة في العالم يفرّض المنصة لتوفير 450 ألف ساعة سنوياً، بينما توفر شركة برمجيات مالية عالمية أكثر من 100 ألف ساعة سنوياً، وتستخدم شركة رائدة في إدارة العمليات المنصة لاكتشاف أكثر من 800 مشكلة محتملة شهرياً قبل وصولها إلى الإنتاج.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-20T01:06:50.543750Z"
+    "collectedAt": "2026-12-20T01:06:50.543750Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "Qodo تراجع الكود بسرعة أكبر بمعدل 1.5 ضعف واستخدام رموز أقل بنسبة 50%",
+    "arabicSummary": "يسهم GPT-5.6 في تسريع المراجعات وتقليل استخدام الرموز مقارنة بـ GPT-5.5، بينما يرفع GPT-6 نسبة اكتشاف الأخطاء التي يتعامل معها المستخدمون بنسبة 20%.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-30bc467cf00aa228",
@@ -1010,20 +1066,6 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-19T12:56:38.295886Z"
-  },
-  {
-    "id": "draft-a9e79e8ade0e8634",
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-17T00:00:00Z",
-    "sourceName": "OpenAI",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
-    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-    "content": "",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-19T09:47:13.119319Z"
   },
   {
     "id": "draft-0c8696af6c680815",
@@ -1834,6 +1876,34 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-20T03:51:29.192091Z"
+  },
+  {
+    "id": "draft-262bf506e3e1dae9",
+    "title": "Additional privacy information for Australian users",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-10T12:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://openai.com/policies/au-privacy-information",
+    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-20T07:01:43.754143Z"
+  },
+  {
+    "id": "draft-4009cd96dd729370",
+    "title": "Reconstructing molecular structures with AI",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-10T08:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-20T07:01:43.754143Z"
   },
   {
     "id": "draft-55fc62274a1356a0",
