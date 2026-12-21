@@ -608,7 +608,8 @@
       "بيانات RSS قد تكون ترويجية أو وصف صورة"
     ],
     "aiStatus": "needs_editor_review",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-21T04:15:41.696042Z"
   },
   {
     "id": "draft-74b25d94af48d625",
