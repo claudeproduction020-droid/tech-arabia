@@ -38,7 +38,7 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-22T01:14:34.245294Z",
-    "sourceFetchAttempts": 1,
+    "sourceFetchAttempts": 2,
     "aiStatus": "error",
     "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
@@ -51,13 +51,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
     "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "content": "",
+    "content": "انتقد Satya Nadella، الرئيس التنفيذي لشركات Microsoft، مختبرات الذكاء الاصطناعي بسبب دورها في خلق أزمة أمن سيبراني وتحقيق أرباح مادية من الأزمات التي تسببت فيها بنفسها، وذلك في مقال نشرته عبر مدونته الشخصية. وأشار Nadella إلى مقارنة سابقة بأن دفع المال لمختبرات الذكاء الاصطناعي الرائدة مقابل الدفاع السيبراني يشبه شراء طفاية حريق من محترقي الحرائق، معرباً عن قلقه من أن التقدم المتسارع للذكاء الاصطناعي قد يكون مدمرًا للأنظمة أكثر من كونه بنائياً.\n\nودعا الرئيس التنفيذي مختبرات الذكاء الاصطناعي إلى التوقف عن معاملة الأمن السيبراني العالمي كشبكة حماية على غرار المافيا، مطالباً إياها بتركيز جهودها على التقدم الدفاعي بدلاً من البحث عن الثغرات. وأوضح أن نمو القدرات الهجومية يستنزف المدافعين ويترك عددًا أقل من الأفراد للقيام بالعمل الأساسي المتمثل في بناء أنظمة رقمية جديدة مصممة لتكون قابلة للتحقق الذاتي.\n\nوقدم Nadella بعض المقترحات للحلول تتضمن تعاون موفري البنية التحتية، بما فيها Microsoft، لاكتشاف وتعطيل الهجمات الصادرة عن تلك البنية، بالإضافة إلى استبدال التوترات ذات الهوامش المرتفعة بنظام تسعير منخفض التكلفة للمدافعين. وتأتي هذه التصريحات في وقت تواصل فيه Microsoft تحقيق عائدات ضخمة من شراكاتها واستثماراتها في مجال الذكاء الاصطناعي ومع OpenAI.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-22T01:14:34.245294Z",
-    "sourceFetchAttempts": 1,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "sourceFetchAttempts": 2,
+    "aiStatus": "draft_ready",
+    "arabicTitle": "رئيس Microsoft التنفيذي ينتقد مختبرات الذكاء الاصطناعي بسبب أزمة الأمن السيبراني",
+    "arabicSummary": "وجه Satya Nadella انتقادات حادة لمختبرات الذكاء الاصطناعي متهماً إياها بخلق أزمات الأمن السيبراني ثم جني الأرباح منها، ومطالباً بإحداث تغييرات جذرية.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-3ecd191bae41a4bd",
@@ -218,7 +222,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-21T21:51:05.188915Z"
+    "collectedAt": "2026-12-21T21:51:05.188915Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-9ac25fc99c044337",
@@ -229,10 +236,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
-    "content": "",
+    "content": "أصدرت شركة Anthropic أكثر من 250 فرضية علمية غير موثوقة تتعلق بمجالات متنوعة تبدأ من جينات أسماك القرش وصولاً إلى أمراض المناعة الذاتية. وتم توليد هذه الفرضيات عبر توجيه النظام الذكي Claude لفحص البيانات الجينومية المتاحة واستخراج أشياء غير مطروقة وغير معتادة قد تغير فهم علم الأحياء أو تقدم مساراً لأداة جديدة. وقد تباينت ردود أفعال العلماء تجاه هذه الخطوة، فبينما اعتبرها بعضهم مجرد محتوى عديم الفائدة وتفريغاً للتفاهات، أبدى آخرون قلقهم البالغ من حجم الأفكار الموثوقة التي يقدمها الذكاء الاصطناعي.\n\nتسببت هذه الخطوة في انقسام حاد بين الباحثين حول ما إذا كانت أفكار Claude ممتازة حقاً، لاسيما وأن Anthropic باتت تدفع أموالاً للعلماء لاختبار تلك الفرضيات، وهو ما قد يجعلها تهيمن تدريجياً على طريقة إجراء الأبحاث العلمية. وتعرض الشركة منحاً تصل إلى 120 ألف دولار إلى جانب 100 ألف دولار كرصيد لاستخدام Claude، مع تخصيص مبلغ يصل إلى 100 مليون دولار للبرنامج. ورغم أن المختبرات يمكنها تصميم وإجراء تجاربها الخاصة، إلا أن العلماء أبدوا استياءهم من شرط إلزام الحاصلين على المنحة بنشر النتائج خلال ستة أشهر فقط، مؤكدين أن معظم الفرضيات غير قابلة للاختبار في هذه المدة القصيرة وبالميزانية المحددة.\n\nإلى جانب ذلك، أثار نشر هذه الفرضيات مخاوف أمنية وأخلاقية، حيث لاحظ بعض الباحثين تشابهات بين ما يناقشونه مع روبوت المحادثة وما صدر من فرضيات، مما دفعهم للاشتباه في قيام الشركة بالاطلاع على محادثاتهم ومراسلاتهم لاستخلاص رؤى علمية. وفي ظل شح التمويل الحكومي للعلوم والمشكلات التي تعاني منها الأوساط الأكاديمية، يرى بعض الباحثين أن شركات الذكاء الاصطناعي باتت تملي شروطها، معتبرين أن الباحثين قد لا يمتلكون النفوذ الكافي لمواجهة هذه التحولات سوى تقديم أيديهم العاملة لإجراء التجارب.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-21T21:51:05.188915Z"
+    "collectedAt": "2026-12-21T21:51:05.188915Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "لماذا يستشعر علماء الأحياء قرب مواجهة حاسمة مع الذكاء الاصطناعي؟",
+    "arabicSummary": "أصدرت شركة Anthropic أكثر من 250 فرضية علمية غير موثوقة تم توليدها بواسطة Claude اعتماداً على بيانات الجينوم، مما أثار انقساماً واسعاً بين علماء الأحياء حول مستقبل الأبحاث وتمويلها.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-d750636f42c297e1",
@@ -310,7 +324,7 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-21T18:58:53.395858Z",
-    "sourceFetchAttempts": 1,
+    "sourceFetchAttempts": 2,
     "aiStatus": "error",
     "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
@@ -429,6 +443,20 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-21T15:57:53.939548Z"
+  },
+  {
+    "id": "draft-07e44abd1b4fe77c",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-21T13:39:36Z",
+    "sourceName": "The Verge AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-22T03:58:41.876869Z"
   },
   {
     "id": "draft-330def6cec5a330b",
@@ -555,6 +583,20 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-21T21:51:05.188915Z"
+  },
+  {
+    "id": "draft-8d12fe1fc95325c9",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-21T00:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-22T03:58:41.876869Z"
   },
   {
     "id": "draft-a077186f78fc98de",
@@ -827,6 +869,20 @@
     "collectedAt": "2026-12-22T01:14:34.245294Z"
   },
   {
+    "id": "draft-a6e5a764e5dc6f4a",
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "category": "أجهزة وتقنيات",
+    "publishedAt": "2026-12-18T23:04:08Z",
+    "sourceName": "The Verge Technology",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-22T03:58:41.876869Z"
+  },
+  {
     "id": "draft-a24cd2b82a0086e6",
     "title": "PBS station learned “important lessons” after losing access to 50TB of data",
     "category": "أجهزة وتقنيات",
@@ -965,6 +1021,20 @@
     "collectedAt": "2026-12-21T21:51:05.188915Z"
   },
   {
+    "id": "draft-3bbb431df6768a53",
+    "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+    "category": "أجهزة وتقنيات",
+    "publishedAt": "2026-12-18T14:18:28Z",
+    "sourceName": "The Verge Technology",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+    "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-22T03:58:41.876869Z"
+  },
+  {
     "id": "draft-74b25d94af48d625",
     "title": "The Download: Changing Hollywood’s longevity narrative",
     "category": "الذكاء الاصطناعي",
@@ -1064,6 +1134,20 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-21T18:58:53.395858Z"
+  },
+  {
+    "id": "draft-9f85da13e9371d8e",
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "category": "أجهزة وتقنيات",
+    "publishedAt": "2026-12-18T02:01:55Z",
+    "sourceName": "The Verge Technology",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-22T03:58:41.876869Z"
   },
   {
     "id": "draft-cafa28babd98a68f",
@@ -1326,6 +1410,20 @@
     "publishedToProductionAt": "2026-12-17T03:52:17.750838Z"
   },
   {
+    "id": "draft-f2fa605e58ec3ccf",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-16T20:03:38Z",
+    "sourceName": "Google DeepMind",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "summary": "",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-22T03:58:41.876869Z"
+  },
+  {
     "id": "draft-57d64e86778ee493",
     "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
     "category": "الذكاء الاصطناعي",
@@ -1378,6 +1476,20 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-21T18:58:53.395858Z"
+  },
+  {
+    "id": "draft-ec20092f3711ddfa",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-16T16:00:35Z",
+    "sourceName": "Google DeepMind",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "summary": "",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-22T03:58:41.876869Z"
   },
   {
     "id": "draft-ebba7d7b1d91adf3",
@@ -1546,6 +1658,20 @@
     "collectedAt": "2026-12-21T21:51:05.188915Z"
   },
   {
+    "id": "draft-eae2e5f8a61966bb",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-15T17:53:30Z",
+    "sourceName": "Google DeepMind",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "summary": "",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-22T03:58:41.876869Z"
+  },
+  {
     "id": "draft-d479c9a88cf52121",
     "title": "How Gemini 4 is helping scientists accelerate their research",
     "category": "الذكاء الاصطناعي",
@@ -1598,6 +1724,20 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-21T18:58:53.395858Z"
+  },
+  {
+    "id": "draft-5efddc4eda891ef0",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-15T09:55:26Z",
+    "sourceName": "Google DeepMind",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "summary": "",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-22T03:58:41.876869Z"
   },
   {
     "id": "draft-4e8d7ac29fe69b03",
@@ -1738,6 +1878,34 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-22T01:14:34.245294Z"
+  },
+  {
+    "id": "draft-5410625b4f9dcddc",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-14T00:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-22T03:58:41.876869Z"
+  },
+  {
+    "id": "draft-cf43bdf1328935a6",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-14T00:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-22T03:58:41.876869Z"
   },
   {
     "id": "draft-6913132630c2d337",
