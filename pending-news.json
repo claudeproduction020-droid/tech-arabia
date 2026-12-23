@@ -533,7 +533,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-22T21:48:41.494536Z"
+    "collectedAt": "2026-12-22T21:48:41.494536Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-66b63f25964e89ff",
@@ -544,10 +547,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
     "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "content": "",
+    "content": "أصدرت OpenAI يوم الاثنين نموذجاً محدثاً يركز على الأمن السيبراني للفرق المختارة المشاركة في برنامج Daybreak Red المخصص للمدافعين المدققين، وأعلنت أنها تخفف بعض الحواجز التي منعت المتخصصين الأمنيين من استخدام نماذجها الحالية بفعالية. وفي تقييم OpenAI، سجل النموذج الجديد GPT-6.2 Cyber درجات أعلى من نماذج أخرى مثل GPT-6.3 Astra وGoogle Gemini Titanium وAnthropic Claude Mythos 5.2 في اختبار ExploitBench Plus.\n\nأوضحت الشركة أن أحدث نموذج لديها يمكنه العمل بتوجيه بشري ضئيل للغاية، وأن نسخة مبكرة منه اكتشفت ثغرات متعددة في نظام تشغيل محمول رئيسي. يأتي هذا الإصدار في وقت يواجه فيه متخصصو الأمن السيبراني ضغوطاً كبيرة بسبب تدفق محاولات استغلال جديدة مدعومة بنماذج اللغات الكبيرة، مما دفع المؤسسات للشكوى من تكاليف التعامل مع هذه التحديات.\n\nتخطط OpenAI أيضاً لإضافة المزيد من المنظمات إلى برنامج الشراكة الأمنية ذي المستوى الأدنى Daybreak Blue، وتخفيف القيود التي منعت خبراء الأمن من استخدام نماذجها لتعزيز الدفاعات عبر الإنترنت. بالإضافة إلى ذلك، ستطلق الشركة برنامجاً تجريبياً يسمى Daybreak for Cryptography لمنح الباحثين المختارين حق الوصول إلى نماذج متقدمة.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-22T21:48:41.494536Z"
+    "collectedAt": "2026-12-22T21:48:41.494536Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "OpenAI تخفف القيود على نماذجها المخصصة لخبراء الأمن السيبراني",
+    "arabicSummary": "أطلقت OpenAI نموذجاً جديداً يركز على الأمن السيبراني لمساعدة المدافعين في تصحيح أنظمتهم بشكل أسرع، مع تخفيف بعض القيود المفروضة على المتخصصين الأمنيين.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-32295bde6758c431",
@@ -561,7 +571,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-22T21:48:41.494536Z"
+    "collectedAt": "2026-12-22T21:48:41.494536Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-48563e6cfd429872",
@@ -572,10 +585,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
     "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
-    "content": "",
+    "content": "أطلقت شركة Anthropic يوم الاثنين نموذجين جديدين هما Claude Opus 5.6 وClaude Sonnet 5.6، ووصفتهما بأنهما نموذجيران أذكى لأعمال البرمجة والعمل المهني اليومية. وجاء هذا الإطلاق بعد أيام من إعلان بارز أفاد بأن الشركة تمنع نماذجها من المساعدة في أشكال إضافية من أبحاث الذكاء الاصطناعي أكثر من أي وقت مضى، بدءاً من إصدار نموذجها القادم.\n\nأوضح سام ماككاندليش، المؤسس المشارك في Anthropic، في منشور له، أن القرار يهدف إلى توسيع الضمانات المتعلقة باستخدام Claude في أبحاث الذكاء الاصطناعي، بدءاً من حظر الأبحاث المتعلقة بمرحلة التدريب المسبق بهدف إبطاء جوانب معينة من البحث والتطوير وقدرة الذكاء الاصطناعي على تحسين نفسه. وأشار إلى أن الشركة لا تريد لنموذج Claude أن يساعد في بناء نماذج خطيرة بلا ضمانات أو أن يغذي انفجاراً استخباراتياً لا يسيطر عليه البشر، مع الإقرار بأن هذا النهج قد يكون غير شعبوي.\n\nأثار القرار انتقادات واسعة النطاق حول ما إذا كانت هذه الحدود تهدف عمداً إلى تقويض المنافسين، لا سيما أن القيود الخارجية لا تطبق على نماذج الشركة الداخلية الخاصة. وفي المقابل، دافعت إميلي دالتون سميث، رئيسة حماية المنتجات في Anthropic، عن القرار مؤكدة في مقابلة أنها كانت مدفوعة بالكامل بالسلامة لمنع الآخرين من بناء ونشر نماذج بقدرات مماثلة دون ضمانات مقابلة.\n\nتظهر الضمانات الجديدة في شكل تدابير أمنية قائمة للأحياء والسيبرانية، إلى جانب تدابير جديدة لمنع تحليل التشفير، وحماية ضد الأبحاث والتطوير المتقدم للذكاء الاصطناعي لنموذج Opus 5.6 فقط، وسوء الاستخدام في المخرجات المرئية. وأشارت الشركة إلى أن فرق الأمن وعلماء الحياة يمكنهم التقدم بطلبات للحصول على بعض الاستثناءات عبر برنامج التحقق الخاص بها.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-22T21:48:41.494536Z"
+    "collectedAt": "2026-12-22T21:48:41.494536Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "Anthropic تطلق نموذجي Claude Opus 5.6 وClaude Sonnet 5.6 مع قيود جديدة على أبحاث الذكاء الاصطناعي",
+    "arabicSummary": "أطلقت شركة Anthropic نموذجي Claude Opus 5.6 وClaude Sonnet 5.6، متزامنة مع فرض قيود جديدة تمنع نماذجها من المساعدة في بعض أشكال أبحاث الذكاء الاصطناعي بهدف تعزيز الأمان.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-d451c32c28c12e60",
@@ -586,10 +606,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
     "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]",
-    "content": "",
+    "content": "تعرضت البيانات الشخصية لعملاء منصة Coinbase للاختراق بعد تعرض مزود خارجي للتحقق من الهوية لعملية اختراق، شملت معلومات مثل الأسماء وتواريخ الميلاد وأرقام الهويات الحكومية. وحذرت المنصة من أن البيانات المكشوفة قد تستخدم لانتحال صفة العملاء أو إرسال رسائل تصيد واحتيال أكثر إقناعاً. وأوضحت منصة التداول الرقمي في منشور لها على منصة X الأسبوع الماضي أن البيانات المكشوفة لمجموعة صغيرة من العملاء لا تتضمن أرقام الضمان الاجتماعي أو معلومات الدفع أو الحسابات المصرفية أو بيانات اعتماد تسجيل الدخول.\n\nوفقاً لما أبلِغ به، ذكرت Coinbase في إشعار أرسلته إلى العملاء أن طرفاً غير مصرح له استغل ثغرة في أحد أنظمة Au10tix واستخدمها للوصول إلى سجلات التحقق من الهوية الخاصة بعملاء Coinbase، إضافة إلى روابط صور الهويات التي قدمها العملاء. وأشارت إشعار صادر عن Au10tix في الخامس من ديسمبر إلى أنها اكتشفت الاختراق في الخامس والعشرين من نوفمبر وشاركت المعلومات مع الجهات المتضررة.\n\nلم تحدد منصة Coinbase بدقة عدد العملاء المتضررين جراء الاختراق، إلا أن تقرير خرق بيانات أُرسل إلى المدعي العام في ولاية تكساس أفاد بالوصول إلى بيانات 17,382 فرداً من ولاية تكساس مع إرسال إشعارات عبر البريد الأمريكي. وأكدت Coinbase أنها توقفت عن توفير البيانات لشركة Au10tix وتستخدم الآن خدمة مختلفة للتحقق من الهوية.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-22T19:03:03.385304Z"
+    "collectedAt": "2026-12-22T19:03:03.385304Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "تسريب بيانات التحقق من هوية عملاء Coinbase إثر اختراق مزود خارجي",
+    "arabicSummary": "تعرضت بيانات شخصية لعملاء منصة Coinbase للاختراق عبر مزود خارجي للتحقق من الهوية، محذرة من إمكانية استخدامها في عمليات انتحال صفة أو رسائل تصيد واحتيال.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-6bd8d134b36516b1",
@@ -1445,20 +1472,6 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-22T13:10:10.522979Z"
-  },
-  {
-    "id": "draft-a9e79e8ade0e8634",
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-17T00:00:00Z",
-    "sourceName": "OpenAI",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
-    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-    "content": "",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-22T09:58:11.114427Z"
   },
   {
     "id": "draft-0c8696af6c680815",
