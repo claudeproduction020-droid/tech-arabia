@@ -370,13 +370,19 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
     "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus. Before we dive into whatever 2027 may hold,…",
-    "content": "",
+    "content": "نشرت MIT Technology Review حصاداً لأبرز القصص والموضوعات التي جذبت اهتمام قرائها خلال عام 2026، وذلك قبل الانتقال إلى العام الجديد. تضمنت التغطية خلال العام إصدارات مجانية حول الابتكار، والجريمة، والطبيعة، والهندسة، والأفكار المستحيلة، إلى جانب تنظيم محادثات افتراضية حصرية وفعاليات عبر الحرم الجامعي.\n\nمن بين الموضوعات البارزة التي تناولتها المنصة هذا العام، الجدل واسع النطاق حول مراكز البيانات الضخمة التي تعتبر أعاجيب هندسية يكرهها الكثير من السكان في الولايات المتحدة وخارجها نظراً لاستهلاكها للموارد وتأثيرها، مما أدى إلى ثورة الناخبين ضدها في انتخابات نوفمبر. وفي مجال الذكاء الاصطناعي، ناقش الخبراء التحديات المستمرة والفروق بين النظم الحديثة وقدرات الاستدلال التي تمتعت بها نماذج سابقة مثل AlphaGo قبل عشر سنوات. كما نشرت المنصة تقارير عن شبكة هواتف جديدة في الولايات المتحدة تسمى Radiant Mobile تستهدف حجب المحتوى الجنسي ومرتبطات الجندر لإنشاء بيئة مخصصة للمحتوى المسيحي.\n\nشهد العام أيضاً تطورات طبية وعلمية لافتة، شملت إبقاء رحم بشري حياً خارج الجسم لأول مرة لمدة يوم كامل باستخدام جهاز أُطلق عليه اسم Mother، فضلاً عن إقامة أول ألعاب رياضية تشجع على استخدام العقاقير المحسنة للأداء في لاس فيغاس. وعلى الصعيد العالمي، وافقت الصين على أول شريحة دماغية غازية للاستخدام خارج التجارب السريرية بدعم حكومي، بينما تدرس ولايات أمريكية عدة تشريعات تسمح بأنظمة الطاقة الشمسية المنزلية أو ما يُعرف بالشمسية للشرفات.\n\nفي قطاع الذكاء الاصطناعي أيضاً، أثار الباحث Nick Cammarata من شركة Goodfire الناشئة جدلاً واسعاً بمنشور طويل يزعم فيه أن نماذج اللغات الكبيرة قد تكون أسهل في الفهم والمراقبة مما كان يُعتقد سابقاً. كما سلطت التغطية الضوء على تجربة روبوتات بشرية الشكل من شركة Tau Robotics لتنظيف الشقق في سان فرانسيسكو، والضغط الذي تفرضه الشركات الناشئة على أنظمة السجلات العامة في الولايات المتحدة لاستخراج بيانات التدريب.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-22T13:10:10.522979Z",
-    "sourceFetchAttempts": 1,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "sourceFetchAttempts": 2,
+    "aiStatus": "needs_editor_review",
+    "arabicTitle": "أبرز قصص MIT Technology Review لعام 2026",
+    "arabicSummary": "استعرضت منصة MIT Technology Review أبرز الموضوعات والقصص الأكثر تفاعلاً لدى قرائها خلال عام 2026، شملت تقنيات الذكاء الاصطناعي، ومراكز البيانات الضخمة، والابتكارات الطبية.",
+    "editorialNote": "",
+    "editorialFlags": [
+      "بيانات RSS قد تكون ترويجية أو وصف صورة"
+    ],
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-49736c2e384e4d65",
@@ -387,13 +393,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
     "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made […]",
-    "content": "",
+    "content": "يودع متصفح Arc المستخدمين رسمياً هذا الأسبوع بعد فترة تطوير امتدت لأكثر من خمس سنوات، ليصبح في طي النسيان رغم قاعدته الجماهيرية المخلصة. وفي ذروة نجاحه، تجاوز عدد المستخدمين النشطين أسبوعياً مليون مستخدم وفقاً لما ذكره جوش ميلر، الرئيس التنفيذي لشركة The Browser Company، قبل أن تحول الشركة تركيزها نحو منتج جديد يدعى Dia وتضع Arc في وضع الصيانة.\n\nأوضح ميلر أن تصميم Arc كان معقداً وجديداً للغاية لدرجة يصعب معها جذب الجمهور العام، حيث تطلب من المستخدمين إعادة التفكير في الفرق بين العلامات المرجعية وعلامات التبويب، بالإضافة إلى مפסل Profiles وSpaces وأدوات أخرى مثل Air Traffic Control وPeek وLittle Arc. ومع صعود الذكاء الاصطناعي وسباق الأمن السيبراني، واجهت الشركة ضغوطاً متزايدة لإصلاح الثغرات الأمنية، مما جعل الاستمرار في تشغيل المتصفح أمراً غير ممكن دون تخصيص موارد هائلة، فضلاً عن تعذر جعل المشروع مفتوح المصدر نظراً لاعتماد تقنياته الأساسية في منتج Dia.\n\nعلى الرغم من توقف Arc، إلا أن تأثيره يظل واضحاً في المشهد الحالي للمتصفحات؛ فقد اعتمدت Chrome وSafari وMicrosoft Edge وVivaldi وOpera تصاميم وميزات مستوحاة منه مثل الأشرطة الجانبية وعلامات التبويب العمودية ومساحات العمل. وفي أعقاب إعلان إغلاق المتصفح، ظهرت عدة بدائل ومشاريع مفتوحة المصدر يسعى صانعوها لاستكمال مسيرته وتوفير ميزات مشابهة، مما يفتح الباب أمام مرحلة جديدة في تطوير متصفحات الويب.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-22T13:10:10.522979Z",
-    "sourceFetchAttempts": 1,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "sourceFetchAttempts": 2,
+    "aiStatus": "draft_ready",
+    "arabicTitle": "متصفح Arc ينهي رحلته ولكن أثره يظهر في كل مكان",
+    "arabicSummary": "يتوقف متصفح Arc عن العمل رسمياً بعد أكثر من خمس سنوات من التطوير، تاركاً إرثاً واضحاً في تصميم المتصفحات الحديثة وظهور العديد من البدائل.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-f0d10c2831494cc6",
@@ -404,10 +414,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://openai.com/index/opening-an-openai-office-in-canada",
     "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-    "content": "",
+    "content": "أعلنت شركة OpenAI عن افتتاح مكتب جديد لها في مدينة تورونتو الكندية، مشيرة إلى أن هذا الخطوة تعمق التزامها تجاه كندا واقتصادها. وأوضحت الشركة أن مجتمع التكنولوجيا النابض بالحياة والكفاءات الاستثنائية في تورونتو يجعلها مكاناً طبيعياً للنمو، حيث سيخلق هذا التوسع فرصاً جديدة للكندا للمساهمة في مهمة ضمان أن تفيد الذكاء الاصطناعي العام البشرية جمعاء.\n\nقال جورج أوزبورن، رئيس قسم البلدان في OpenAI، إن كندا تعد إحدى الوجهات الرئيسية اليوم بفضل تاريخها الطويل في لعب دور رائد عالمياً في مجال الذكاء الاصطناعي، معرباً عن حماس الشركة لتوسيع الفريق في تورونتو بشكل كبير وخلق وظائف جديدة. ومن جانبها، أشارت سونيا سينيك، الرئيس التنفيذي لـ Creative Destruction Lab، إلى أن هذا التوسع يعترف بأهمية تورونتو العالمية كمركز لأبحاث وابتكار الذكاء الاصطناعي. وبدوره، أكد فيك فيديلي، وزير التنمية الاقتصادية وخلق فرص العمل والتجارة في مقاطعة أونتاريو، أن الاستثمار يمثل تصويت ثقة حاسماً في منظومة التكنولوجيا والذكاء الاصطناعي في المقاطعة.\n\nتواصل أعمال OpenAI في كندا النمو، حيث تصنف البلاد ضمن أفضل 10 أسواق للشركة عالمياً لمطوري واجهات برمجة التطبيقات API. وقد استخدمت شركة Loblaw نماذج الشركة لبناء مساعد ذكي يحمل اسم Robin لمساعدة مديري المتاجر في اكتشاف المشكلات، بينما نشرت KPMG Canada خدمة ChatGPT Enterprise لأكثر من 3,000 موظف لاستخدامها في مراجعة البيانات المالية ومستندات المعاملات. كما يعتمد افتتاح المكتب على الشراكات القائمة مع Creative Destruction Lab وشبكة الأخبار المحلية Village Media.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-22T15:57:40.051233Z"
+    "collectedAt": "2026-12-22T15:57:40.051233Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "OpenAI تفتتح مكتباً جديداً في تورونتو وتوسع حضورها بكندا",
+    "arabicSummary": "أعلنت شركة OpenAI عن افتتاح مكتب جديد في مدينة تورونتو الكندية لتعزيز حضورها وتوظيف الكفاءات محلياً. يأتي هذا التوسع في ظل نمو أعمال الشركة في كندا واعتماد الشركات المحلية على تقنياتها.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-aa140ca0ac26bc4a",
@@ -470,10 +487,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
     "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "content": "",
+    "content": "وجّه Satya Nadella الرئيس التنفيذي لشركة Microsoft انتقادات حادة لمختبرات الذكاء الاصطناعي، مبيناً أنها لم تكتفِ بخلق أزمة الأمن السيبراني الحالية فحسب، بل إنها تجني الأرباح من الأزمات التي صنع بأنفسها. وأوضح في مقال نشر على مدونته الشخصية أن نماذج لغة الذكاء الاصطناعي الكبيرة أصبحت من أكثر القراصنة قدرة في العالم، مما يشكل تهديداً يرهق رؤساء الأمن السيبراني في الشركات.\n\nاستشهد Nadella بمقارنة لـ Jamie Dimon شبّه فيها دفع المال لمختبرات الذكاء الاصطناعي المتقدمة مقابل الدفاع السيبراني بشراء مطفأة حريق من صانعي الحرائق. وطالب Nadella المختبرات بالتوقف عن معاملة الأمن السيبراني العالمي كعمليات ابتزاز حماية شبيهة بالمافيا، وبأن توجّه المزيد من جهودها نحو التقدم الدفاعي مثل التحقق حسب التصميم بدلاً من البحث عن الثغرات.\n\nتأتي هذه التصريحات في وقت تواجه فيه الشركة تساؤلات حول علاقتها المالية مع OpenAI التي تحقق منها أرباحاً طائلة وتشكل نسبة كبيرة من تراكم الإيرادات التجارية لشركة Microsoft. وقد دعا مسؤولو الشركة في وقت سابق من الشهر نفسه إلى جانب ذلك إلى فرض مزيد من قوانين وضوابط الأمان على مختبرات الذكاء الاصطناعي ومزودي الحوسبة السحابية.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-23T01:17:39.746390Z"
+    "collectedAt": "2026-12-23T01:17:39.746390Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "رئيس Microsoft التنفيذي ينتقد مختبرات الذكاء الاصطناعي بسبب أزمة الأمن السيبراني",
+    "arabicSummary": "انتقد Satya Nadella الرئيس التنفيذي لشركات الذكاء الاصطناعي لتسببها في أزمات الأمن السيبراني وجني الأرباح منها. كما دعا إلى تعزيز الجهود الدفاعية ومعالجة المخاطر المتزايدة.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-3ecd191bae41a4bd",
@@ -484,10 +508,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
     "summary": "Developers are turning free data export into shareable cards.",
-    "content": "",
+    "content": "أثار فرض رسوم اشتراك على ملخصات Year in Sport السنوية الشهيرة من تطبيق Strava، والتي تبلغ تكلفتها ثمانين دولاراً سنوياً في الولايات المتحدة، استياء بعض المستخدمين مما دفعهم إلى إيجاد حلول بديلة بأنفسهم.\n\nابتكر Om Lahorey من مومباي في الهند أداة تعتمد على المتصفح تحمل اسم Yearbib تتيح للمستخدمين تحويل ملفات البيانات المضغوطة المصدرة مجاناً من Strava إلى مجموعة من البطاقات التي تشبه ملخصات التطبيق والتي يمكن مشاركتها بسهولة على منصات التواصل الاجتماعي. وأوضح لاهوري أنه ليس مستخدماً لتطبيق Strava، لكنه استوحى فكرة الأداة عندما علم أن الحزم الرسومية لنهاية العام تتطلب اشتراكاً مدفوعاً، مشيراً إلى أن كود المصدر الخاص بالموقع متاح مجاناً على GitHub وقد طوره باستخدام Claude Code.\n\nإلى جانب ذلك، قام مستخدمون آخرون بابتكار أدوات مشابهة تتيح لمستخدمي Strava الاختيار من بين خيارات مثل ActiveYear وYear in Play وYear Unpacked وWrappedMiles. وفي المقابل، لم ترد شركة Strava على طلب موقع Ars للتعليق على هذه التطورات.\n\nمن جهة أخرى، واصلت شركة تتبع اللياقة البدنية نموها خلال العام، حيث نمت تنزيلات Strava العالمية بنسبة أربع وثلاثين بالمائة خلال الفترة من الأول من يناير وحتى العشرين من ديسمبر من عام 2026 مقارنة بالفترة نفسها من عام 2025، وفقاً لشركة أبحاث السوق Sensor Tower. كما ارتفع متوسط المستخدمين النشطين شهرياً بنسبة عشرين بالمائة ليصل إلى ستين مليوناً في هذا الربع، في حين أعلنت الشركة الخاصة مؤخراً عن وصولها إلى أكثر من مائة وخمسين مليون مستخدم مسجل وبلغت قيمتها ثلاثة وثلثي مليار دولار، فضلاً عن إعلانها عن تجارب جديدة تعتمد على الذكاء الاصطناعي للمشتركين.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-22T21:48:41.494536Z"
+    "collectedAt": "2026-12-22T21:48:41.494536Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "مطورون يبتكرون أدوات بديلة لتجاوز اشتراك Strava المدفوع لملخصات Year in Sport",
+    "arabicSummary": "ابتكر مطورون أدوات مجانية لتحويل بيانات Strava الرياضية المصدرة إلى بطاقات قابلة للمشاركة على وسائل التواصل الاجتماعي. يأتي ذلك رداً على قصر ميزة Year in Sport على المشتركين المدفوعين.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-dce3c12c9b39a129",
@@ -731,6 +762,20 @@
     "collectedAt": "2026-12-22T15:57:40.051233Z"
   },
   {
+    "id": "draft-07e44abd1b4fe77c",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-21T13:39:36Z",
+    "sourceName": "The Verge AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-23T04:00:01.256205Z"
+  },
+  {
     "id": "draft-07551904032323b2",
     "title": "When we look at AI all we see is ourselves",
     "category": "الذكاء الاصطناعي",
@@ -855,6 +900,20 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-22T21:48:41.494536Z"
+  },
+  {
+    "id": "draft-8d12fe1fc95325c9",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-21T00:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-23T04:00:01.256205Z"
   },
   {
     "id": "draft-a077186f78fc98de",
@@ -1797,6 +1856,48 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-23T01:17:39.746390Z"
+  },
+  {
+    "id": "draft-5410625b4f9dcddc",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-14T00:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-23T04:00:01.256205Z"
+  },
+  {
+    "id": "draft-cf43bdf1328935a6",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-14T00:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-23T04:00:01.256205Z"
+  },
+  {
+    "id": "draft-be7dd943d5814661",
+    "title": "How teams across MIXI build software with Codex",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-14T00:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://openai.com/business/customer-stories/mixi-codex",
+    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-23T04:00:01.256205Z"
   },
   {
     "id": "draft-6913132630c2d337",
