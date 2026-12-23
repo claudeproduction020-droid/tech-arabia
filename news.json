@@ -1,5 +1,24 @@
 [
   {
+    "id": "draft-b3ec849ea60b66db",
+    "title": "Superhuman توافق على تسوية دعوى قضائية بشأن ميزة Expert Review في Grammarly",
+    "summary": "وافقت الشركة الأم لـ Grammarly على دفع مبلغ يتراوح بين 3 ملايين و3.5 ملايين دولار لتسوية دعوى قضائية. جاءت الدعوى بسبب استخدام ميزة Expert Review لأسماء خبراء دون إذن.",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-22T23:28:05Z",
+    "sourceName": "The Verge AI",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "content": "وافقت شركة Superhumani، الشركة الأم لـ Grammarly، على دفع مبلغ يتراوح بين 3 ملايين و3.5 ملايين دولار لتسوية دعوى قضائية تتعلق بميزة الذكاء الاصطناعي \"Expert Review\". استخدمت هذه الميزة أسماء موظفين في The Verge وخبراء آخرين دون إذن.\n\nكانت الصحفية Julia Angwin قد رفعت دعوى جماعية في وقت سابق من هذا العام، مشيرة إلى أن Superhuman انتهكت حقوق الخصوصية والدعاية للخبراء الذين ظهروا في الميزة وخرقت قوانين حماية الشبه في نيويورك وكيفورنيا. قامت Grammarly بتعطيل ميزة Expert Review في شهر مارس، وذلك بعد تقارير نشرتها The Verge.\n\nأقر Shishir Mehrotra، الرئيس التنفيذي لشركة Superhuman، بالتسوية في تصريح لـ The Verge، مؤكداً أن الشركة وافقت على تسوية القضية وممتنة للخبراء الذين أثاروا مخاوفهم. وأوضح أن الشركة أزالت الميزة في مارس الماضي قبل رفع الدعوى لإعادة التفكير في نهجها، مضيفاً أن الاتفاق يضفي طابعاً رسمياً على الالتزام بمنح الخبراء تحكماً مجدياً في تمثيلهم.\n\nأشار محامي المدعين Peter Romer-Friedman عبر منشور على LinkedIn إلى أن مبلغ التسوية يزيد بأكثر من 4.5 أضعاف عن الإيرادات التي حققتها Superhuman من ميزة Expert Review أثناء توفرها على Grammarly. كما تتطلب التسوية تطبيق سياسات برمجية تعالج مخاوف الدعوى الأساسية لمدة لا تقل عن ثلاث سنوات.",
+    "imageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85",
+    "imageAlt": "صورة توضيحية عن الأمن السيبراني وحماية البيانات، وليست صورة للحدث نفسه",
+    "imageCredit": "Unsplash — صورة توضيحية",
+    "imageRightsStatus": "unsplash_library",
+    "imageLicense": "",
+    "imageSourceUrl": "",
+    "published": true,
+    "reviewStatus": "published",
+    "publishedToProductionAt": "2026-12-23T01:18:04.733699Z"
+  },
+  {
     "id": "draft-aa140ca0ac26bc4a",
     "title": "فضيحة أمنية لشركة Nvidia تدفع الكونغرس لإقرار تشريعات رقابية على تصدير الرقائق",
     "summary": "أرسل الكونغرس ثلاثة مشاريع قوانين للرقابة على تصدير الرقائق إلى مكتب الرئيس Donald Trump بعد فضيحة أمنية مرتبطة بشركة Nvidia. وجاءت هذه الخطوة لإقرار قيود أشد لمنع وصول التكنولوجيا الأمريكية المتقدمة إلى الأطراف المعادية.",
