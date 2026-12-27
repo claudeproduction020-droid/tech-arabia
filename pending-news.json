@@ -811,7 +811,8 @@
       "العنوان العربي يحتاج مراجعة"
     ],
     "aiStatus": "needs_editor_review",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "reviewFlaggedAt": "2026-12-27T07:22:00.140640Z"
   },
   {
     "id": "draft-bb9753572b722e64",
