@@ -560,30 +560,6 @@
     "aiModel": "gemini-3.5-flash-lite"
   },
   {
-    "id": "draft-485b3725f878d0a2",
-    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-22T19:00:00Z",
-    "sourceName": "OpenAI",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
-    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-    "content": "أعلنت OpenAI عن تحديث منصة ChatGPT for Financial Services مع إطلاق نموذج GPT-6.3 Astra، بهدف توفير قدرات أقوى في الاستدلال المالي، وعمليات بحث مالي محسنة، وأدوات جديدة تساعد المتخصصين في القطاع المالي على تقييم الفرص بعمق أكبر. ويوفر النموذج الجديد تحسينات في الاستدلال والقدرة على استخدام أدوات البحث المالي بفعالية أكبر للبحث عن المعلومات وتجميعها عبر المستندات المالية المعقدة.\n\nتتضمن التحديثات الجديدة أدوات Company Screeners وعمليات بحث مالي أكثر دقة لمساعدة المستثمرين في العثور على الشركات التي تتطابق مع معايير الاستثمار وفهم أداء الشركات. كما تمت إضافة تقديرات إجماع من LSEG وبيانات الشركات الخاصة من Grata Intelligence، إلى جانب بيانات من Daloopa وPitchBook وLSEG News وQuartr وCrunchbase وNasdaq وFMP وFiscal.ai.\n\nتتوفر المنصة المحدثة للمؤسسات المالية، بما في ذلك البنوك ومديرو الأصول وم شركات الاستثمار، حيث يمكن لعملاء ChatGPT Enterprise الحاليين طلب الوصول عبر فرق حساباتهم، بينما يمكن للعملاء الجدد التواصل مع المبيعات للبدء في استخدام الخدمة.",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-26T21:43:43.136647Z",
-    "sourceFetchAttempts": 1,
-    "arabicTitle": "OpenAI تحدث منصة ChatGPT for Financial Services بنموذج GPT-6.3 Astra",
-    "arabicSummary": "أعلنت OpenAI عن تحديث منصة ChatGPT for Financial Services مزودة بنموذج GPT-6.3 Astra، لتقديم قدرات أقوى في التحليل المالي والبحث وأدوات فحص الشركات.",
-    "editorialNote": "",
-    "editorialFlags": [
-      "العنوان العربي يحتاج مراجعة"
-    ],
-    "aiStatus": "needs_editor_review",
-    "aiModel": "gemini-3.5-flash-lite",
-    "reviewFlaggedAt": "2026-12-27T07:22:00.140640Z"
-  },
-  {
     "id": "draft-bb9753572b722e64",
     "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
     "category": "أجهزة وتقنيات",
