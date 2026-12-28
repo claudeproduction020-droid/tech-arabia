@@ -551,30 +551,6 @@
     "aiModel": "gemini-3.5-flash-lite"
   },
   {
-    "id": "draft-5a5a3ce35c17703f",
-    "title": "I’m ready to hand my inbox over to AI",
-    "category": "أجهزة وتقنيات",
-    "publishedAt": "2026-12-23T23:19:16Z",
-    "sourceName": "The Verge Technology",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-    "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
-    "content": "تبدو إدارة صندوق الوارد في البريد الإلكتروني مهمة شاقة لا تستحق الجهد في أغلب الأحيان، حيث تتكرر رسالة الحذف لتعود مجدداً في اليوم التالي، وتستمر الاشتراكات المزعجة حتى بعد إلغائها. ومع ذلك، تقترب الفترة التي قد لا يحتاج فيها المستخدمون إلى التعامل المباشر مع منصات البريد الإلكتروني.\n\nبدأت وكلاء الذكاء الاصطناعي تلعب دوراً ملحوظاً في لفت الانتباه إلى رسائل هامة كانت لتضيع لولا تنبيهاتها، مثل تجربة الاستعانة بوكيل مثل ChatGPT للحد من معاناة صندوق الوارد. وفي السياق ذاته، ظهرت ميزة Gmail’s AI Inbox كخيار جديد لتصفية الرسائل المزعجة وتقديم قائمة مهام بسيطة تحتوي على روابط للرسائل المهمة، مع توفير خيارات لتأجيل المهام أو وضع علامة إكمال عليها، بل وحتى توليد ردود مكتوبة بالذكاء الاصطناعي للمهام الروتينية البسيطة.\n\nتعتمد فائدة هذه الأنظمة على مدى دقتها في تحديد ما يستدعي الانتباه، ووفقاً للتجارب فإن الأداء الحالي يبدو جيداً بما يكفي نظراً لضعف الأداء البشري التقليدي في إدارة البريد. ومع إمكانية منح وكلاء مثل OpenAI أو Muse وصولاً مستقلاً لعناوين البريد، يبرز التساؤل حول إمكانية تسليم مهمة البريد الإلكتروني بالكامل للروبوتات، وترك التواصل البشري للرسائل النصية وتطبيقات مثل Slack.",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-28T13:15:42.161505Z",
-    "sourceFetchAttempts": 1,
-    "arabicTitle": "مستقبل إدارة البريد الإلكتروني: هل حان الوقت لتسليم صندوق الوارد بالكامل إلى الذكاء الاصطناعي؟",
-    "arabicSummary": "تستعرض تجربة شخصية صعوبة إدارة صناديق الوارد في البريد الإلكتروني، وتبرز دور أدوات الذكاء الاصطناعي وGmail’s AI Inbox في تصفية الرسائل وتحويل البريد إلى قائمة مهام مبسطة.",
-    "editorialNote": "",
-    "editorialFlags": [
-      "بيانات RSS قد تكون ترويجية أو وصف صورة"
-    ],
-    "aiStatus": "needs_editor_review",
-    "aiModel": "gemini-3.5-flash-lite",
-    "reviewFlaggedAt": "2026-12-28T13:29:41.863244Z"
-  },
-  {
     "id": "draft-0b064ee74d93b6c6",
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
     "category": "الذكاء الاصطناعي",
