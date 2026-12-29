@@ -131,30 +131,6 @@
     "aiModel": "gemini-3.5-flash-lite"
   },
   {
-    "id": "draft-5a5a3ce35c17703f",
-    "title": "I’m ready to hand my inbox over to AI",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-28T16:33:04Z",
-    "sourceName": "The Verge AI",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-    "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
-    "content": "إدارة صندوق الوارد في البريد الإلكتروني أصبحت عبئاً لا يوثق بجدواه غالباً، حيث تتكرر رسائل البريد بعد حذفها ويتم إعادة الاشتراك في القوائم البريدية تلقائياً. في هذا السياق، بدأ وكلاء الذكاء الاصطناعي مثل وكيل Dot من OpenAI وChatGPT في لفت الانتباه عبر إبراز رسائل مهمة كانت ستضيع لولا تدخلهم، مما يقلل من عناء تصفح البريد اليومي.\n\nمن جهة أخرى، ظهرت خاصية AI Inbox في Gmail كخيار عملي، حيث تقوم بتصفية الرسائل المزعجة وتقديم قائمة مهام بسيطة تحتوي على روابط للرسائل المهمة لمن يرغب في قراءتها. تتيح هذه الخدمة أيضاً زراً لتوليد ردود آلية بواسطة الذكاء الاصطناعي لبعض المهام الروتينية، مما يمنح المستخدم نقطة بداية للتعديل وإرسال الرد النهائي بنفسه.\n\nمع اتجاه وكلاء مثل OpenAI وDots وMuse لامتلاك عناوين بريد إلكتروني خاصة بهم، يبرز التساؤل حول إمكانية تسليم إدارة البريد الإلكتروني بالكامل للروبوتات. وفي ظل أن معظم التواصل المهني والشخصي بات يعتمد على وسائل أخرى مثل الرسائل النصية وSlack، يبدو أن البريد الإلكتروني أصبح قضية خاسرة يمكن تركها بالكامل لأنظمة الذكاء الاصطناعي.",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2026-12-29T02:00:04.046710Z",
-    "sourceFetchAttempts": 1,
-    "arabicTitle": "أنا مستعد لتسليم صندوق الوارد الخاص بي إلى الذكاء الاصطناعي",
-    "arabicSummary": "إدارة بريد إلكتروني أصبحت عبئاً ثقيلاً وتستدعي الاعتماد على أدوات الذكاء الاصطناعي ووكلاء مثل OpenAI وChatGPT لتصفية الرسائل وإدارتها. مميزات مثل AI Inbox في Gmail تقدم قائمة مهام بسيطة وتستبعد الإزعاج.",
-    "editorialNote": "",
-    "editorialFlags": [
-      "بيانات RSS قد تكون ترويجية أو وصف صورة"
-    ],
-    "aiStatus": "needs_editor_review",
-    "aiModel": "gemini-3.5-flash-lite",
-    "reviewFlaggedAt": "2026-12-29T02:07:54.786754Z"
-  },
-  {
     "id": "draft-bb655b0433d72ed2",
     "title": "6 ways to stick to your 2027 resolutions with Search",
     "category": "الذكاء الاصطناعي",
