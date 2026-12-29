@@ -667,10 +667,38 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
     "summary": "Without good prompts, AI writes too many words too quickly.",
-    "content": "",
+    "content": "شهدت الشكاوى المدعومة بالذكاء الاصطناعي المقدمة إلى محاكم العمل في إنجلترا وويلز ارتفاعاً ملحوظاً، ووصف القاضي باري كلارك، رئيس محاكم العمل، الوضع بأنه يشبه وضع الدبس بدلاً من الزيت في الآلة، مشيراً إلى أن القضاة يغرقون في كم هائل من الكلمات التي تضخها الأنظمة بسرعة أكبر من قدرتهم على القراءة. وأوضح أن طلبات الإحساس المؤقت في عموم بريطانيا ارتفعت من 20 طلباً في السنة إلى العشرات كل أسبوع، كما تصل طلبات إعادة النظر المطولة أحياناً في غضون دقائق من نشر الحكم.\n\nأشار القاضي كلارك إلى أن الشكاوى المكتوبة بواسطة الذكاء الاصطناعي غالباً ما تتضمن ادعاءات لا يستطيع المتقدمون أنفسهم شرحها، فضلاً عن اختراع مراجع وقائع وتحريف القانون ووصف المستندات بشكل خاطئ، وتقديم مطالبات لا تختص بها محاكم العمل. ومع ذلك، لا يعارض كلارك استخدام الذكاء الاصطناعي بل يدعم استخدامه بالشكل الصحيح لمساعدة غير المتحدثين بالإنجليزية أو ذوي الإعاقة أو من ليس لديهم محامون.\n\nأصدر كلارك وثيقة إرشادات تقع في 18 صفحة حول الاستخدام السليم للذكاء الاصطناعي، إلى جانب وثيقة أخرى تقدم أمثلة للأوامر وتعليمات ثابثة، تتضمن مطالبة الذكاء الاصطناعي بعدم اختراع القوانين والقضايا، وتجنب المصطلحات الأمريكية، واختصار الإجابات، وتذكير المستخدم بأن الذكاء الاصطناعي قد يرتكب أخطاء. كما شدد على ضرورة أن يفهم المتقدمون الكلمات المقدمة وألا يتم تفويض مسؤولية الطلبات إلى روبوتات الدردشة، فضلاً عن وجوب إفصاح البشر عن استخدامهم للذكاء الاصطناعي تجنباً للعقوبات.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-28T19:00:45.355508Z"
+    "collectedAt": "2026-12-28T19:00:45.355508Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "قاضٍ بريطاني يقترح تحسين الأوامر لمواجهة تزايد الشكاوى المكتوبة بالذكاء الاصطناعي",
+    "arabicSummary": "شهدت محاكم العمل في إنجلترا وويلز ارتفاعاً كبيراً في الشكاوى المدعومة بالذكاء الاصطناعي والتي تتضمن غالباً أخطاء ومغالطات قانونية. وأصدر رئيس المحاكم إرشادات جديدة للمساعدة في الاستخدام السليم للتقنية.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "draft-1cc0345fc45a9f5e",
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-23T18:12:10Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "content": "أعلنت شركة الأمن السيبراني العملاقة Palo Alto Networks يوم الأربعاء أنها ستستحوذ على شركة Terra Security الناشئة مقابل مبلغ لم يُكشف عنه. وأفاد موقع Calcalist التقني بأن قيمة الصفقة بلغت 550 مليون دولار.\n\nتقدم Terra Security منتجات أمن سيبراني تتيح للشركات اختبار شبكاتها وتطبيقات الويب الخاصة بها، باستخدام وكلاء AI والبشر لمحاكاة الهجمات السيبرانية بهدف تحديد الثغرات الأمنية. وتعتمد الفكرة على قيام الشركة بمعالجة الثغرة قبل أن يتمكن أي مهاجم ضار من استغلالها.\n\nيهدف عملية الاستحواذ إلى تعزيز جهود Palo Alto في الدفاع ضد الهجمات السيبرانية المدفوعة بشكل متزايد بواسطة AI، والتي ارتفعت في الأشهر الأخيرة بفضل إطلاق وانتشار أدوات القرصنة مفتوحة المصدر. وذكرت Palo Alto، التي توفر منتجات وتقنيات الأمن السيبراني للشركات الكبرى، أنها تخطط لدمج برمجيات Terra ضمن حزمة منتجاتها.\n\nقال Nikesh Arora، الرئيس التنفيذي لشركات Palo Alto، إن شركة Terra ستساعد المؤسسات في العثور على الثغرات القابلة للاستغلاب وإصلاحها قبل أن يتمكن المهاجمون الذين يعتمدون على AI من تسليحها.",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-29T05:07:03.513511Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "Palo Alto Networks تستحوذ على Terra Security لمواجهة التهديدات الأمنية المرتكزة على الذكاء الاصطناعي",
+    "arabicSummary": "أعلنت شركة Palo Alto Networks عن صفقة للاستحواذ على شركة Terra Security الإسرائيلية الناشئة مقابل مبلغ لم يُكشف عنه لتعزيز جهود الأمن السيبراني. وذكر تقرير صحفي أن قيمة الصفقة تبلغ 550 مليون دولار.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-9cddf240f6998b29",
@@ -684,7 +712,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-28T13:15:42.161505Z"
+    "collectedAt": "2026-12-28T13:15:42.161505Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-f3dfeb78785951eb",
@@ -695,10 +726,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
     "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-    "content": "",
+    "content": "تواجه صناعة التقنية العالمية احتمال تفاقم أزمة نقص الرقاقات في عام 2027، وذلك على خلفية فرض الولايات المتحدة قيود تصدير واسعة النطاق لمكافحة تهريب الرقاقات إلى الصين. وأفادت وكالة رويترز بأن بكين قد ترد بحظر تصدير كلي يحرم الولايات المتحدة من العناصر الأرضية النادرة أو أي معدات لتصنيع الرقاقات تحتوي عليها، مما قد يؤدي إلى إبطاء إنتاج الرقاقات عالمياً وتعطيل سلاسل الإمداد.\n\nذكر شخصان مطلعان على الأمر لرويترز أن بكين أثارت احتمال تشديد قيود تصدير العناصر الأرضية النادرة في حال تنفيذ القيود الأمريكية الصارمة دون تغييرات. من جانبه، حذر دونالد ترمب من أن إقرار هذه القيود ينطوي على مخاطر إشعال حرب تجارية واسعة النطاق. ورغم ذلك، تتمتع مشروع القانون بدعم إجماعي في الكونغرس، مما يعني إمكانية تجاوز استخدام حق الرفض الرئاسي حال لجوء المشرعين إلى ذلك.\n\nتسيطر الصين على سوق العناصر الأرضية النادرة بنسبة واحد وتسعين بالمئة من الإنتاج العالمي المكرر المستخدم في المغناطيسات خلال عام 2024. ومع اقتراب نهاية عام 2026، تنتظر بعض الشركات الأمريكية المعتمدة على هذه العناصر تجديد تراخيصها السنوية التي انتهت في تشرين الثاني/نوفمبر، بينما توقعت شركة Deloitte Insights تفاقم نقص رقاقات الذاكرة في عام 2027، مع تأثيرات محتملة على شحنات الحواسيب الشخصية والهواتف الذكية والأجهزة الاستهلاكية وسط استهلاك الذكاء الاصطناعي لحصة واسعة من الرقاقات المتقدمة.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-28T19:00:45.355508Z"
+    "collectedAt": "2026-12-28T19:00:45.355508Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "توقع تفاقم أزمة الرقاقات في 2027 وسط تحذيرات ترمب من حرب تجارية",
+    "arabicSummary": "توقع محللون تفاقم أزمة نقص الرقاقات في عام 2027 نتيجة قيود التصدير الأمريكية الجديدة، وسط مخاوف من رد صيني محتمل بحظر تصدير العناصر الأرضية النادرة.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-a04b944b7d212d5a",
@@ -709,10 +747,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
     "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
-    "content": "",
+    "content": "أعلنت MIT Technology Review عن إتاحة البيانات المستخدمة في تحقيقها حول أسباب الوفيات في المناطق التي تراقبها أحدث تقنيات المراقبة على الحدود الأمريكية المكسيكية، لكي يتمكن الآخرون من تحليلها والبناء عليها. وترى المؤسسة أن هذه المعلومات قد تكون مفيدة لمجموعة واسعة من الباحثين، بما في ذلك علماء الأنثروبولوجيا الشرعية الذين يحددون الهويات، والأشخاص العاملين في سياسات الهجرة.\n\nتضم مجموعة البيانات سجلات أبراج المراقبة، التي استُمدت أصلاً من بيانات Electronic Frontier Foundation وجرى تطويرها عبر تحليل صور الأقمار الصناعية، إضافة إلى مواقع رفات البشر على طول الحدود. واعتمدت المؤسسة في تتبع معلومات الوفيات على سجلات جهات قائمة مثل منظمة No More Deaths ومكتب الفاحص الطبي في مقاطعة بيما بأريزونا، فضلاً عن طلبات قدمتها بنفسها وتلقت من خلالها أكثر من 4000 صفحة وثائق من 14 مكتباً لشريف الولاية في تكساس، مما ساعد في تحليل أكثر من 1000 حالة وفاة لم تُوثق علناً من قبل.\n\nتتضمن التحليلات التي أُتيحت للجمهور توثيق كل حالة وفاة معروفة وقعت ضمن نطاق الأبراج منذ عام 2015، مع تفاصيل تشمل المسافة بين البرج ومكان العثور على الجثة وما إذا كان البرج يتمتع برؤية واضحة لمكان الوفاة أم لا. وتشير التحقيقات إلى أن الحكومة لم تجرِ قط تحليلاً مقارناً لفهم عدد الأفراد الذين توفوا في مناطق تغطيها كاميرات المراقبة أو لتحديد الثغرات في نظام الجدار الافتراضي.\n\nأوضحت التحقيقات أيضاً أن وكالات إنفاذ القانون المحلية المكلفة بالتحقيق في هذه الوفيات لا تطلب أو تراجع لقطات الكاميرات حتى وإن وقعت الوفيات في مرمى بصرها. ويمكن للمحققين والفاحصين الطبيين الآن الاستفادة من السجلات التي نشرتها MIT Technology Review لتحديد أنظمة المراقبة التي قد تكون راقبت حالة وفاة معينة وطلب اللقطات أو البيانات ذات الصلة من الحكومة.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-28T19:00:45.355508Z"
+    "collectedAt": "2026-12-28T19:00:45.355508Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "MIT Technology Review تتيح بيانات تحقيقها حول الوفيات على الحدود للجمهور",
+    "arabicSummary": "أعلنت MIT Technology Review عن إتاحة البيانات الخاصة بتحقيقها بشأن الوفيات على الحدود الأمريكية المكسيكية للباحثين والمهتمين. تتضمن البيانات سجلات أبراج المراقبة ومواقع رفات البشر وأكثر من ألف حالة وفاة لم تُوثق علناً سابقاً.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-97f29dd5695c59fe",
@@ -783,6 +828,20 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-28T19:00:45.355508Z"
+  },
+  {
+    "id": "draft-4fab33da78714cc2",
+    "title": "A Sonnet for Another Machine",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-23T00:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-29T05:07:03.513511Z"
   },
   {
     "id": "draft-b3ec849ea60b66db",
@@ -1195,6 +1254,20 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-28T21:50:02.101995Z"
+  },
+  {
+    "id": "draft-8d12fe1fc95325c9",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-21T00:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-29T05:07:03.513511Z"
   },
   {
     "id": "draft-3c8ab643b440952f",
