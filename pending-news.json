@@ -93,16 +93,21 @@
     "sourceUrl": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
     "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light […]",
     "content": "أعلنت شركة Wooting عن عودتها إلى إنتاج لوحات المفاتيح بالحجم الكامل من خلال الكشف عن لوحة المفاتيح 100HE، والتي تعتبر الخليفة للوحة Wooting Two HE التي تم إطلاقها قبل نحو ست سنوات. وذكرت الشركة أنها تمنح لوحة المفاتيح الكاملة Two HE التحديث الذي تستحقه.\n\nمن المقرر إطلاق لوحة المفاتيح 100HE في الربع الثالث من عام 2027، في حين لم تعلن الشركة بعد عن السعر المحدد لها. وتضمن فيديو التشويق لمحة عن التصميم الذي يبدو وكأنه تحديث خفيف للوحة Wooting Two HE، مع هيكل جديد ومفاتيح وسائط مسطحة تقع فوق لوحة الأرقام.\n\nوعندما أطلقت الشركة آخر لوحة مفاتيح بحجم كامل، كانت مفاتيح التأثير المغناطيسي Hall effect لا تزال في حدود الفئة المتخصصة، لكن لوحاتها الأصغر مثل 60HE ساهمت في نشرها على نطاق واسع في السنوات التالية. وتساعد المفاتيح التناظرية، إلى جانب ميزات مثل Rapid Trigger من Wooting، في تسريع أداء الألعاب على أجهزة الكمبيوتر بفضل تنشيط المفاتيح بشكل أسرع ونقاط التشغيل وإعادة الضبط القابلة للتخصيص. وأشارت صفحة لوحة المفاتيح 100HE إلى أنها ستتضمن بعض الميزات الجديدة كلياً، بينما لا تزال اللوحة في مرحلة اختبار التحقق من التصميم تسبق برنامج اختبار الوصول المبكر.",
-    "published": false,
-    "reviewStatus": "pending",
+    "published": true,
+    "reviewStatus": "published",
     "collectedAt": "2026-12-29T19:04:41.300184Z",
     "sourceFetchAttempts": 2,
-    "aiStatus": "draft_ready",
+    "aiStatus": "published_automatically",
     "arabicTitle": "شركة Wooting تعلن عن لوحة المفاتيح الكاملة 100HE المقرر إطلاقها في عام 2027",
     "arabicSummary": "تستعد شركة Wooting لإطلاق لوحة المفاتيح الكاملة الجديدة 100HE لتكون خلفاً للوحة Wooting Two HE. ومن المخطط طرح الجهاز في الربع الثالث من عام 2027 دون الكشف عن السعر حتى الآن.",
     "editorialNote": "",
     "editorialFlags": [],
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiModel": "gemini-3.5-flash-lite",
+    "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85",
+    "imageAlt": "صورة توضيحية عن التقنيات الرقمية والذكاء الاصطناعي، وليست صورة للحدث نفسه",
+    "imageCredit": "Unsplash — صورة توضيحية",
+    "imageRightsStatus": "unsplash_library",
+    "publishedToProductionAt": "2026-12-30T04:02:35.145750Z"
   },
   {
     "id": "draft-9029bbdd3760f7fe",
@@ -257,6 +262,27 @@
     "aiModel": "gemini-3.5-flash-lite"
   },
   {
+    "id": "draft-107c36ddee9dc6cb",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-28T22:30:28Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "content": "شهد العام الحالي موجة من تسريح العمالة التقنية، حيث أعلنت أمازون في يناير عن تقليص نحو 16 ألف وظيفة مؤسسية. وأشارت بيانات شركة Challenger, Gray & Christmas إلى أن أرباب العمل في قطاع التكنولوجيا بالولايات المتحدة أعلنوا عن 178,450 عملية تسريح حتى شهر نوفمبر بزيادة قدرها 16 بالمئة، مع الإشارة إلى أن بعض الشركات لم تنسب هذه التخفيضات صراحة إلى الذكاء الاصطناعي.\n\nأفادت صحيفة The Wall Street Journal بأن التأثير الأوضح يقع على عاتق المبرمجين الجدد؛ إذ وجدت أبحاث أجرتها MIT وMicrosoft أن الشركات التقنية التي تستخدم أدوات الذكاء الاصطناعي وظفت عدداً أقل بكثير من المبرمجين المبتدئين. وفي المقابل، استقرت توظيفات ذوي الخبرة والتعليم الأعلى، ولم تتأثر الوظائف التي تتطلب برمجة أقل مثل صيانة الخوادم والشبكات.\n\nبالنظر إلى عام 2027، قد يحمل العام الجديد فرصاً أكبر في مجال الأمن السيبراني مع تزايد الثغرات الأمنية. وذكرت مجموعة Epoch AI غير الربحية أن نحو 19 ألف ثغرة أمنية تم تحديدها خلال شهر واحد، ارتفاعاً من نحو 5400 في العام السابق، بينما نشرت قاعدة البيانات الوطنية للثغرات التابعة للحكومة الاتحادية سجلات لأكثر من 107 آلاف ثغرة برمجية من يناير وحتى نوفمبر.\n\nتتطلب هذه المعطيات عمليات إصلاح عاجلة للثغرات في ظل استعانة المهاجمين بالذكاء الاصطناعي للتحرك بسرعة أكبر. وعلى الرغم من المخاوف المتعلقة بالخصوصية والحسابات المصرفية، فإن النظرة المستقبلية لوظائف الأمن السيبراني تبدو إيجابية، حيث توقع مكتب إحصاءات العمل في تقرير صدر في أغسطس أن ينمو توظيف محللي أمن المعلومات بنسبة 21 بالمئة خلال العقد القادم مقارنة بـ 3 بالمئة لجميع المهن الأخرى.",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-30T04:02:11.640348Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "تأثير الذكاء الاصطناعي على سوق العمل وثغرات الأمان المتوقعة في 2027",
+    "arabicSummary": "لم يتسبب الذكاء الاصطناعي حتى الآن في كارثة وظيفية شاملة، لكنه يضغط على المبرمجين المبتدئين مع توقعات بزيادة الفرص في مجال الأمن السيبراني.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "draft-018aafb49a16e42e",
     "title": "Can a word-guessing game keep AI under control?",
     "category": "الذكاء الاصطناعي",
@@ -286,10 +312,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
     "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-    "content": "",
+    "content": "مع توسع عمالقة الذكاء الاصطناعي خارج أعمالهم الأساسية وتوغلهم في التطبيقات والخدمات، يخشى العديد من مؤسسي الشركات الناشئة أن تقدم شركات مثل OpenAI أو Anthropic على القضاء على منتجاتهم. ومع ذلك، نجحت بعض شركات الذكاء الاصطناعي الناشئة خلال عام 2026 في العمل ضمن المجالات التي تسيطر عليها الشركات المطورة للنماذج الأكثر تقدمًا. وفي فعالية TechCrunch Disrupt التي أقيمت في شهر أكتوبر، شارك كل من روب تويز، الشريك في شركة رأس المال المخاطر Radical Ventures، و린다 تونغ، الرئيس التنفيذي لمنصة بناء مواقع الويب Webflow، وميشيل تريكو، الرئيس التنفيذي والمؤسس المشارك لشركات البيانات Airbyte، وجهات نظرهم حول ما يجعل شركة الذكاء الاصطناعي الناشئة قادرة على الدفاع عن نفسها ومتى يجب منافسة مختبرات الذكاء الاصطناعي أو الشراكة معها.\n\nتتضمن النقاشات خمسة دروس رئيسية للمؤسسين، أولها أن الشركات الناشئة يمكنها البقاء ضمن نطاق تأثير المختبرات الكبرى إذا امتلكت الفريق والاستراتيجية المناسبة والتركيز الشديد على مستخدمين محددين بدلاً من بناء منتج يناسب الجميع. الدرس الثاني يدعو المؤسسين إلى تقييم ما إذا كانوا يبنون منتجاً مستقلاً يمكنه المنافسة أو مجرد ميزة قد تمتصها المختبرات لاحقاً مع تطور النماذج الأساسية. أما الدرس الثالث فيؤكد على بناء الخنادق التنافسية المؤقتة لكسب الوقت، مع الاعتماد الأكبر على سرعة التنفيذ والتكيف المستمر وإعادة ابتكار الذات.\n\nويشير الدرس الرابع إلى أن البيانات الخاصة لم تعد ضماناً لميزة دائمة بحد ذاتها، بل العبرة في كيفية استحواذ الشركات على تلك البيانات والتحكم فيها واستخدامها لتقديم قيمة حقيقية للعملاء. وأخيراً، ينصح الخبراء بضرورة متابعة خارطة طريق مختبرات الذكاء الاصطناعي واستباق تحركاتهم، مع استعداد الشركات لتعطيل أعمالها بنفسها واتخاذ قرارات صعبة عند الحاجة لمواصلة البقاء في دائرة المنافسة.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-29T21:51:53.318792Z"
+    "collectedAt": "2026-12-29T21:51:53.318792Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "خمسة دروس لمؤسسي الشركات الناشئة في مجال الذكاء الاصطناعي لعام 2027",
+    "arabicSummary": "شارك مستثمر في رأس المال المخاطر واثنان من الرؤساء التنفيذيين خمسة دروس لمساعدة الشركات الناشئة في مجال الذكاء الاصطناعي على الحفاظ على تنافسيتها والنجاح في عام 2027 في ظل التوسع المستمر لشركات مثل OpenAI وAnthropic.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-a87483e22b0e0a9f",
@@ -300,13 +333,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
     "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But […]",
-    "content": "",
+    "content": "أطلقت شركة أمازون شاشة العرض الذكية Echo Show 16 بتصميم أرق وأعلى جودة، ومزودة بشاشة لمس سريعة الاستجابة ونظام واجهة مستخدم جديد يعمل بنظام Fire OS. تم تصميم الجهاز ليكون بمثابة مركز تحكم عائلي ومساعد ذكي، حيث يتيح للمستخدمين التفاعل معه باللمس أولاً وبالصوت ثانياً عبر مساعد Alexa Plus. وتتضمن الشاشة خيار شاشة Nanomatte المضادة للانعكاس، ونظام مكبرات صوت محسناً، وكاميرا بدقة 13 ميجابكسل، إضافة إلى دعم تقنيات المنزل الذكي مثل Zigbee وMatter وThread.\n\nتتيح ميزة Screen Styles الجديدة للمستخدمين تحديد الغرض الأساسي للشاشة، سواء كان تقويم العائلة، أو أدوات التحكم في المنزل الذكي، أو إطار صور، مع إمكانية إيقاف تشغيل الإعلانات المعروضة افتراضياً عبر اختيار وضع الشاشة المحيطة المناسب. كما يسهل التقويم المجدد والمصمم بألوان مخصصة لكل فرد تتبع المواعيد، في حين تتيح لوحة تحكم المنزل الذكي المخصصة تعديل إضاءة الغرف وتطبيق الإعدادات دون الحاجة إلى تطبيق Alexa.\n\nعلى الرغم من التحسينات الكبيرة في الأداء وسرعة الاستجابة بفضل معالج MediaTek، يبلغ سعر الجهاز 499.99 دولاراً أو 569.99 دولاراً لشاشة Nanomatte، بينما يتطلب الحامل المتحرك تكلفة إضافية. ولا تزال بعض الميزات الموعودة مثل التخطيط للوجبات والتكامل الواسع مع خدمات البقالة قيد التطوير، في حين يستمر النظام في الاعتماد على متاجر محددة مثل Whole Foods وAmazon Fresh.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-29T15:58:24.363673Z",
-    "sourceFetchAttempts": 1,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "sourceFetchAttempts": 2,
+    "aiStatus": "draft_ready",
+    "arabicTitle": "أمازون تكشف عن شاشة العرض الذكية Echo Show 16",
+    "arabicSummary": "أطلقت شركة أمازون شاشة العرض الذكية Echo Show 16 التي تركز على التحكم باللمس وتتضمن مساعداً صوتياً محسناً، مع توفير ميزات جديدة لتخصيص الواجهة والتقويم العائلي.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-a357d33196b81183",
@@ -330,6 +367,23 @@
     "aiModel": "gemini-3.5-flash-lite"
   },
   {
+    "id": "draft-5a5a3ce35c17703f",
+    "title": "I’m ready to hand my inbox over to AI",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-28T16:33:04Z",
+    "sourceName": "The Verge AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-30T04:02:11.640348Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  },
+  {
     "id": "draft-bb655b0433d72ed2",
     "title": "6 ways to stick to your 2027 resolutions with Search",
     "category": "الذكاء الاصطناعي",
@@ -338,10 +392,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
     "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
-    "content": "",
+    "content": "نشرت Google ست طرق تساعد المستخدمين على تحقيق أهدافهم لعام 2027 عبر ربط الأدوات المختلفة لإنشاء خطط تمارين مخصصة، وتخطيط وجبات اقتصادية، وتتبع أسعار السفر، وإدارة الشؤون المالية الشخصية من خلال AI Mode في Google Search.\n\nتتضمن الأدوات الجديدة ربط Google Wallet بميزة Personal Intelligence لتخطيط المراحل المالية وتقليص النفقات غير الضرورية، فضلاً عن إنشاء جداول تمارين رياضية مخصصة في Canvas وتوليد خطط وجبات صحية مع قوائم البقالة. كما يمكن للمستخدمين العثور على حصص محلية وإضافتها إلى Google Calendar وحجز رحلات السفر مباشرة داخل AI Mode.\n\nتتيح الخدمة أيضاً ممارسة لغات جديدة باستخدام Google Translate والحصول على إرشاد فوري داخل المطبخ عبر Search Live. وتهدف هذه التحديثات إلى مساعدة الأفراد على تحويل قرارات العام الجديد إلى خطط عمل واضحة ومنظمة طوال العام.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2026-12-29T19:04:41.300184Z"
+    "collectedAt": "2026-12-29T19:04:41.300184Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "ست طرق لمساعدتك على تحقيق أهداف عام 2027 باستخدام Google Search",
+    "arabicSummary": "يستعرض Google Search ست طرق جديدة لتنفيذ أهداف عام 2027، تشمل إدارة النفقات، وبناء جداول التمارين الرياضية، والتخطيط للرحلات.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-d4272dc551ebccbe",
@@ -763,6 +824,20 @@
     "collectedAt": "2026-12-29T13:09:31.461176Z"
   },
   {
+    "id": "draft-e9de73f7f78de208",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-23T22:19:38Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-30T04:02:11.640348Z"
+  },
+  {
     "id": "draft-4ba18e54e15e3f2b",
     "title": "A guide to Congress’ big plans for Big Tech",
     "category": "أجهزة وتقنيات",
@@ -815,6 +890,20 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-29T19:04:41.300184Z"
+  },
+  {
+    "id": "draft-1cc0345fc45a9f5e",
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-23T18:12:10Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-30T04:02:11.640348Z"
   },
   {
     "id": "draft-9cddf240f6998b29",
@@ -943,6 +1032,20 @@
     "collectedAt": "2026-12-29T19:04:41.300184Z"
   },
   {
+    "id": "draft-4fab33da78714cc2",
+    "title": "A Sonnet for Another Machine",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-23T00:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-30T04:02:11.640348Z"
+  },
+  {
     "id": "draft-b3ec849ea60b66db",
     "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
     "category": "الذكاء الاصطناعي",
@@ -1049,6 +1152,20 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-29T15:58:24.363673Z"
+  },
+  {
+    "id": "draft-3df0162a4f68cdb9",
+    "title": "Bringing real-time security oversight to AI agents",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-22T14:02:46Z",
+    "sourceName": "Google DeepMind",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-30T04:02:11.640348Z"
   },
   {
     "id": "draft-bcb138e2775990be",
@@ -1241,6 +1358,20 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2026-12-29T21:51:53.318792Z"
+  },
+  {
+    "id": "draft-8d12fe1fc95325c9",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-21T00:00:00Z",
+    "sourceName": "OpenAI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2026-12-30T04:02:11.640348Z"
   },
   {
     "id": "draft-3c8ab643b440952f",
