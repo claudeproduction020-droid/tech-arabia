@@ -30,16 +30,21 @@
     "sourceUrl": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
     "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
     "content": "أقدمت شركة Google على رفع أسعار تشكيلة هواتف Pixel 11 بشكل عام، حيث ارتفع سعر طراز 512GB من 1,019 دولاراً إلى 1,099 دولاراً، وفقاً لما رصده موقعا Tom's Guide وDroid Life. وتؤثر هذه الزيادات بشكل أكبر على طرازات Pixel 11 Pro، إذ ارتفع سعر الطراز الأساسي المزود بسعة تخزين 2,56 غيغابايت من 1,099 دولاراً إلى 1,199 دولاراً، بينما سجل النسخة بسعة 1 تيرابايت زيادة بلغت 350 دولاراً ليصعد سعرها من 1,449 دولاراً إلى 1,799 دولاراً.\n\nتأتي هذه الخطوة في ظل موجة من ارتفاع الأسعار التي تشهدها صناعة التقنية خلال العام الماضي، نتيجة الضغوط التي تفرضها متطلبات الذكاء الاصطناعي على أسواق الذاكرة والتخزين، وهو ما يجعل أجهزة Google من سلسلة Pixel 11 أكثر تكلفة مقارنة بأسعار إطلاق سلسلة Pixel 10.\n\nوشملت زيادات الأسعار التي أقرامتها Google طرازات Pixel 11 Pro XL وFold أيضاً؛ حيث ارتفع سعر طراز Pixel 11 Pro XL بسعة 512GB من 1,419 دولاراً إلى 1,499 دولاراً، بينما صعد سعر طراز Pixel 11 Pro Fold بسعة 256GB من 1,899 دولاراً إلى 1,999 دولاراً. ولم ترد Google بشكل فوري على طلب موقع The Verge للحصول على تعليق.",
-    "published": false,
-    "reviewStatus": "pending",
+    "published": true,
+    "reviewStatus": "published",
     "collectedAt": "2027-01-01T23:38:22.392345Z",
     "sourceFetchAttempts": 1,
     "arabicTitle": "غوغل ترفع أسعار سلسلة هواتف Pixel 11 بقيمة تصل إلى 350 دولاراً",
     "arabicSummary": "أقدمت شركة Google على رفع أسعار تشكيلة هواتف Pixel 11 لتشمل طرازات Pro وPro XL وFold، متأثرة بضغوط سوق الذاكرة والتخزين الناتجة عن متطلبات الذكاء الاصطناعي.",
     "editorialNote": "",
     "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
+    "aiStatus": "published_automatically",
+    "aiModel": "gemini-3.5-flash-lite",
+    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85",
+    "imageAlt": "صورة توضيحية عن خدمات Google والتقنيات الرقمية، وليست صورة للحدث نفسه",
+    "imageCredit": "Unsplash — صورة توضيحية",
+    "imageRightsStatus": "unsplash_library",
+    "publishedToProductionAt": "2027-01-02T13:54:25.267722Z"
   },
   {
     "id": "draft-84992e71ae9fb144",
@@ -66,48 +71,6 @@
     "imageCredit": "Unsplash — صورة توضيحية",
     "imageRightsStatus": "unsplash_library",
     "publishedToProductionAt": "2027-01-01T17:25:43.446766Z"
-  },
-  {
-    "id": "draft-bd284e6c4ff1b334",
-    "title": "What to expect at CES 2027",
-    "category": "أجهزة وتقنيات",
-    "publishedAt": "2027-01-01T13:25:37Z",
-    "sourceName": "The Verge Technology",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-    "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]",
-    "content": "يستعد معرض التقنية الأكبر لهذا العام للانطلاق في لاس فيغاس الأسبوع المقبل، ليجمع أبرز الشركات في قطاع الصناعة لاستعراض أحدث المنتجات والتجارب والأجهزة الذكية. ويُعد المعرض الوجهة الأبرز لمعاينة التقنيات التي تطمح الشركات لإطلاقها خلال عام 2027، وسط توقعات بتركيز واسع على الحواسيب المحمولة، والتلفزيونات، والأجهزة المنزلية الذكية، والأجهزة القابلة للارتداء، إلى جانب الدفع الكبير نحو تقنيات الصحة الذكية والروبوتات.\n\nتبدأ الفعاليات الأولى لمعرض CES 2027 مساء الإثنين، يليه يوم المؤتمرات الصحفية يوم الثلاثاء، ثم الافتتاح الرسمي للمعرض يوم الأربعاء مع فتح أبواب قاعات العرض. ورغم التوقعات بأن يكون سوق الحواسيب المحمولة أكثر هدوءاً هذا العام بسبب أسعار الذاكرة، إلا أن التركيز سيتجه نحو النماذج ذات الأسعار المعقولة والتحسينات البرمجية، بالإضافة إلى حضور تقنيات الذكاء الاصطناعي المحلي على الأجهزة المتطورة.\n\nيشهد المعرض أيضاً تركيزاً كبيراً على المنازل الذكية عبر تقنيات الاستشعار المحيطي باستخدام الرادار وتقنيات الاتصال اللاسلكي لتفهم تفاصيل ما يدور داخل المنزل دون كاميرات، إلى جانب الكاميرات الأمنية الأكثر ذكاءً القادرة على كشف الأنماط غير الطبيعية. كما تحظى الروبوتات باهتمام واسع، حيث تستعرض شركات مثل LG وSamsung جهودها في تطوير روبوتات منزلية بشرية الشكل، بينما تواجه روبوتات تنظيف المنازل تساؤلات حول وصولها إلى السوق الأمريكي في ظل الحظر المفروض على الروبوتات الأجنبية.\n\nوفي قطاع التلفزيونات، تتواصل الابتكارات مع التركيز على تقنية مؤشرات الصمام الثنائي الباعث للضوء باللون القيرواني لتقديم ألوان بدقة أفضل، بينما يشهد قطاع الهواتف المحمولة ترقباً لإطلاق أجهزة جديدة مثل هاتف Razr Flex القابل للطي من Motorola ومنتجات أخرى من Realme وTCL. وتختتم فعاليات المعرض بالتركيز على تقنيات الصحة الشخصية والقياسات الحيوية الموجهة نحو إطالة العمر والصحة المخصصة.",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2027-01-01T17:25:21.805875Z",
-    "sourceFetchAttempts": 1,
-    "arabicTitle": "ماذا تتوقع في معرض CES 2027",
-    "arabicSummary": "ينطلق معرض التقنية الأكبر في لاس فيغاس الأسبوع المقبل لاستعراض أحدث الأجهزة والابتكارات المتوقعة لعام 2027. يسلط المعرض الضوء على الحواسيب المحمولة، التلفزيونات، الروبوتات المنزلية، وتقنيات الصحة الذكية.",
-    "editorialNote": "",
-    "editorialFlags": [],
-    "aiStatus": "draft_ready",
-    "aiModel": "gemini-3.5-flash-lite"
-  },
-  {
-    "id": "draft-edf7b9567d1f1740",
-    "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2027-01-01T12:00:59Z",
-    "sourceName": "Ars Technica AI",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-    "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
-    "content": "شهد عام 2026 انتشاراً واسعاً وغير مسبوق للروبوتات والطائرات بدون طيار لتنفيذ مهام متنوعة بدءاً من العمليات العسكرية في أوكرانيا وصولاً إلى فرز وتوصيل طرود أمازون في الضواحي. وأصبحت هذه الأنظمة أكثر استقلالية بالاعتماد على نماذج الذكاء الاصطناعي للتعامل مع ظروف العالم الحقيقي براً وبحراً وجواً، سواء عبر الأذرع الآلية أو سيارات الأجرة ذاتية القيادة أو الطائرات المسيرة. وأفادت المادة بأن كبرى الشركات العالمية أنفقت مليارات الدولارات لتطوير ونشر هذه الأنظمة، بما في ذلك أمازون وNVIDIA وTesla وHyundai وAlphabet.\n\nعلى الرغم من هذا التوسع، لا تزال أنظمة الذكاء الاصطناعي الجسدي محدودة في إدارة التعقيد دون إشراف بشري، وتواجه عقبات تشمل شح بيانات التدريب، ومحدودية قوة الحوسبة على متن الأجهزة، وعمر البطارية، وتكاليف النشر، إضافة إلى مخاوف السلامة واللوائح التنظيمية. وتستمر المنظمات في التخطيط لتوسيع نشر هذه التقنيات في عام 2027، وسط مراقبة مستمرة لاتجاهات مثل أتمتة الأعمال، والضجيج حول الروبوتات البشرية، وتطبيقات الروبوتات العسكرية، والقيود الحكومية التي تضغط على سلسلة الإمداد.\n\nوفي قطاع التجارة والخدمات اللوجستية، واصلت أمازون توسيع أسطولها الذي يضم أكثر من مليون روبوت عامل في المستودعات، إلى جانب التوسع في عمليات الطائرات بدون طيار وخدمات التوصيل وزادت اختبارات روبوتات التوصيل ذات العجلات. وعلى صعيد الروبوتات البشرية، حظيت هذه الأنظمة باهتمام واسع رغم محدوديتها الحالية، حيث شهد عام 2026 ظهور شركات مثل Unitree Robotics في الصين وAgility Robotics في الولايات المتحدة في الأسواق العامة.\n\nوعلى الجانب العسكري، شهدت النزاعات استخداماً غير مسبوق للطائرات بدون طيار والروبوتات في عام 2026، حيث استخدمت أوكرانيا وروسيا أعداداً هائلة من طائرات الضربات المسيرة، واعتمدت أوكرانيا على روبوتات أرضية للتموين والإخلاء والقتال. كما استخدمت الولايات المتحدة أنظمة الذكاء الاصطناعي الجسدي في نزاعات ومواجهات بحرية، بما في ذلك قوارب الطائرات المسيرة واعتراض الطائرات المعارضة.\n\nوواجهت المؤسسات تحديات مكلفة تمثلت في التنافس الجيوسياسي بين الولايات المتحدة والصين والقيود الحكومية المتبادلة. فقد حظرت لجنة الاتصالات الفيدرالية تحت إدارة ترامب استيراد الطائرات المسيرة الأجنبية الجديدة وروبوتات الجوال الأجنبية، وأعلن الرئيس دونالد ترامب عن رسوم جمركية وفرض قيود جديدة على استيراد الروبوتات الأجنبية والصناعية باعتبارها تهديداً للأمن القومي.",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2027-01-01T17:25:21.805875Z",
-    "sourceFetchAttempts": 2,
-    "aiStatus": "draft_ready",
-    "arabicTitle": "الذكاء الاصطناعي الجسدي يشهد عاماً حافلاً مع مؤشرات على تباطؤ محتمل",
-    "arabicSummary": "شهدت الروبوتات والطائرات بدون طيار التي تعتمد على الذكاء الاصطناعي انتشاراً واسعاً غير مسبوق في عام 2026 عبر مجالات العمل والحروب. ومع ذلك، تواجه هذه الأنظمة تحديات تقنية وتنظيمية وقيوداً في البيانات والقدرات الحاسوبية.",
-    "editorialNote": "",
-    "editorialFlags": [],
-    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-f1ae40b8f953705d",
@@ -139,13 +102,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
     "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-    "content": "",
+    "content": "أطلقت OpenAI وكلاء الذكاء الاصطناعي الخاصة بها في الخريف الماضي للبحث عن إنجازات في الرياضيات وعلوم الكمبيوتر، حيث نجحت باستخدام مزيج يسمى تينسور جيومتري في حل فرضية ريمان التي تُعد أكبر مشكلة غير محلولة في الرياضيات. ونشأت هذه الطريقة من عمل الذكاء الاصطناعي على مشكلة تتعلق بدوائر المنطق داخل رقائق الكمبيوتر، قبل تطبيق تقنية مشابهة على مشكلة جبرية كبرى ثم على فرضية ريمان.\n\nمن جهة أخرى، أعلن باحث في Anthropic عن إثبات قبل ثلاثة أسابيع بطريقة مختلفة باستخدام برمجية Claude، بينما ظهر في اليوم ذاته إثبات للباحث في جامعة ستانفورد أليساندرو ماسولو وصفه أحد الأساتذة بأنه خالي تماماً من الذكاء الاصطناعي. وأشار عالم الأرقام في جامعة أكسفورد جيمس ماينارد إلى أن هذه الأنظمة تبدأ في بناء نظريات حقيقية، مؤكداً أن الرياضيات تبدو غريبة تماماً بالنسبة له.\n\nأوضح عالم الرياضيات في جامعة كاليفورنيا بلوس أنجلوس تيرنس تاو، الذي اقترح سابقاً أن الذكاء الاصطناعي قد لا يتفوق على معلميه البشر، أن النماذج الحديثة تشبه طالباً ذكياً حفظ كل شيء لاختبار دون فهم حقيقي للمفاهيم. ورغم ذلك، لا يزال البشر هم من يطرحون الأسئلة الكبرى.\n\nأشار الكاتب ستيفن جونسون، الذي يعمل على أداة الأبحاث Gemini Notebook التابعة لـ Google، إلى أن معظم الأفكار هي مزيج من أفكار أقدم، ضارباً المثال باختراع غوتنبرغ للمطبعة عبر استعارة مكبس العنب من مجال صناعة النبيذ. وأكد أن الأفكار المدمجة يمكن أن تُعد جديدة ومفيدة إذا أدت غرضها.",
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2027-01-02T06:17:13.479200Z",
-    "sourceFetchAttempts": 1,
-    "aiStatus": "error",
-    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "sourceFetchAttempts": 2,
+    "aiStatus": "draft_ready",
+    "arabicTitle": "الذكاء الاصطناعي يبتكر رياضيات جديدة تذهل الخبراء",
+    "arabicSummary": "ابتكرت أنظمة الذكاء الاصطناعي أفكاراً جديدة ونوعاً غريباً من الرياضيات شمل حل فرضية ريمان. ويؤكد الخبراء أن هذا النهج يبدو غريباً كلياً ويصعب فهمه بالكامل حتى الآن.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-6d27551caca93306",
@@ -315,6 +282,44 @@
     "publishedToProductionAt": "2026-12-31T17:13:11.849349Z"
   },
   {
+    "id": "draft-2db4cf3b9fa8c837",
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-29T23:23:56Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2027-01-02T13:54:06.306929Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  },
+  {
+    "id": "draft-1e753c59111cefed",
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-29T23:02:50Z",
+    "sourceName": "The Verge AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+    "content": "ذكر تقرير نشرته صحيفة The New York Times أن Alexandr Wang، مسؤول الذكاء الاصطناعي في شركة Meta البالغ من العمر 29 عاماً، صرح أمام مجموعة من مؤسسي الشركات الناشئة في فعالية خاصة بأن تقنيات الذكاء الاصطناعي ستتجاوز القدرات البشرية في مرحلة ما. وفي تسجيل حصلت عليه الصحيفة، أشار إلى أن الذكاء الاصطناعي سيكون أفضل في بناء الشركات من البشر.\n\nمن جانبه، أوضح Neil Mehta، المستثمر الجريء، أن التسجيل يعود إلى فعالية خاصة نظرتها شركته Greenoaks، حيث تم تحدي Wang لاستكشاف سيناريوهات غير مريحة ومستقبلية حول الذكاء الاصطناعي. وفي بيان نشره، أكد Wang أن اقتباسات تعليقاته أخرجت عن ساقها ووقعت في سياق النقاش واستكشاف سيناريوهات استفزازية، مقدماً اعتذاره عن اللغة التي استخدمها في الفعالية الخاصة.\n\nتطرق Wang في حديثه الذي استمر 45 دقيقة إلى تقييمات لعمل Meta السابق على الذكاء الاصطناعي واصفاً إياه بعبارات انتقادية ووصف نموذج Llama 4 بأنه سيء. ورداً على أسئلة الجمهور، أشار إلى أن الذكاء الاصطناعي سيحل محل العمالة البشرية مع إمكانية قيام الحكومات بإعادة توزيع الثروة، محذراً في الوقت ذاته من مخاطر محتملة مثل المخاطر الحيوية والانهيار المجتمعي.",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2027-01-02T13:54:06.306929Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "مسؤول الذكاء الاصطناعي في Meta يصف البشر بالغباء في تسريب صوتي",
+    "arabicSummary": "ذكرت تقارير إخبارية أن مسؤول الذكاء الاصطناعي في Meta، Alexandr Wang، تحدث في تسريب صوتي عن تفوق الذكاء الاصطناعي على القدرات البشرية. واعتبر Wang أن تعليقاته أخرجت عن ساقها وقدم اعتذاره عن اللغة المستخدمة.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
+  },
+  {
     "id": "draft-21022bb6a336fa50",
     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
     "category": "الذكاء الاصطناعي",
@@ -373,7 +378,10 @@
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2027-01-02T06:17:13.479200Z"
+    "collectedAt": "2027-01-02T06:17:13.479200Z",
+    "sourceFetchAttempts": 1,
+    "aiStatus": "error",
+    "aiError": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   {
     "id": "draft-2270658696fa7f50",
@@ -384,10 +392,17 @@
     "sourceLanguage": "en",
     "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
     "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
-    "content": "",
+    "content": "نشرت Google استعراضاً شاملاً يلخص أبرز 60 إعلاناً ومنتجاً قدمتها خلال عام 2026، وذلك عبر تتبع المحطات والتحديثات شهراً بشهر منذ بداية العام وحتى نهايته.\n\nشهد شهر يناير إطلاق ميزات جديدة لـ Gemini في Gmail وChrome، بالإضافة إلى خدمة Personal Intelligence ومشروع Project Genie. وفي الشهور اللاحقة، واصلت الشركة تقديم نماذج وتحديثات جديدة، شملت Gemini 3.1 Pro وGemini 3 Deep Think في فبراير، إلى جانب إضافات Google Maps وتحديثات Workspace في مارس، ونماذج Gemma 4 وتحديثات Google Cloud Next ’26 والجيل الثامن من شرائح TPUs في أبريل.\n\nتواصلت الإعلانات في شهر مايو مع مؤتمر Google I/O 2026 والكشف عن عائلة نماذج Gemini 3.5 وجهاز Googlebook، تلا ذلك في يونيو إطلاق Gemini 3.5 Live Translate وبدء طرح نظام التشغيل Android 17 لأجهزة Pixel. وشهد النصف الثاني من العام الكشف عن مزيد من النماذج مثل Gemini 3.6 Flash وGemini 3.7 Flash وعائلة Gemini 3.8 ونموذج Gemini Argon.\n\nاختتمت Google عام 2026 في شهر ديسمبر بإطلاق نموذجي Gemini Titanium وGemini Helium، إلى جانب Nano Banana 3 ونماذج أخرى تخدم مجالات الذكاء الاصطناعي والأمن السيبراني والبحث العلمي والأجهزة الذكية.",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2027-01-02T06:17:13.479200Z"
+    "collectedAt": "2027-01-02T06:17:13.479200Z",
+    "sourceFetchAttempts": 1,
+    "arabicTitle": "Google تلخص أبرز إعلاناتها ومنتجاتها لعام 2026",
+    "arabicSummary": "نشرت Google استعراضاً شاملًا لأبرز 60 إعلاناً واعتمدت فيه على سرد محطات العام شهراً بشهر، متضمنةً النماذج والتقنيات والمنتجات الجديدة.",
+    "editorialNote": "",
+    "editorialFlags": [],
+    "aiStatus": "draft_ready",
+    "aiModel": "gemini-3.5-flash-lite"
   },
   {
     "id": "draft-3a38614c1e110685",
@@ -458,18 +473,32 @@
     "collectedAt": "2027-01-01T23:38:22.392345Z"
   },
   {
-    "id": "draft-107c36ddee9dc6cb",
-    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "id": "draft-018aafb49a16e42e",
+    "title": "Can a word-guessing game keep AI under control?",
     "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-28T22:30:28Z",
+    "publishedAt": "2026-12-28T21:27:00Z",
     "sourceName": "TechCrunch AI",
     "sourceLanguage": "en",
-    "sourceUrl": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "sourceUrl": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
     "content": "",
     "published": false,
     "reviewStatus": "pending",
-    "collectedAt": "2027-01-01T17:25:21.805875Z"
+    "collectedAt": "2027-01-02T13:54:06.306929Z"
+  },
+  {
+    "id": "draft-54e26f838491972d",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-28T20:33:01Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2027-01-02T13:54:06.306929Z"
   },
   {
     "id": "draft-d59403fd4f355a26",
@@ -566,6 +595,20 @@
     "publishedToProductionAt": "2026-12-28T10:13:45.461078Z"
   },
   {
+    "id": "draft-5677e413727ce4aa",
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-27T19:32:22Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2027-01-02T13:54:06.306929Z"
+  },
+  {
     "id": "draft-feac6f0f4d6c1a52",
     "title": "Asia-Pacific ends 2026 on high cyber alert",
     "category": "الذكاء الاصطناعي",
@@ -618,6 +661,20 @@
     "imageCredit": "Unsplash — صورة توضيحية",
     "imageRightsStatus": "unsplash_library",
     "publishedToProductionAt": "2026-12-27T09:50:44.492416Z"
+  },
+  {
+    "id": "draft-4323d7f063e522b2",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-26T18:25:12Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2027-01-02T13:54:06.306929Z"
   },
   {
     "id": "draft-fb66b7d2b18afd17",
@@ -696,6 +753,20 @@
     "imageCredit": "Unsplash — صورة توضيحية",
     "imageRightsStatus": "unsplash_library",
     "publishedToProductionAt": "2026-12-25T18:56:40.668124Z"
+  },
+  {
+    "id": "draft-7d4a715e87ef99d0",
+    "title": "Why tech made us feel insane this year",
+    "category": "الذكاء الاصطناعي",
+    "publishedAt": "2026-12-24T16:01:28Z",
+    "sourceName": "TechCrunch AI",
+    "sourceLanguage": "en",
+    "sourceUrl": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "content": "",
+    "published": false,
+    "reviewStatus": "pending",
+    "collectedAt": "2027-01-02T13:54:06.306929Z"
   },
   {
     "id": "draft-82d3a79dd2bc06d7",
@@ -790,20 +861,6 @@
     "collectedAt": "2027-01-02T06:17:13.479200Z"
   },
   {
-    "id": "draft-739a2bee42024203",
-    "title": "Meet the new tech laws of 2027",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-23T22:19:03Z",
-    "sourceName": "The Verge AI",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
-    "content": "",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2027-01-01T17:25:21.805875Z"
-  },
-  {
     "id": "draft-0663f045dc6f9026",
     "title": "The year AI hacked it all",
     "category": "الذكاء الاصطناعي",
@@ -884,20 +941,6 @@
     "published": false,
     "reviewStatus": "pending",
     "collectedAt": "2027-01-02T06:17:13.479200Z"
-  },
-  {
-    "id": "draft-4fab33da78714cc2",
-    "title": "A Sonnet for Another Machine",
-    "category": "الذكاء الاصطناعي",
-    "publishedAt": "2026-12-23T00:00:00Z",
-    "sourceName": "OpenAI",
-    "sourceLanguage": "en",
-    "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-    "content": "",
-    "published": false,
-    "reviewStatus": "pending",
-    "collectedAt": "2027-01-01T17:25:21.805875Z"
   },
   {
     "id": "draft-b3ec849ea60b66db",
